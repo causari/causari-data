@@ -1,0 +1,16 @@
+{
+  "ingestId": "2026-11-29-0840-ai-job-watch-heartbeat",
+  "checkedAt": "2026-11-29",
+  "summary": "Review since November 28 found no material new verified evidence changing Career Radar. CEPR November 29 column summarizes Ando et al. IMF working paper 2026/220 (700 million postings, 110 economies); the underlying research is not a newly released dataset, and the direction and approximate 10% relative demand gap are consistent with existing IMF Asia evidence. Posting-based AI skill mentions are an adoption proxy, not measured deployment or payroll. OECD survey brief remains scheduled for December 1. Borri research already ingested; Gartner November 10 forecast and older studies are outside the review window. No new causal employment claim.",
+  "quality": {
+    "substantive": false,
+    "sourceReviewComplete": true,
+    "observedVsForecastSeparated": true,
+    "correlationCausalityReviewed": true
+  },
+  "sources": [],
+  "events": [],
+  "claims": [],
+  "evidence": [],
+  "signals": []
+}
