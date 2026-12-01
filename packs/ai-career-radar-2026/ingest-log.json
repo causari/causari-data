@@ -580,5 +580,27 @@
       "signals": []
     },
     "promotedToGlobal": []
+  },
+  {
+    "ingestId": "2026-12-01-0817-ai-job-watch-heartbeat",
+    "checkedAt": "2026-12-01",
+    "substantive": false,
+    "payloadHash": "426594246cf46295b85babc0778d4fa19a870d745d5998692d59cd1b2a3e4a06",
+    "summary": "Review since last accepted intake November 29 through December 1 morning found no material new verified evidence. OECD employment impact brief (https://doi.org/10.1787/2d7de510-en) still displays forthcoming release on December 1; abstract repeats previously reviewed direction and full methodology/results are not accessible. OECD survey project describes sample coverage but is not verified payroll or causal displacement. ECB October speech, Gartner November 10 forecast and IMF working paper are not new releases. No new causal claim; postings, payroll, exposure, adoption, automation, surveys and forecasts remain distinct.",
+    "created": {
+      "sources": [],
+      "events": [],
+      "evidence": [],
+      "claims": [],
+      "signals": []
+    },
+    "updated": {
+      "sources": [],
+      "events": [],
+      "evidence": [],
+      "claims": [],
+      "signals": []
+    },
+    "promotedToGlobal": []
   }
 ]
