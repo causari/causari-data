@@ -7921,5 +7921,73 @@
       ]
     },
     "knowledgeLayer": "evidence"
+  },
+  {
+    "yearNum": 2026,
+    "precision": "day",
+    "domains": [
+      "technology",
+      "economy"
+    ],
+    "impactScore": 0.5,
+    "knowledgeLayer": "evidence",
+    "tags": [
+      "ai",
+      "jobs",
+      "research"
+    ],
+    "id": "borri-agentic-labor-research-2026",
+    "title": "Agentic AI and US job postings research",
+    "description": "Borri et al. preprint first posted November 20, manuscript dated November 23. Higher market-implied agentic exposure is associated with weaker posting growth, especially non-senior roles; exposure is a proxy, postings are not hires or payroll, and causal displacement is not established.",
+    "date": "2026-11-20",
+    "dateLabel": "20 Nov 2026",
+    "yearLabel": "20 Nov 2026",
+    "provenance": {
+      "evidenceIds": [
+        "evidence-borri-agentic-posting-growth-2026",
+        "evidence-borri-agentic-seniority-2026"
+      ],
+      "pack": "ai-career-radar-2026",
+      "sourceIds": [
+        "source-borri-agentic-labor-2026"
+      ]
+    },
+    "scope": "world",
+    "globalVisibility": "contextual",
+    "canonicalOrigin": "ai-career-radar-2026"
+  },
+  {
+    "yearNum": 2026,
+    "precision": "day",
+    "domains": [
+      "technology",
+      "economy"
+    ],
+    "impactScore": 0.5,
+    "knowledgeLayer": "evidence",
+    "tags": [
+      "ai",
+      "jobs",
+      "research"
+    ],
+    "id": "anthropic-working-with-ai-research-2026",
+    "title": "Anthropic Institute: Working with AI",
+    "description": "Published November 23, based on 66 interviews at 58 selected US enterprise customers. Interviewees reported hiring restraint, contractor reductions and some implementation hiring. Nonrandom vendor-customer self-reports are not representative or verified causal employment effects.",
+    "date": "2026-11-23",
+    "dateLabel": "23 Nov 2026",
+    "yearLabel": "23 Nov 2026",
+    "provenance": {
+      "evidenceIds": [
+        "evidence-anthropic-working-with-ai-hiring-2026",
+        "evidence-anthropic-working-with-ai-contractors-2026"
+      ],
+      "pack": "ai-career-radar-2026",
+      "sourceIds": [
+        "source-anthropic-working-with-ai-2026"
+      ]
+    },
+    "scope": "world",
+    "globalVisibility": "contextual",
+    "canonicalOrigin": "ai-career-radar-2026"
   }
 ]

@@ -602,5 +602,33 @@
       "signals": []
     },
     "promotedToGlobal": []
+  },
+  {
+    "ingestId": "2026-12-01-career-radar-evidence-backfill",
+    "checkedAt": "2026-12-01",
+    "substantive": true,
+    "payloadHash": "639a114ce1cd454c3d73255bc0be99c29a04b30f7331ab13aeec236a539022cb",
+    "summary": "Projection backfill only: two previously accepted research publications, no new evidence, claims or signals. Curator impact score denotes supporting publication visibility, not empirical impact.",
+    "created": {
+      "sources": [],
+      "events": [
+        "borri-agentic-labor-research-2026",
+        "anthropic-working-with-ai-research-2026"
+      ],
+      "evidence": [],
+      "claims": [],
+      "signals": []
+    },
+    "updated": {
+      "sources": [],
+      "events": [],
+      "evidence": [],
+      "claims": [],
+      "signals": []
+    },
+    "promotedToGlobal": [
+      "borri-agentic-labor-research-2026",
+      "anthropic-working-with-ai-research-2026"
+    ]
   }
 ]

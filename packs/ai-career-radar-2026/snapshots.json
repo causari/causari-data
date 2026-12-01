@@ -1093,7 +1093,7 @@
   },
   {
     "date": "2026-12-01",
-    "substantive": false,
+    "substantive": true,
     "counts": {
       "up": 3,
       "down": 3,
@@ -1127,10 +1127,13 @@
         "mixed": 0
       }
     },
-    "newEventIds": [],
+    "newEventIds": [
+      "borri-agentic-labor-research-2026",
+      "anthropic-working-with-ai-research-2026"
+    ],
     "updatedEventIds": [],
     "newSignalIds": [],
     "updatedSignalIds": [],
-    "ingestId": "2026-12-01-0817-ai-job-watch-heartbeat"
+    "ingestId": "2026-12-01-career-radar-evidence-backfill"
   }
 ]

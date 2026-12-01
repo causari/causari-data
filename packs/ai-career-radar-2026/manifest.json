@@ -50,8 +50,8 @@
   },
   "monitoring": {
     "lastCheckedAt": "2026-12-01",
-    "latestSubstantiveAt": "2026-11-25",
+    "latestSubstantiveAt": "2026-12-01",
     "ingestionMode": "evidence-first-idempotent-v1",
-    "lastIngestId": "2026-12-01-0817-ai-job-watch-heartbeat"
+    "lastIngestId": "2026-12-01-career-radar-evidence-backfill"
   }
 }
