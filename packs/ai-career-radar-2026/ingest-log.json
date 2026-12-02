@@ -630,5 +630,32 @@
       "borri-agentic-labor-research-2026",
       "anthropic-working-with-ai-research-2026"
     ]
+  },
+  {
+    "ingestId": "2026-12-02-0817-oecd-ai-employment-survey",
+    "checkedAt": "2026-12-02",
+    "substantive": true,
+    "payloadHash": "86ca8873334900b32a420292ecdb24cf23437013500453e6588bd54eb7f903ef",
+    "summary": "OECD full policy brief released December 1, 2026: new employer and worker survey evidence across 13 OECD countries plus Japan. Employer-reported headcount changes and attribution are not administrative payroll, causal estimates or forecasts. Among AI adopters 39% report increases and 11% decreases; 12% of non-adopters report decreases. Only 9% of reducing adopters attribute a major role to AI (about 1% of all adopters). Early-career and low-skilled workers face concentrated reported risks. No numerical confidence or impact scores invented; evidence-only intake.",
+    "created": {
+      "sources": [
+        "source-oecd-ai-employment-survey-2026"
+      ],
+      "events": [],
+      "evidence": [
+        "evidence-oecd-ai-employment-headcount-2026",
+        "evidence-oecd-ai-employment-risk-2026"
+      ],
+      "claims": [],
+      "signals": []
+    },
+    "updated": {
+      "sources": [],
+      "events": [],
+      "evidence": [],
+      "claims": [],
+      "signals": []
+    },
+    "promotedToGlobal": []
   }
 ]

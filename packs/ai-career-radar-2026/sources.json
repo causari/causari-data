@@ -64,5 +64,14 @@
     "publishedAt": "2026-11-23",
     "url": "https://www.anthropic.com/research/working-with-ai",
     "notes": "Qualitative interviews; selected nonrandom sample of Anthropic enterprise customers in the US; vendor affiliation and self-report limit generalization."
+  },
+  {
+    "id": "source-oecd-ai-employment-survey-2026",
+    "title": "The employment impact of AI",
+    "publisher": "OECD",
+    "tier": "primary",
+    "publishedAt": "2026-12-01",
+    "url": "https://www.oecd.org/en/publications/the-employment-impact-of-ai_2d7de510-en/full-report.html",
+    "notes": "Over 8,000 employers and 22,000 workers; 13 OECD countries plus comparable Japanese survey. Self-reported outcomes; excludes employers that ceased operations."
   }
 ]
