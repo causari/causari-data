@@ -1,0 +1,41 @@
+{
+  "ingestId": "2026-12-02-0817-oecd-ai-employment-survey",
+  "checkedAt": "2026-12-02",
+  "summary": "OECD full policy brief released December 1, 2026: new employer and worker survey evidence across 13 OECD countries plus Japan. Employer-reported headcount changes and attribution are not administrative payroll, causal estimates or forecasts. Among AI adopters 39% report increases and 11% decreases; 12% of non-adopters report decreases. Only 9% of reducing adopters attribute a major role to AI (about 1% of all adopters). Early-career and low-skilled workers face concentrated reported risks. No numerical confidence or impact scores invented; evidence-only intake.",
+  "quality": {
+    "substantive": true,
+    "sourceReviewComplete": true,
+    "observedVsForecastSeparated": true,
+    "correlationCausalityReviewed": true
+  },
+  "sources": [
+    {
+      "id": "source-oecd-ai-employment-survey-2026",
+      "title": "The employment impact of AI",
+      "publisher": "OECD",
+      "tier": "primary",
+      "publishedAt": "2026-12-01",
+      "url": "https://www.oecd.org/en/publications/the-employment-impact-of-ai_2d7de510-en/full-report.html",
+      "notes": "Over 8,000 employers and 22,000 workers; 13 OECD countries plus comparable Japanese survey. Self-reported outcomes; excludes employers that ceased operations."
+    }
+  ],
+  "events": [],
+  "claims": [],
+  "evidence": [
+    {
+      "id": "evidence-oecd-ai-employment-headcount-2026",
+      "sourceId": "source-oecd-ai-employment-survey-2026",
+      "sourceTier": "primary",
+      "support": "Among AI-adopting employers, 39% report increased headcount and 11% decreased headcount in the past year; 12% of non-adopters report decreases. Of reducing adopters, 9% say AI played a major role, approximately 1% of all adopters. Self-report, not payroll or causal identification.",
+      "locator": "How is AI impacting overall headcount? Figure 1"
+    },
+    {
+      "id": "evidence-oecd-ai-employment-risk-2026",
+      "sourceId": "source-oecd-ai-employment-survey-2026",
+      "sourceTier": "primary",
+      "support": "OECD identifies concentrated risks for early-career and low-skilled workers. Among workers, 16% report being very or extremely worried about AI-related job loss in the next year; 8% report knowing of AI-related job losses in their organisation in the past year. These are distinct perceptions and reported experiences, not verified employment losses.",
+      "locator": "How do workers and employers expect AI to impact employment in future?"
+    }
+  ],
+  "signals": []
+}
