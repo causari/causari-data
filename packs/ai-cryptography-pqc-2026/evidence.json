@@ -1,0 +1,66 @@
+[
+  {
+    "id": "evidence-pqc-standards",
+    "sourceId": "source-pqc-nist",
+    "sourceTier": "primary",
+    "support": "FIPS 203, 204 and 205 were approved August 13, 2024.",
+    "supportType": "supports",
+    "confidence": 0.96
+  },
+  {
+    "id": "evidence-pqc-private-review",
+    "sourceId": "source-pqc-cirg",
+    "sourceTier": "independent",
+    "support": "Reviewers received Anthropic mathematical results November 16 before public assessment.",
+    "supportType": "supports",
+    "confidence": 0.96
+  },
+  {
+    "id": "evidence-pqc-theory",
+    "sourceId": "source-pqc-cirg",
+    "sourceTier": "independent",
+    "support": "The asymptotic quantum result is vastly more expensive than prior attacks at NIST parameter sets; no classical lattice improvement was reported by Anthropic.",
+    "supportType": "qualifies",
+    "confidence": 0.96
+  },
+  {
+    "id": "evidence-pqc-technical-limit",
+    "sourceId": "source-pqc-cloudflare",
+    "sourceTier": "primary",
+    "support": "Cloudflare reports four papers and concludes the published attacks do not threaten deployed cryptosystems in practice.",
+    "supportType": "limits",
+    "confidence": 0.96
+  },
+  {
+    "id": "evidence-pqc-uk-guidance",
+    "sourceId": "source-pqc-ncsc",
+    "sourceTier": "primary",
+    "support": "NCSC retains PQC migration advice and recommends crypto agility.",
+    "supportType": "supports",
+    "confidence": 0.96
+  },
+  {
+    "id": "evidence-pqc-disclosure",
+    "sourceId": "source-pqc-nsa",
+    "sourceTier": "primary",
+    "support": "Agencies report discoveries affecting some cryptography but assess no immediate widespread threat; public text omits specific algorithms and practical capability.",
+    "supportType": "qualifies",
+    "confidence": 0.96
+  },
+  {
+    "id": "evidence-pqc-coalition",
+    "sourceId": "source-pqc-industry",
+    "sourceTier": "primary",
+    "support": "Eight named companies endorse US guidance to accelerate NIST PQC migration.",
+    "supportType": "supports",
+    "confidence": 0.96
+  },
+  {
+    "id": "evidence-pqc-ceo",
+    "sourceId": "source-pqc-reuters",
+    "sourceTier": "media",
+    "support": "Reuters reports the CEO said a serious issue had been briefed but details were unavailable.",
+    "supportType": "qualifies",
+    "confidence": 0.96
+  }
+]

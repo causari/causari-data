@@ -7989,5 +7989,151 @@
     "scope": "world",
     "globalVisibility": "contextual",
     "canonicalOrigin": "ai-career-radar-2026"
+  },
+  {
+    "id": "nist-first-pqc-standards-2024",
+    "title": "NIST finalizes first post-quantum standards",
+    "title_vi": "NIST ban hành ba chuẩn mật mã hậu lượng tử đầu tiên",
+    "description": "NIST finalized FIPS 203, 204 and 205, providing standardized key establishment and digital signatures resistant to known quantum attacks. These standards established the concrete migration target later endorsed by industry.",
+    "description_vi": "NIST ban hành FIPS 203, 204 và 205, tạo nền tảng chuẩn hóa cho thiết lập khóa và chữ ký số chống các tấn công lượng tử đã biết. Đây là đích chuyển đổi được ngành công nghệ ủng hộ sau đó.",
+    "yearNum": 2024,
+    "yearLabel": "2024-08-13",
+    "date": "2024-08-13",
+    "dateLabel": "2024-08-13",
+    "precision": "day",
+    "domains": [
+      "technology",
+      "systems"
+    ],
+    "impactScore": 0.8,
+    "knowledgeLayer": "world",
+    "globalVisibility": "major",
+    "scope": "world",
+    "tags": [
+      "cryptography",
+      "pqc",
+      "cybersecurity",
+      "ai"
+    ],
+    "status": "completed",
+    "entities": [
+      "NIST",
+      "ML-KEM",
+      "ML-DSA",
+      "SLH-DSA"
+    ],
+    "sources": [
+      {
+        "type": "official",
+        "citation": "NIST — NIST releases first three final PQC standards",
+        "url": "https://csrc.nist.gov/news/2024/postquantum-cryptography-fips-approved",
+        "reliability": 0.98
+      }
+    ],
+    "canonicalOrigin": "core"
+  },
+  {
+    "id": "us-ai-cryptography-disclosure-response-2026",
+    "title": "US agencies respond to AI cryptography discoveries",
+    "title_vi": "Mỹ cảnh báo về khám phá mật mã của AI",
+    "description": "ONCD, NSA and CISA reported disclosures from US frontier AI companies affecting some cryptography in use. Their public assessment was that recent advances did not pose an immediate widespread threat; the affected algorithms and practical attack capabilities were not specified. They urged accelerated infrastructure upgrades.",
+    "description_vi": "ONCD, NSA và CISA thông báo đã nhận các khám phá từ công ty AI ảnh hưởng đến một số hệ thống mật mã. Theo đánh giá công khai của họ, chưa có đe dọa tức thời trên diện rộng; thuật toán cụ thể và khả năng tấn công thực tế chưa được nêu. Các cơ quan kêu gọi đẩy nhanh nâng cấp hạ tầng.",
+    "yearNum": 2026,
+    "yearLabel": "2026-12-02",
+    "date": "2026-12-02",
+    "dateLabel": "2026-12-02",
+    "precision": "day",
+    "domains": [
+      "technology",
+      "systems"
+    ],
+    "impactScore": 0.79,
+    "knowledgeLayer": "world",
+    "globalVisibility": "contextual",
+    "scope": "world",
+    "tags": [
+      "cryptography",
+      "pqc",
+      "cybersecurity",
+      "ai"
+    ],
+    "status": "completed",
+    "entities": [
+      "ONCD",
+      "NSA",
+      "CISA"
+    ],
+    "sources": [
+      {
+        "type": "official",
+        "citation": "ONCD / NSA / CISA — Joint statement on recent advances in cryptographic and cybersecurity capabilities",
+        "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/",
+        "reliability": 0.98
+      }
+    ],
+    "canonicalOrigin": "core"
+  },
+  {
+    "id": "big-tech-joint-pqc-transition-2026",
+    "title": "Eight tech companies urge accelerated PQC migration",
+    "title_vi": "Tám tập đoàn công nghệ thúc đẩy chuyển đổi PQC",
+    "description": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle endorsed US guidance to accelerate adoption of NIST PQC standards. The coordinated statement marks a major security-policy response to advancing AI and quantum threats, not confirmation of a practical RSA break. Published December 2 US date; widely reported December 3.",
+    "description_vi": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI và Oracle ủng hộ hướng dẫn Mỹ đẩy nhanh áp dụng chuẩn PQC của NIST. Đây là mốc phối hợp an ninh trước rủi ro AI và lượng tử, không phải xác nhận RSA đã bị phá. Công bố ngày 2/12 theo ngày tại Mỹ, đưa tin rộng rãi ngày 3/12.",
+    "yearNum": 2026,
+    "yearLabel": "2026-12-02",
+    "date": "2026-12-02",
+    "dateLabel": "2026-12-02",
+    "precision": "day",
+    "domains": [
+      "technology",
+      "systems"
+    ],
+    "impactScore": 0.84,
+    "knowledgeLayer": "world",
+    "globalVisibility": "major",
+    "scope": "world",
+    "tags": [
+      "cryptography",
+      "pqc",
+      "cybersecurity",
+      "ai"
+    ],
+    "status": "completed",
+    "entities": [
+      "Amazon",
+      "Anthropic",
+      "Apple",
+      "Cloudflare",
+      "Google",
+      "Microsoft",
+      "OpenAI",
+      "Oracle"
+    ],
+    "sources": [
+      {
+        "type": "official",
+        "citation": "Anthropic (joint signatories) — Joint statement on transition to post-quantum cryptography",
+        "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+        "reliability": 0.98
+      },
+      {
+        "type": "news",
+        "citation": "Reuters — Big Tech warns world to adopt advanced encryption as AI advances",
+        "url": "https://www.reuters.com/business/retail-consumer/us-tech-companies-tell-organizations-migrate-advanced-encryption-as-soon-2026-12-03/",
+        "reliability": 0.9
+      },
+      {
+        "type": "official",
+        "citation": "ONCD / NSA / CISA — Joint statement on recent advances in cryptographic and cybersecurity capabilities",
+        "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/",
+        "reliability": 0.98
+      }
+    ],
+    "canonicalOrigin": "core",
+    "nextWatchpoints": [
+      "Independent reproducible evidence of a practical break at deployed parameters",
+      "Official changes to NIST recommendations",
+      "Vendor migration milestones and compatibility"
+    ]
   }
 ]

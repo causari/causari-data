@@ -1,0 +1,58 @@
+[
+  {
+    "id": "source-pqc-nist",
+    "publisher": "NIST",
+    "title": "NIST releases first three final PQC standards",
+    "url": "https://csrc.nist.gov/news/2024/postquantum-cryptography-fips-approved",
+    "publishedAt": "2024-08-13",
+    "tier": "primary"
+  },
+  {
+    "id": "source-pqc-cirg",
+    "publisher": "Cryptography Incident Review Group",
+    "title": "Initial assessment of Anthropic's lattice cryptography findings",
+    "url": "https://cirg.org/statements/1/",
+    "publishedAt": "2026-11-30",
+    "tier": "independent"
+  },
+  {
+    "id": "source-pqc-cloudflare",
+    "publisher": "Cloudflare",
+    "title": "Post-quantum cryptography is still safe",
+    "url": "https://blog.cloudflare.com/pq-is-still-safe/",
+    "publishedAt": "2026-12-01",
+    "tier": "primary"
+  },
+  {
+    "id": "source-pqc-ncsc",
+    "publisher": "UK NCSC",
+    "title": "Statement on recent post-quantum cryptography research",
+    "url": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
+    "publishedAt": "2026-12-01",
+    "tier": "primary"
+  },
+  {
+    "id": "source-pqc-nsa",
+    "publisher": "ONCD / NSA / CISA",
+    "title": "Joint statement on recent advances in cryptographic and cybersecurity capabilities",
+    "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/",
+    "publishedAt": "2026-12-02",
+    "tier": "primary"
+  },
+  {
+    "id": "source-pqc-industry",
+    "publisher": "Anthropic (joint signatories)",
+    "title": "Joint statement on transition to post-quantum cryptography",
+    "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+    "publishedAt": "2026-12-02",
+    "tier": "primary"
+  },
+  {
+    "id": "source-pqc-reuters",
+    "publisher": "Reuters",
+    "title": "Big Tech warns world to adopt advanced encryption as AI advances",
+    "url": "https://www.reuters.com/business/retail-consumer/us-tech-companies-tell-organizations-migrate-advanced-encryption-as-soon-2026-12-03/",
+    "publishedAt": "2026-12-03",
+    "tier": "media"
+  }
+]

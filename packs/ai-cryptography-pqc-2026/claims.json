@@ -1,0 +1,100 @@
+[
+  {
+    "id": "claim-pqc-standards",
+    "text": "NIST finalized three PQC standards in August 2024.",
+    "kind": "fact",
+    "status": "observed",
+    "confidence": 0.99,
+    "eventIds": [
+      "nist-first-pqc-standards-2024"
+    ],
+    "evidenceIds": [
+      "evidence-pqc-standards"
+    ]
+  },
+  {
+    "id": "claim-pqc-disclosure-review",
+    "text": "CIRG reports receiving findings on November 16.",
+    "kind": "fact",
+    "status": "observed",
+    "confidence": 0.98,
+    "eventIds": [
+      "pqc-anthropic-private-review-2026"
+    ],
+    "evidenceIds": [
+      "evidence-pqc-private-review"
+    ]
+  },
+  {
+    "id": "claim-pqc-theory",
+    "text": "Published structured-lattice findings are asymptotic quantum results, not practical breaks at deployed parameters.",
+    "kind": "fact",
+    "status": "official-finding",
+    "confidence": 0.98,
+    "eventIds": [
+      "pqc-anthropic-lattice-research-2026",
+      "pqc-cloudflare-ncsc-assessment-2026"
+    ],
+    "evidenceIds": [
+      "evidence-pqc-theory",
+      "evidence-pqc-technical-limit"
+    ]
+  },
+  {
+    "id": "claim-pqc-uk-advice",
+    "text": "UK NCSC maintains existing PQC migration advice.",
+    "kind": "fact",
+    "status": "official-finding",
+    "confidence": 0.99,
+    "eventIds": [
+      "pqc-cloudflare-ncsc-assessment-2026"
+    ],
+    "evidenceIds": [
+      "evidence-pqc-uk-guidance"
+    ]
+  },
+  {
+    "id": "claim-pqc-us-disclosure",
+    "text": "US agencies state that private AI discoveries affect some cryptography but do not currently pose an immediate widespread threat.",
+    "kind": "fact",
+    "status": "official-finding",
+    "confidence": 0.99,
+    "eventIds": [
+      "us-ai-cryptography-disclosure-response-2026"
+    ],
+    "evidenceIds": [
+      "evidence-pqc-disclosure"
+    ]
+  },
+  {
+    "id": "claim-pqc-coalition",
+    "text": "Eight companies publicly endorse faster NIST PQC adoption.",
+    "kind": "fact",
+    "status": "observed",
+    "confidence": 0.99,
+    "eventIds": [
+      "big-tech-joint-pqc-transition-2026"
+    ],
+    "evidenceIds": [
+      "evidence-pqc-coalition"
+    ]
+  },
+  {
+    "id": "claim-pqc-rsa-evidence-gap",
+    "text": "As of 2026-12-03 the reviewed public statements do not establish a practical RSA-2048 or ECC break on classical computers. This is a public evidence gap, not a finding about undisclosed research.",
+    "kind": "interpretation",
+    "status": "evidence-gap",
+    "confidence": 0.96,
+    "eventIds": [
+      "us-ai-cryptography-disclosure-response-2026",
+      "big-tech-joint-pqc-transition-2026",
+      "pqc-cloudflare-ceo-public-warning-2026"
+    ],
+    "evidenceIds": [
+      "evidence-pqc-disclosure",
+      "evidence-pqc-coalition",
+      "evidence-pqc-ceo",
+      "evidence-pqc-theory"
+    ]
+  }
+]

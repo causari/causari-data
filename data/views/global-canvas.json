@@ -1,6 +1,6 @@
 {
   "id": "global-canvas-v1",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "title": "Causari Global Canvas",
   "description": "Curated projection of canonical Causari events for the default /app timeline. This is not the union of all packs.",
   "source": "data/events.json",
@@ -108,7 +108,10 @@
     "vllm",
     "cursor_ide",
     "borri-agentic-labor-research-2026",
-    "anthropic-working-with-ai-research-2026"
+    "anthropic-working-with-ai-research-2026",
+    "nist-first-pqc-standards-2024",
+    "us-ai-cryptography-disclosure-response-2026",
+    "big-tech-joint-pqc-transition-2026"
   ],
   "presentation": {
     "big-bang": {
@@ -485,6 +488,21 @@
       "lod": 2,
       "lane": "career",
       "tag": "AI-Career"
+    },
+    "nist-first-pqc-standards-2024": {
+      "lod": 1,
+      "lane": "modern-world",
+      "tag": "Cryptography"
+    },
+    "us-ai-cryptography-disclosure-response-2026": {
+      "lod": 2,
+      "lane": "modern-world",
+      "tag": "Cryptography"
+    },
+    "big-tech-joint-pqc-transition-2026": {
+      "lod": 1,
+      "lane": "modern-world",
+      "tag": "Cryptography"
     }
   },
   "promotedFromPacks": {
