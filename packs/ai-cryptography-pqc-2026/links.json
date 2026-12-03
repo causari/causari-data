@@ -1,0 +1,71 @@
+[
+  {
+    "id": "nist-first-pqc-standards-2024--enabled-->big-tech-joint-pqc-transition-2026",
+    "fromEvent": "nist-first-pqc-standards-2024",
+    "toEvent": "big-tech-joint-pqc-transition-2026",
+    "relationship": "enabled",
+    "confidence": 0.97,
+    "evidence": "The industry statement explicitly names NIST standards as the migration target; their prior publication made a standardized migration path available.",
+    "sources": [
+      {
+        "type": "official",
+        "citation": "NIST — NIST releases first three final PQC standards",
+        "url": "https://csrc.nist.gov/news/2024/postquantum-cryptography-fips-approved",
+        "reliability": 0.98
+      },
+      {
+        "type": "official",
+        "citation": "Anthropic (joint signatories) — Joint statement on transition to post-quantum cryptography",
+        "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+        "reliability": 0.98
+      }
+    ],
+    "scope": "world"
+  },
+  {
+    "id": "us-ai-cryptography-disclosure-response-2026--caused-->big-tech-joint-pqc-transition-2026",
+    "fromEvent": "us-ai-cryptography-disclosure-response-2026",
+    "toEvent": "big-tech-joint-pqc-transition-2026",
+    "relationship": "caused",
+    "confidence": 0.92,
+    "evidence": "The eight-company statement explicitly endorses the US government's guidance and calls for accelerated implementation. This establishes the response relationship, not the origin of undisclosed discoveries.",
+    "sources": [
+      {
+        "type": "official",
+        "citation": "ONCD / NSA / CISA — Joint statement on recent advances in cryptographic and cybersecurity capabilities",
+        "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/",
+        "reliability": 0.98
+      },
+      {
+        "type": "official",
+        "citation": "Anthropic (joint signatories) — Joint statement on transition to post-quantum cryptography",
+        "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+        "reliability": 0.98
+      }
+    ],
+    "scope": "world"
+  },
+  {
+    "id": "pqc-anthropic-lattice-research-2026--caused-->pqc-cloudflare-ncsc-assessment-2026",
+    "fromEvent": "pqc-anthropic-lattice-research-2026",
+    "toEvent": "pqc-cloudflare-ncsc-assessment-2026",
+    "relationship": "caused",
+    "confidence": 0.98,
+    "evidence": "Both Cloudflare and NCSC explicitly issued technical assessments in response to the November 30 papers.",
+    "sources": [
+      {
+        "type": "official",
+        "citation": "Cloudflare — Post-quantum cryptography is still safe",
+        "url": "https://blog.cloudflare.com/pq-is-still-safe/",
+        "reliability": 0.98
+      },
+      {
+        "type": "official",
+        "citation": "UK NCSC — Statement on recent post-quantum cryptography research",
+        "url": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
+        "reliability": 0.98
+      }
+    ],
+    "scope": "world"
+  }
+]

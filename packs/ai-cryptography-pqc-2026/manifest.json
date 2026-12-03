@@ -1,0 +1,35 @@
+{
+  "id": "ai-cryptography-pqc-2026",
+  "version": "0.1.0",
+  "title": "AI-driven Cryptographic Risk & PQC Transition",
+  "title_vi": "Rủi ro mật mã do AI và chuyển đổi PQC",
+  "description": "Evidence-first timeline of AI-assisted cryptanalysis, public assessments and coordinated migration policy; no assertion of a practical RSA break.",
+  "language": "en",
+  "defaultLocale": "vi",
+  "localizations": [
+    "en",
+    "vi"
+  ],
+  "temporalMode": "incident-timeline",
+  "graphMode": "event-claim-evidence",
+  "updateCadence": "event-driven",
+  "asOf": "2026-12-03",
+  "files": {
+    "events": "events.json",
+    "eventRefs": "event-refs.json",
+    "links": "links.json",
+    "insights": "insights.json",
+    "claims": "claims.json",
+    "evidence": "evidence.json",
+    "sources": "sources.json"
+  },
+  "eventSource": {
+    "mode": "canonical-refs",
+    "canonicalEvents": "data/events.json",
+    "refs": "event-refs.json"
+  },
+  "quality": {
+    "reviewStatus": "research-preview",
+    "sourcePolicy": "Primary statements and independent technical assessments; separate attributed claims from verified milestones."
+  }
+}
