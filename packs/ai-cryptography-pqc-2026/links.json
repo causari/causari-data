@@ -46,23 +46,6 @@
     "scope": "world"
   },
   {
-    "id": "pqc-anthropic-private-review-2026--enabled-->pqc-anthropic-lattice-research-2026",
-    "fromEvent": "pqc-anthropic-private-review-2026",
-    "toEvent": "pqc-anthropic-lattice-research-2026",
-    "relationship": "enabled",
-    "confidence": 0.75,
-    "evidence": "CIRG reports receiving the findings before its public November 30 assessment; advance disclosure enabled review accompanying publication.",
-    "sources": [
-      {
-        "type": "independent-review",
-        "citation": "Cryptography Incident Review Group — Initial assessment of Anthropic's lattice cryptography findings",
-        "url": "https://cirg.org/statements/1/",
-        "reliability": 0.98
-      }
-    ],
-    "scope": "world"
-  },
-  {
     "id": "pqc-anthropic-lattice-research-2026--caused-->pqc-cloudflare-ncsc-assessment-2026",
     "fromEvent": "pqc-anthropic-lattice-research-2026",
     "toEvent": "pqc-cloudflare-ncsc-assessment-2026",

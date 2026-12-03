@@ -8135,5 +8135,178 @@
       "Official changes to NIST recommendations",
       "Vendor migration milestones and compatibility"
     ]
+  },
+  {
+    "id": "pqc-anthropic-private-review-2026",
+    "title": "Anthropic shares lattice findings with cryptographers",
+    "title_vi": "Anthropic chia sẻ kết quả với chuyên gia mật mã",
+    "description": "CIRG reports that Anthropic shared mathematical results with several reviewers on November 16, before the public assessment. The disclosure enabled expert scrutiny.",
+    "description_vi": "CIRG cho biết Anthropic chia sẻ kết quả toán học với một số chuyên gia ngày 16/11, trước khi công bố đánh giá.",
+    "yearNum": 2026,
+    "yearLabel": "2026-11-16",
+    "date": "2026-11-16",
+    "dateLabel": "2026-11-16",
+    "precision": "day",
+    "domains": [
+      "technology",
+      "systems"
+    ],
+    "impactScore": 0.58,
+    "knowledgeLayer": "world",
+    "globalVisibility": "pack-only",
+    "scope": "world",
+    "tags": [
+      "cryptography",
+      "pqc",
+      "cybersecurity",
+      "ai"
+    ],
+    "status": "completed",
+    "entities": [
+      "Anthropic",
+      "CIRG"
+    ],
+    "sources": [
+      {
+        "type": "independent-review",
+        "citation": "Cryptography Incident Review Group — Initial assessment of Anthropic's lattice cryptography findings",
+        "url": "https://cirg.org/statements/1/",
+        "reliability": 0.98
+      }
+    ],
+    "canonicalOrigin": "ai-cryptography-pqc-2026"
+  },
+  {
+    "id": "pqc-anthropic-lattice-research-2026",
+    "title": "Anthropic publishes lattice cryptography research",
+    "title_vi": "Anthropic công bố nghiên cứu mật mã lattice",
+    "description": "Four papers include an asymptotic improvement to theoretical quantum attacks on structured lattice problems. CIRG finds the method vastly more costly than known attacks at deployed NIST parameters; results on unstructured lattices strengthen theoretical confidence.",
+    "description_vi": "Bốn nghiên cứu gồm cải tiến tiệm cận cho tấn công lượng tử lý thuyết trên lattice có cấu trúc. CIRG đánh giá chi phí ở tham số NIST đang dùng lớn hơn rất nhiều so với tấn công đã biết; kết quả về lattice không cấu trúc củng cố niềm tin lý thuyết.",
+    "yearNum": 2026,
+    "yearLabel": "2026-11-30",
+    "date": "2026-11-30",
+    "dateLabel": "2026-11-30",
+    "precision": "day",
+    "domains": [
+      "technology",
+      "systems",
+      "science"
+    ],
+    "impactScore": 0.73,
+    "knowledgeLayer": "evidence",
+    "globalVisibility": "pack-only",
+    "scope": "world",
+    "tags": [
+      "cryptography",
+      "pqc",
+      "cybersecurity",
+      "ai"
+    ],
+    "status": "completed",
+    "entities": [
+      "Anthropic",
+      "CIRG"
+    ],
+    "sources": [
+      {
+        "type": "independent-review",
+        "citation": "Cryptography Incident Review Group — Initial assessment of Anthropic's lattice cryptography findings",
+        "url": "https://cirg.org/statements/1/",
+        "reliability": 0.98
+      },
+      {
+        "type": "official",
+        "citation": "Cloudflare — Post-quantum cryptography is still safe",
+        "url": "https://blog.cloudflare.com/pq-is-still-safe/",
+        "reliability": 0.98
+      }
+    ],
+    "canonicalOrigin": "ai-cryptography-pqc-2026"
+  },
+  {
+    "id": "pqc-cloudflare-ncsc-assessment-2026",
+    "title": "Cloudflare and NCSC assess practical limits",
+    "title_vi": "Cloudflare và NCSC đánh giá giới hạn thực tế",
+    "description": "Cloudflare and the UK NCSC assess the published research as theoretical, not a practical threat to ML-KEM or ML-DSA. NCSC retains its migration advice and emphasizes cryptographic agility.",
+    "description_vi": "Cloudflare và NCSC Anh đánh giá nghiên cứu đã công bố mang tính lý thuyết, chưa đe dọa thực tế ML-KEM hoặc ML-DSA. NCSC giữ nguyên khuyến nghị chuyển đổi và nhấn mạnh khả năng linh hoạt mật mã.",
+    "yearNum": 2026,
+    "yearLabel": "2026-12-01",
+    "date": "2026-12-01",
+    "dateLabel": "2026-12-01",
+    "precision": "day",
+    "domains": [
+      "technology",
+      "systems"
+    ],
+    "impactScore": 0.66,
+    "knowledgeLayer": "evidence",
+    "globalVisibility": "pack-only",
+    "scope": "world",
+    "tags": [
+      "cryptography",
+      "pqc",
+      "cybersecurity",
+      "ai"
+    ],
+    "status": "completed",
+    "entities": [
+      "Cloudflare",
+      "UK NCSC"
+    ],
+    "sources": [
+      {
+        "type": "official",
+        "citation": "Cloudflare — Post-quantum cryptography is still safe",
+        "url": "https://blog.cloudflare.com/pq-is-still-safe/",
+        "reliability": 0.98
+      },
+      {
+        "type": "official",
+        "citation": "UK NCSC — Statement on recent post-quantum cryptography research",
+        "url": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
+        "reliability": 0.98
+      }
+    ],
+    "canonicalOrigin": "ai-cryptography-pqc-2026"
+  },
+  {
+    "id": "pqc-cloudflare-ceo-public-warning-2026",
+    "title": "Cloudflare CEO warning reported publicly",
+    "title_vi": "Cảnh báo của CEO Cloudflare được đưa tin",
+    "description": "Reuters reported that Matthew Prince said Cloudflare had been briefed on a serious issue and urged urgent migration, without revealing details. His remarks do not independently demonstrate a practical RSA or ECC break.",
+    "description_vi": "Reuters đưa tin Matthew Prince nói Cloudflare đã nhận thông tin về vấn đề nghiêm trọng và thúc giục chuyển đổi, nhưng không tiết lộ chi tiết. Phát biểu không chứng minh độc lập RSA hoặc ECC đã bị phá trong thực tế.",
+    "yearNum": 2026,
+    "yearLabel": "2026-12-03",
+    "date": "2026-12-03",
+    "dateLabel": "2026-12-03",
+    "precision": "day",
+    "domains": [
+      "technology",
+      "systems"
+    ],
+    "impactScore": 0.61,
+    "knowledgeLayer": "world",
+    "globalVisibility": "pack-only",
+    "scope": "world",
+    "tags": [
+      "cryptography",
+      "pqc",
+      "cybersecurity",
+      "ai"
+    ],
+    "status": "completed",
+    "entities": [
+      "Cloudflare",
+      "Matthew Prince"
+    ],
+    "sources": [
+      {
+        "type": "news",
+        "citation": "Reuters — Big Tech warns world to adopt advanced encryption as AI advances",
+        "url": "https://www.reuters.com/business/retail-consumer/us-tech-companies-tell-organizations-migrate-advanced-encryption-as-soon-2026-12-03/",
+        "reliability": 0.9
+      }
+    ],
+    "canonicalOrigin": "ai-cryptography-pqc-2026"
   }
 ]
