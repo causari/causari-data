@@ -657,5 +657,27 @@
       "signals": []
     },
     "promotedToGlobal": []
+  },
+  {
+    "ingestId": "2026-12-03-0833-ai-job-watch-heartbeat",
+    "checkedAt": "2026-12-03",
+    "substantive": false,
+    "payloadHash": "57f4541bf5a278cc60cee83fd70b1f060e3da4023be65db4d39dcb07462bab92",
+    "summary": "Targeted primary-source and academic search since December 2 found no material new verified evidence. OECD December 1 survey already accepted in December 2 intake. December 2 secondary coverage of junior/senior employment cites Stanford working paper revised November 5 and Anthropic November 23 interviews, not new research releases. Stanford older paper is a potential historical coverage gap, not a new daily signal. Borri and IMF research previously reviewed. No new causal employment claim; postings, employment records, exposure, adoption, automation, survey and forecast remain distinct.",
+    "created": {
+      "sources": [],
+      "events": [],
+      "evidence": [],
+      "claims": [],
+      "signals": []
+    },
+    "updated": {
+      "sources": [],
+      "events": [],
+      "evidence": [],
+      "claims": [],
+      "signals": []
+    },
+    "promotedToGlobal": []
   }
 ]
