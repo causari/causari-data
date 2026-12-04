@@ -679,5 +679,34 @@
       "signals": []
     },
     "promotedToGlobal": []
+  },
+  {
+    "ingestId": "2026-12-04-0833-ai-job-watch-wef-challenger",
+    "checkedAt": "2026-12-04",
+    "substantive": true,
+    "payloadHash": "b7381a31c6c7aceb768b3c0e4862c35638a790f52045c73ca5bb28b3d23e03b6",
+    "summary": "New WEF Future of Jobs 2027 report (page dated Dec 2, press release dated Dec 3) and Challenger November job-cut announcements (Dec 3). WEF employer expectations and extrapolations are forecasts, not realized employment; Challenger counts announced plans and reported reasons, not payroll separations or causal attribution. Distinct from OECD survey already accepted. Evidence-only to avoid unsupported numerical confidence and event impact scores; no global promotion.",
+    "created": {
+      "sources": [
+        "source-wef-future-of-jobs-2027",
+        "source-challenger-job-cuts-november-2026"
+      ],
+      "events": [],
+      "evidence": [
+        "evidence-wef-2027-ai-job-projections",
+        "evidence-wef-2027-training-gap",
+        "evidence-challenger-november-2026-ai-announced-cuts"
+      ],
+      "claims": [],
+      "signals": []
+    },
+    "updated": {
+      "sources": [],
+      "events": [],
+      "evidence": [],
+      "claims": [],
+      "signals": []
+    },
+    "promotedToGlobal": []
   }
 ]

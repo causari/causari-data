@@ -73,5 +73,23 @@
     "publishedAt": "2026-12-01",
     "url": "https://www.oecd.org/en/publications/the-employment-impact-of-ai_2d7de510-en/full-report.html",
     "notes": "Over 8,000 employers and 22,000 workers; 13 OECD countries plus comparable Japanese survey. Self-reported outcomes; excludes employers that ceased operations."
+  },
+  {
+    "id": "source-wef-future-of-jobs-2027",
+    "title": "The Future of Jobs Report 2027",
+    "publisher": "World Economic Forum",
+    "tier": "primary",
+    "publishedAt": "2026-12-02",
+    "url": "https://www.weforum.org/publications/the-future-of-jobs-report-2027",
+    "notes": "Employer survey of over 1,500 major employers representing over 24 million workers in 55 economies and 28 industries; expectations for 2027–2032, not realized outcomes. Press release dated Dec 3."
+  },
+  {
+    "id": "source-challenger-job-cuts-november-2026",
+    "title": "Challenger Report: November 2026 Job Cut Plans Rise 71%",
+    "publisher": "Challenger, Gray & Christmas",
+    "tier": "primary",
+    "publishedAt": "2026-12-03",
+    "url": "https://www.challengergray.com/blog/challenger-report-november-2026-job-cut-plans-rise-71/",
+    "notes": "Industry tracker of announced US employer job-cut plans and reported reasons; not comprehensive administrative payroll or causal identification."
   }
 ]

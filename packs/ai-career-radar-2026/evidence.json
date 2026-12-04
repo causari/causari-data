@@ -128,5 +128,26 @@
     "sourceTier": "primary",
     "support": "OECD identifies concentrated risks for early-career and low-skilled workers. Among workers, 16% report being very or extremely worried about AI-related job loss in the next year; 8% report knowing of AI-related job losses in their organisation in the past year. These are distinct perceptions and reported experiences, not verified employment losses.",
     "locator": "How do workers and employers expect AI to impact employment in future?"
+  },
+  {
+    "id": "evidence-wef-2027-ai-job-projections",
+    "sourceId": "source-wef-future-of-jobs-2027",
+    "sourceTier": "primary",
+    "support": "WEF projects about 19 million jobs created and 18 million displaced by AI by 2032, versus 217 million created and 128 million displaced across all macrotrends. Employer expectations and extrapolation, not measured causal effects or realized jobs.",
+    "locator": "Key findings; Dec 3 press release, AI leads the forces reshaping jobs"
+  },
+  {
+    "id": "evidence-wef-2027-training-gap",
+    "sourceId": "source-wef-future-of-jobs-2027",
+    "sourceTier": "primary",
+    "support": "Employers expect 64 of every 100 workers to require training by 2032, with 14 unlikely to receive relevant training. 49% see early-career talent as increasingly strategically important. Expectations do not establish actual hiring or training outcomes.",
+    "locator": "Job transitions outlook; Workforce strategies outlook"
+  },
+  {
+    "id": "evidence-challenger-november-2026-ai-announced-cuts",
+    "sourceId": "source-challenger-job-cuts-november-2026",
+    "sourceTier": "primary",
+    "support": "US employers announced 75,321 planned cuts in November, of which 20,992 (28%) cited AI, versus 1,265 in October. Year-to-date AI-cited announcements reached 142,393, up 160% year on year, while all announced cuts fell 41%. Announcements and stated reasons are not verified separations or independent causal estimates.",
+    "locator": "Why are companies cutting?; Table 4"
   }
 ]
