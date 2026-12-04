@@ -1,0 +1,57 @@
+{
+  "ingestId": "2026-12-04-0833-ai-job-watch-wef-challenger",
+  "checkedAt": "2026-12-04",
+  "summary": "New WEF Future of Jobs 2027 report (page dated Dec 2, press release dated Dec 3) and Challenger November job-cut announcements (Dec 3). WEF employer expectations and extrapolations are forecasts, not realized employment; Challenger counts announced plans and reported reasons, not payroll separations or causal attribution. Distinct from OECD survey already accepted. Evidence-only to avoid unsupported numerical confidence and event impact scores; no global promotion.",
+  "quality": {
+    "substantive": true,
+    "sourceReviewComplete": true,
+    "observedVsForecastSeparated": true,
+    "correlationCausalityReviewed": true
+  },
+  "sources": [
+    {
+      "id": "source-wef-future-of-jobs-2027",
+      "title": "The Future of Jobs Report 2027",
+      "publisher": "World Economic Forum",
+      "tier": "primary",
+      "publishedAt": "2026-12-02",
+      "url": "https://www.weforum.org/publications/the-future-of-jobs-report-2027",
+      "notes": "Employer survey of over 1,500 major employers representing over 24 million workers in 55 economies and 28 industries; expectations for 2027–2032, not realized outcomes. Press release dated Dec 3."
+    },
+    {
+      "id": "source-challenger-job-cuts-november-2026",
+      "title": "Challenger Report: November 2026 Job Cut Plans Rise 71%",
+      "publisher": "Challenger, Gray & Christmas",
+      "tier": "primary",
+      "publishedAt": "2026-12-03",
+      "url": "https://www.challengergray.com/blog/challenger-report-november-2026-job-cut-plans-rise-71/",
+      "notes": "Industry tracker of announced US employer job-cut plans and reported reasons; not comprehensive administrative payroll or causal identification."
+    }
+  ],
+  "events": [],
+  "claims": [],
+  "evidence": [
+    {
+      "id": "evidence-wef-2027-ai-job-projections",
+      "sourceId": "source-wef-future-of-jobs-2027",
+      "sourceTier": "primary",
+      "support": "WEF projects about 19 million jobs created and 18 million displaced by AI by 2032, versus 217 million created and 128 million displaced across all macrotrends. Employer expectations and extrapolation, not measured causal effects or realized jobs.",
+      "locator": "Key findings; Dec 3 press release, AI leads the forces reshaping jobs"
+    },
+    {
+      "id": "evidence-wef-2027-training-gap",
+      "sourceId": "source-wef-future-of-jobs-2027",
+      "sourceTier": "primary",
+      "support": "Employers expect 64 of every 100 workers to require training by 2032, with 14 unlikely to receive relevant training. 49% see early-career talent as increasingly strategically important. Expectations do not establish actual hiring or training outcomes.",
+      "locator": "Job transitions outlook; Workforce strategies outlook"
+    },
+    {
+      "id": "evidence-challenger-november-2026-ai-announced-cuts",
+      "sourceId": "source-challenger-job-cuts-november-2026",
+      "sourceTier": "primary",
+      "support": "US employers announced 75,321 planned cuts in November, of which 20,992 (28%) cited AI, versus 1,265 in October. Year-to-date AI-cited announcements reached 142,393, up 160% year on year, while all announced cuts fell 41%. Announcements and stated reasons are not verified separations or independent causal estimates.",
+      "locator": "Why are companies cutting?; Table 4"
+    }
+  ],
+  "signals": []
+}
