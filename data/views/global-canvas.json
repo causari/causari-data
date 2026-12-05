@@ -111,7 +111,9 @@
     "anthropic-working-with-ai-research-2026",
     "nist-first-pqc-standards-2024",
     "us-ai-cryptography-disclosure-response-2026",
-    "big-tech-joint-pqc-transition-2026"
+    "big-tech-joint-pqc-transition-2026",
+    "alibaba-qwen4-release-2026",
+    "google-medgemma2-release-2026"
   ],
   "presentation": {
     "big-bang": {
@@ -503,6 +505,16 @@
       "lod": 1,
       "lane": "modern-world",
       "tag": "Cryptography"
+    },
+    "alibaba-qwen4-release-2026": {
+      "lod": 2,
+      "lane": "modern-world",
+      "tag": "AI"
+    },
+    "google-medgemma2-release-2026": {
+      "lod": 2,
+      "lane": "modern-world",
+      "tag": "AI"
     }
   },
   "promotedFromPacks": {
