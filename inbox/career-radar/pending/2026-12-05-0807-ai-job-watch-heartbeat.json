@@ -1,0 +1,16 @@
+{
+  "ingestId": "2026-12-05-0807-ai-job-watch-heartbeat",
+  "checkedAt": "2026-12-05",
+  "summary": "Targeted review since December 4: BLS November employment situation released December 4 (https://www.dol.gov/newsroom/economicdata/empsit_12042026.pdf) estimates nonfarm payroll change -6,000, unemployment 4.0%, and combined September/October revisions -78,000. Major industries showed little or no monthly change. This is observed survey-based employment context, not postings, announced cuts, or evidence of AI attribution; no material AI-specific update identified. OECD December 1 and WEF/Challenger already ingested. No new causal claim or numerical score.",
+  "quality": {
+    "substantive": false,
+    "sourceReviewComplete": true,
+    "observedVsForecastSeparated": true,
+    "correlationCausalityReviewed": true
+  },
+  "sources": [],
+  "events": [],
+  "claims": [],
+  "evidence": [],
+  "signals": []
+}
