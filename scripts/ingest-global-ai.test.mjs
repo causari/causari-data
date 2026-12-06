@@ -1,0 +1,9 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {plan,hash} from './ingest-global-ai.mjs';
+const event={id:'test-only',title:'Fixture',description:'Synthetic test only.',yearNum:2026,yearLabel:'2026',precision:'day',date:'2026-12-06',domains:['technology'],tags:['test'],impactScore:.6,knowledgeLayer:'world',globalVisibility:'contextual',sources:[{type:'official',citation:'Fixture',url:'https://example.org/fixture'}]};
+const payload={ingestId:'fixture-one',checkedAt:'2026-12-06',sourceReviewComplete:true,dedupReviewed:true,items:[{action:'create',reason:'Fixture',impactRationale:'Fixture',event,includeInGlobal:true,presentation:{lod:2,lane:'modern-world',tag:'AI'}}]};
+const view={eventIds:[],presentation:{}};
+test('create and replay',()=>{const r=plan(payload,[],view,[]);assert.equal(r.events.length,1);assert.deepEqual(r.view.eventIds,['test-only']);assert.equal(plan(payload,r.events,r.view,r.log),null);assert.throws(()=>plan({...payload,checkedAt:'2026-12-07'},r.events,r.view,r.log),/collision/);assert.deepEqual(view.eventIds,[])});
+test('correction retains ID and audit',()=>{const r=plan(payload,[],view,[]);const p=structuredClone(payload);p.ingestId='fixture-two';p.items[0].action='correct';p.items[0].expectedEventHash=hash(r.events[0]);p.items[0].event.title='Corrected';const s=plan(p,r.events,r.view,r.log);assert.equal(s.events.length,1);assert.equal(s.events[0].title,'Corrected');assert.equal(s.log[1].changes[0].before.title,'Fixture');p.items[0].expectedEventHash='stale';assert.throws(()=>plan(p,r.events,r.view,r.log),/stale/)});
+test('reject missing sources, duplicate and heartbeat',()=>{const p=structuredClone(payload);p.items[0].event.sources=[];assert.throws(()=>plan(p,[],view,[]),/sources/);assert.throws(()=>plan({...payload,items:[...payload.items,...payload.items]},[],view,[]),/duplicate/);assert.throws(()=>plan({...payload,items:[]},[],view,[]),/substantive/)});
