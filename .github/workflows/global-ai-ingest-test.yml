@@ -1,0 +1,17 @@
+name: global-ai-ingest-test
+on:
+  pull_request:
+    paths:
+      - 'scripts/ingest-global-ai*'
+      - 'data/global-ai-ingest-log.json'
+      - '.github/workflows/global-ai-ingest-test.yml'
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - run: node --test scripts/ingest-global-ai.test.mjs
+      - run: node scripts/validate-global-projection.mjs
