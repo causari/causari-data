@@ -8308,5 +8308,87 @@
       }
     ],
     "canonicalOrigin": "ai-cryptography-pqc-2026"
+  },
+  {
+    "id": "alibaba-qwen4-release-2026",
+    "title": "Qwen4 open model weights released",
+    "title_vi": "Alibaba phát hành trọng số Qwen4",
+    "description": "The Qwen team announced availability of Qwen4-35B-A3B weights on Hugging Face and ModelScope on December 4. This expands options for independently hosted AI models; real-world performance and operating costs require separate evaluation.",
+    "description_vi": "Nhóm Qwen công bố trọng số Qwen4-35B-A3B trên Hugging Face và ModelScope ngày 4/12. Sự kiện mở rộng lựa chọn tự triển khai AI; hiệu năng và chi phí thực tế cần đánh giá riêng.",
+    "date": "2026-12-04",
+    "domains": [
+      "technology",
+      "systems"
+    ],
+    "tags": [
+      "ai",
+      "open-weights",
+      "qwen"
+    ],
+    "entities": [
+      "Alibaba",
+      "Qwen"
+    ],
+    "sources": [
+      {
+        "type": "official",
+        "citation": "Qwen team — Qwen4 repository, release news",
+        "url": "https://github.com/QwenLM/qwen4"
+      }
+    ],
+    "yearNum": 2026,
+    "yearLabel": "2026-12-04",
+    "dateLabel": "2026-12-04",
+    "precision": "day",
+    "impactScore": 0.6,
+    "knowledgeLayer": "world",
+    "globalVisibility": "contextual",
+    "scope": "world",
+    "status": "completed",
+    "canonicalOrigin": "core",
+    "provenance": {
+      "curationNote": "impactScore 0.60 is the lower bound of the schema's notable editorial category, not a measured source statistic; provisional pending review."
+    }
+  },
+  {
+    "id": "google-medgemma2-release-2026",
+    "title": "Google releases MedGemma 2",
+    "title_vi": "Google phát hành MedGemma 2",
+    "description": "Google announced general availability of MedGemma 2 on December 3, with native medical tool calling and two model sizes for server and edge use. The release supports development of tool-enabled healthcare workflows; it does not establish clinical effectiveness.",
+    "description_vi": "Google công bố MedGemma 2 ngày 3/12, hỗ trợ gọi công cụ y tế và hai kích cỡ model cho máy chủ và thiết bị biên. Đây là bước phát triển công cụ AI y tế, không phải bằng chứng hiệu quả lâm sàng.",
+    "date": "2026-12-03",
+    "domains": [
+      "technology",
+      "health"
+    ],
+    "tags": [
+      "ai",
+      "healthcare",
+      "tool-calling"
+    ],
+    "entities": [
+      "Google",
+      "MedGemma"
+    ],
+    "sources": [
+      {
+        "type": "official",
+        "citation": "Google Research — Introducing MedGemma 2",
+        "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/"
+      }
+    ],
+    "yearNum": 2026,
+    "yearLabel": "2026-12-03",
+    "dateLabel": "2026-12-03",
+    "precision": "day",
+    "impactScore": 0.6,
+    "knowledgeLayer": "world",
+    "globalVisibility": "contextual",
+    "scope": "world",
+    "status": "completed",
+    "canonicalOrigin": "core",
+    "provenance": {
+      "curationNote": "impactScore 0.60 is the lower bound of the schema's notable editorial category, not a measured source statistic; provisional pending review."
+    }
   }
 ]
