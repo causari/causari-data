@@ -1,4 +1,4 @@
-import {readFileSync,writeFileSync,mkdtempSync,cpSync,rmSync,renameSync,existsSync,mkdirSync} from 'node:fs';
+import {readFileSync,writeFileSync,mkdtempSync,cpSync,rmSync,renameSync,mkdirSync} from 'node:fs';
 import {tmpdir} from 'node:os';
 import {join} from 'node:path';
 import {fileURLToPath} from 'node:url';
@@ -11,7 +11,7 @@ const assert=(v,m)=>{if(!v)throw Error(m)};
 const str=x=>typeof x==='string'&&x.trim().length>0;
 const date=x=>typeof x==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(x)&&Number.isFinite(Date.parse(x))&&new Date(x).toISOString().slice(0,10)===x;
 export function plan(input,events,view,log){
- assert(input&&/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(input.ingestId)&&date(input.checkedAt),'invalid intake identity');
+ assert(input&&typeof input.ingestId==='string'&&/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(input.ingestId)&&date(input.checkedAt),'invalid intake identity');
  assert(input.sourceReviewComplete===true&&input.dedupReviewed===true,'review required');
  assert(Array.isArray(input.items)&&input.items.length>=1&&input.items.length<=5,'1–5 substantive items required');
  const digest=hash(input),prior=log.find(x=>x.ingestId===input.ingestId);
@@ -46,7 +46,6 @@ export {hash};
 if(process.argv[1]&&fileURLToPath(import.meta.url)===process.argv[1]){
  const args=process.argv.slice(2),file=args.find(x=>!x.startsWith('--'));assert(file,'intake file required');
  const paths=['data/events.json','data/views/global-canvas.json','data/global-ai-ingest-log.json'];
- const read=p=>JSON.parse(readFileSync(join(root,p),'utf8'));
  const originals=paths.map(p=>readFileSync(join(root,p)));
  const result=plan(JSON.parse(readFileSync(file,'utf8')),...originals.map(b=>JSON.parse(b)));
  if(!result){console.log('Idempotent no-op');process.exit(0)}
