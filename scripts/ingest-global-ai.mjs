@@ -1,4 +1,4 @@
-import {readFileSync,writeFileSync,mkdtempSync,cpSync,rmSync} from 'node:fs';
+import {readFileSync,writeFileSync,mkdtempSync,cpSync,rmSync,renameSync,existsSync,mkdirSync} from 'node:fs';
 import {tmpdir} from 'node:os';
 import {join} from 'node:path';
 import {fileURLToPath} from 'node:url';
@@ -47,13 +47,28 @@ if(process.argv[1]&&fileURLToPath(import.meta.url)===process.argv[1]){
  const args=process.argv.slice(2),file=args.find(x=>!x.startsWith('--'));assert(file,'intake file required');
  const paths=['data/events.json','data/views/global-canvas.json','data/global-ai-ingest-log.json'];
  const read=p=>JSON.parse(readFileSync(join(root,p),'utf8'));
- const result=plan(JSON.parse(readFileSync(file,'utf8')),...paths.map(read));
+ const originals=paths.map(p=>readFileSync(join(root,p)));
+ const result=plan(JSON.parse(readFileSync(file,'utf8')),...originals.map(b=>JSON.parse(b)));
  if(!result){console.log('Idempotent no-op');process.exit(0)}
  const values=[result.events,result.view,result.log],tmp=mkdtempSync(join(tmpdir(),'global-ai-'));
  try{for(const dir of ['data','packs','scripts','schema'])cpSync(join(root,dir),join(tmp,dir),{recursive:true});
  paths.forEach((p,i)=>writeFileSync(join(tmp,p),JSON.stringify(values[i],null,2)+'\n'));
  for(const script of ['validate-pack.mjs','validate-global-projection.mjs','audit-canonical-quality.mjs','causal-quality.mjs'])execFileSync(process.execPath,[join(tmp,'scripts',script)],{cwd:tmp,stdio:'inherit'});
- if(!args.includes('--dry-run'))paths.forEach((p,i)=>writeFileSync(join(root,p),JSON.stringify(values[i],null,2)+'\n'));
+ if(!args.includes('--dry-run')){
+  const lock=join(root,'.global-ai-ingest-lock');
+  mkdirSync(lock);
+  let started=false;
+  try{
+   paths.forEach((p,i)=>assert(readFileSync(join(root,p)).equals(originals[i]),'checkout changed during validation'));
+   paths.forEach((p,i)=>writeFileSync(join(lock,String(i)),originals[i]));
+   started=true;
+   paths.forEach((p,i)=>{const staged=join(lock,'next-'+i);writeFileSync(staged,JSON.stringify(values[i],null,2)+'\n');renameSync(staged,join(root,p));});
+   started=false;
+  }catch(error){
+   if(started){paths.forEach((p,i)=>writeFileSync(join(root,p),originals[i]));started=false;}
+   throw error;
+  }finally{if(!started)rmSync(lock,{recursive:true,force:true});}
+ }
  console.log(args.includes('--dry-run')?'Dry-run validated':'Applied; commit all three files together');
  }finally{rmSync(tmp,{recursive:true,force:true})}
 }
