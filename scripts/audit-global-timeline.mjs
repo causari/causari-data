@@ -27,7 +27,7 @@ export function audit(events,links,view){
     noSourceUrl:rows.filter(e=>!sources(e).some(url)),
     demoOnly:rows.filter(e=>sources(e).length&&sources(e).every(s=>s.type==='demo-seed')),
     evidenceAtOverview:rows.filter(e=>e.knowledgeLayer==='evidence'&&e.lod===0),
-    invalidLod:rows.filter(e=>!Number.isInteger(e.lod)||e.lod<0)
+    invalidLod:rows.filter(e=>!Number.isInteger(e.lod)||e.lod<0||e.lod>2)
   };
   return {version:1,canonical:{events:events.length,links:links.length},
     projection:metrics(rows),world:metrics(world),
@@ -65,6 +65,15 @@ function selfTest(){
   assert.deepEqual(compare(before,after).resolvedDebt.evidenceAtOverview,['b']);
   assert.deepEqual(compare(before,after).resolvedDebt.demoOnly,['a']);
   assert.deepEqual(compare(after,before).newDebt.demoOnly,['a']);
+  // A previously supported LOD must not silently graduate to an unsupported level.
+  for(const lod of [3,4,-1,1.5,undefined]){
+    const changed=audit([a,b,c],[],{...view,presentation:{...view.presentation,a:{lod}}});
+    assert.deepEqual(compare(before,changed).newDebt.invalidLod,['a']);
+  }
+  for(const lod of [0,1,2]){
+    const changed=audit([a,b,c],[],{...view,presentation:{...view.presentation,a:{lod}}});
+    assert.deepEqual(changed.debt.invalidLod,[]);
+  }
   assert.throws(()=>audit([],[],view),/Missing projected/);
   console.log('GT-01 self-test passed');
 }
