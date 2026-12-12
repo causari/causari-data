@@ -10,3 +10,14 @@ test('reject missing sources, duplicate and heartbeat',()=>{const p=structuredCl
 
 test('reject unsafe promotion and unreviewed input',()=>{for(const mutate of [p=>p.sourceReviewComplete=false,p=>p.items[0].event.globalVisibility='pack-only',p=>p.items[0].event.knowledgeLayer='forecast',p=>p.items[0].event.date='2026-02-30']){const p=structuredClone(payload);mutate(p);assert.throws(()=>plan(p,[],view,[]));}});
 test('reject overwrite, pack correction and source removal',()=>{const r=plan(payload,[],view,[]);const p=structuredClone(payload);p.ingestId='fixture-three';assert.throws(()=>plan(p,r.events,r.view,r.log),/mismatch/);p.items[0].action='correct';const old={...r.events[0],canonicalOrigin:'pack'};p.items[0].expectedEventHash=hash(old);assert.throws(()=>plan(p,[old],r.view,r.log),/pack-owned/);p.items[0].expectedEventHash=hash(r.events[0]);p.items[0].event.sources=[{type:'official',citation:'Other',url:'https://example.org/other'}];assert.throws(()=>plan(p,r.events,r.view,r.log),/preserve/);});
+
+test('reject unsupported presentation and evidence at overview',()=>{
+ for(const lod of [-1,3,4,1.5,undefined]){
+  const p=structuredClone(payload);p.items[0].presentation.lod=lod;
+  assert.throws(()=>plan(p,[],view,[]),/presentation/);
+ }
+ const p=structuredClone(payload);p.items[0].event.knowledgeLayer='evidence';p.items[0].presentation.lod=0;
+ assert.throws(()=>plan(p,[],view,[]),/presentation/);
+ p.items[0].presentation.lod=2;
+ assert.equal(plan(p,[],view,[]).view.presentation['test-only'].lod,2);
+});
