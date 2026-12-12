@@ -36,7 +36,7 @@ export function plan(input,events,view,log){
   assert(!old||!view.eventIds.includes(e.id)||item.includeInGlobal,'demotion requires separate review');
   const next={...e,canonicalOrigin:old?.canonicalOrigin||'core',provenance:{...old?.provenance,...e.provenance,globalAiIngestId:input.ingestId,impactRationale:item.impactRationale}};
   if(i<0)events.push(next);else events[i]=next;
-  if(item.includeInGlobal){assert(item.presentation&&Number.isInteger(item.presentation.lod)&&str(item.presentation.tag)&&str(item.presentation.lane),'presentation required');if(!view.eventIds.includes(e.id))view.eventIds.push(e.id);view.presentation[e.id]={...view.presentation[e.id],...item.presentation};}
+  if(item.includeInGlobal){assert(item.presentation&&Number.isInteger(item.presentation.lod)&&item.presentation.lod>=0&&item.presentation.lod<=2&&(e.knowledgeLayer!=='evidence'||item.presentation.lod>0)&&str(item.presentation.tag)&&str(item.presentation.lane),'presentation required');if(!view.eventIds.includes(e.id))view.eventIds.push(e.id);view.presentation[e.id]={...view.presentation[e.id],...item.presentation};}
   changes.push({id:e.id,action:item.action,reason:item.reason,before:old||null,afterHash:hash(next)});
  }
  log.push({ingestId:input.ingestId,checkedAt:input.checkedAt,hash:digest,changes});
