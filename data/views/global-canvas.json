@@ -1,6 +1,6 @@
 {
   "id": "global-canvas-v1",
-  "version": "1.6.0",
+  "version": "1.6.1",
   "title": "Causari Global Canvas",
   "description": "Curated projection of canonical Causari events for the default /app timeline. This is not the union of all packs.",
   "source": "data/events.json",
@@ -310,7 +310,7 @@
       "y": 105
     },
     "imf-asia-ai-labor-market-2026": {
-      "lod": 0,
+      "lod": 2,
       "lane": "career",
       "color": "#00f2ff",
       "tag": "AI-Career",
