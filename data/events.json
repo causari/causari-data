@@ -8390,5 +8390,147 @@
     "provenance": {
       "curationNote": "impactScore 0.60 is the lower bound of the schema's notable editorial category, not a measured source statistic; provisional pending review."
     }
+  },
+  {
+    "id": "lehman-brothers-bankruptcy-2008",
+    "title": "Lehman Brothers files for bankruptcy",
+    "title_vi": "Lehman Brothers nộp đơn phá sản",
+    "date": "2008-09-15",
+    "description": "Lehman Brothers filed for bankruptcy during the 2007–09 financial crisis. Its failure marks a major escalation of financial instability, not the beginning or sole cause of the crisis.",
+    "description_vi": "Lehman Brothers nộp đơn phá sản trong cuộc khủng hoảng tài chính 2007–2009. Đây là một bước leo thang lớn của bất ổn tài chính, không phải thời điểm bắt đầu hay nguyên nhân duy nhất của khủng hoảng.",
+    "domains": [
+      "economy",
+      "systems"
+    ],
+    "tags": [
+      "finance",
+      "financial-crisis",
+      "bankruptcy"
+    ],
+    "entities": [
+      "Lehman Brothers"
+    ],
+    "impactScore": 0.8,
+    "sources": [
+      {
+        "type": "official",
+        "citation": "Federal Reserve History — Support for Specific Institutions",
+        "url": "https://www.federalreservehistory.org/essays/support-for-specific-institutions"
+      },
+      {
+        "type": "official",
+        "citation": "Federal Reserve History — The Great Recession and Its Aftermath",
+        "url": "https://www.federalreservehistory.org/essays/great-recession-and-its-aftermath"
+      }
+    ],
+    "yearNum": 2008,
+    "yearLabel": "2008-09-15",
+    "dateLabel": "2008-09-15",
+    "precision": "day",
+    "knowledgeLayer": "world",
+    "globalVisibility": "major",
+    "scope": "world",
+    "status": "completed",
+    "canonicalOrigin": "core",
+    "provenance": {
+      "curationNote": "GT-03 gap batch; 0.80 is the lower boundary of the schema's major watershed editorial category, not a measured statistic. LOD1 proposed because of global institutional or societal relevance; provisional pending review.",
+      "sourceReviewedAt": "2026-12-13"
+    }
+  },
+  {
+    "id": "paris-agreement-adoption-2015",
+    "title": "Paris Agreement adopted",
+    "title_vi": "Thông qua Thỏa thuận Paris",
+    "date": "2015-12-12",
+    "description": "Parties adopted the Paris Agreement at COP21, establishing an international framework for climate action and temperature goals. The treaty entered into force on 4 November 2016; adoption did not itself establish that those goals had been achieved.",
+    "description_vi": "Các bên thông qua Thỏa thuận Paris tại COP21, thiết lập khuôn khổ quốc tế về hành động khí hậu và mục tiêu nhiệt độ. Hiệp định có hiệu lực ngày 4/11/2016; việc thông qua không đồng nghĩa với việc đã đạt các mục tiêu.",
+    "domains": [
+      "environment",
+      "geopolitics",
+      "systems"
+    ],
+    "tags": [
+      "climate",
+      "treaty",
+      "cop21"
+    ],
+    "entities": [
+      "UNFCCC",
+      "Paris Agreement"
+    ],
+    "impactScore": 0.8,
+    "sources": [
+      {
+        "type": "official",
+        "citation": "UNFCCC — The Paris Agreement",
+        "url": "https://unfccc.int/process-and-meetings/the-paris-agreement"
+      },
+      {
+        "type": "official",
+        "citation": "UNFCCC — Bringing the Paris Agreement into Force",
+        "url": "https://unfccc.int/news/bringing-the-paris-agreement-into-force"
+      }
+    ],
+    "yearNum": 2015,
+    "yearLabel": "2015-12-12",
+    "dateLabel": "2015-12-12",
+    "precision": "day",
+    "knowledgeLayer": "world",
+    "globalVisibility": "major",
+    "scope": "world",
+    "status": "completed",
+    "canonicalOrigin": "core",
+    "provenance": {
+      "curationNote": "GT-03 gap batch; 0.80 is the lower boundary of the schema's major watershed editorial category, not a measured statistic. LOD1 proposed because of global institutional or societal relevance; provisional pending review.",
+      "sourceReviewedAt": "2026-12-13"
+    }
+  },
+  {
+    "id": "who-covid19-pandemic-assessment-2020",
+    "title": "WHO characterizes COVID-19 as a pandemic",
+    "title_vi": "WHO xác định COVID-19 là đại dịch",
+    "date": "2020-03-11",
+    "description": "WHO assessed that COVID-19 could be characterized as a pandemic, citing its spread, severity and inadequate action. This was a global public-health milestone, not the date the outbreak began or the earlier emergency declaration.",
+    "description_vi": "WHO đánh giá COVID-19 có thể được xác định là đại dịch, dựa trên mức độ lây lan, nghiêm trọng và hành động chưa đầy đủ. Đây là một mốc y tế toàn cầu, không phải ngày dịch bắt đầu hoặc ngày tuyên bố tình trạng khẩn cấp trước đó.",
+    "domains": [
+      "health",
+      "science",
+      "systems"
+    ],
+    "tags": [
+      "covid-19",
+      "pandemic",
+      "public-health"
+    ],
+    "entities": [
+      "WHO",
+      "COVID-19"
+    ],
+    "impactScore": 0.8,
+    "sources": [
+      {
+        "type": "official",
+        "citation": "WHO — Director-General's opening remarks, 11 March 2020",
+        "url": "https://www.who.int/news-room/speeches/item/who-director-general-s-opening-remarks-at-the-media-briefing-on-covid-19---11-march-2020"
+      },
+      {
+        "type": "official",
+        "citation": "WHO — Timeline of response",
+        "url": "https://www.who.int/news/item/29-06-2020-covidtimeline"
+      }
+    ],
+    "yearNum": 2020,
+    "yearLabel": "2020-03-11",
+    "dateLabel": "2020-03-11",
+    "precision": "day",
+    "knowledgeLayer": "world",
+    "globalVisibility": "major",
+    "scope": "world",
+    "status": "completed",
+    "canonicalOrigin": "core",
+    "provenance": {
+      "curationNote": "GT-03 gap batch; 0.80 is the lower boundary of the schema's major watershed editorial category, not a measured statistic. LOD1 proposed because of global institutional or societal relevance; provisional pending review.",
+      "sourceReviewedAt": "2026-12-13"
+    }
   }
 ]
