@@ -59,3 +59,34 @@ test('CLI dry-run, contention, apply, replay and rejected collision',()=>{
   success(run());unchanged(final);
  }finally{rmSync(dir,{recursive:true,force:true});}
 });
+
+test('reviewed real four-item batch: historical corrections plus two new announcements',()=>{
+ const dir=mkdtempSync(join(tmpdir(),'global-ai-reviewed-batch-'));
+ const paths=['data/events.json','data/views/global-canvas.json','data/global-ai-ingest-log.json','data/links.json'];
+ const snapshot=()=>paths.map(p=>readFileSync(join(dir,p)));
+ const unchanged=before=>snapshot().forEach((b,i)=>assert.ok(b.equals(before[i]),paths[i]+' changed unexpectedly'));
+ try{
+  for(const name of ['data','packs','scripts','schema'])cpSync(join(root,name),join(dir,name),{recursive:true});
+  const fixture=JSON.parse(readFileSync(join(root,'scripts/fixtures/global-ai-reviewed-2026-12-13.json'),'utf8'));
+  const original=snapshot(),[events,view,log]=original.map(b=>JSON.parse(b));
+  // Replay a pinned pre-correction fixture even after the real data lands.
+  const newIds=new Set(fixture.creations.map(e=>e.id));
+  const startEvents=events.filter(e=>!newIds.has(e.id)).map(e=>fixture.before.find(b=>b.id===e.id)??e);
+  const startView={...view,eventIds:view.eventIds.filter(id=>!newIds.has(id)),presentation:Object.fromEntries(Object.entries(view.presentation).filter(([id])=>!newIds.has(id)))};
+  const intakeId='reviewed-batch-2026-12-13-ci';
+  const startLog=log.filter(e=>e.ingestId!==intakeId);
+  [startEvents,startView,startLog].forEach((v,i)=>writeFileSync(join(dir,paths[i]),JSON.stringify(v,null,2)+'\n'));
+  const payload={ingestId:intakeId,checkedAt:fixture.asOf,sourceReviewComplete:true,dedupReviewed:true,items:[
+   ...fixture.corrections.map(e=>({action:'correct',event:e,expectedEventHash:hash(fixture.before.find(b=>b.id===e.id)),includeInGlobal:true,reason:'Primary-source correction to date and description',impactRationale:'Retain existing editorial score'})),
+   ...fixture.creations.map(e=>({action:'create',event:e,includeInGlobal:true,presentation:{lod:2,lane:'modern-world',tag:'AI'},reason:'Primary-source announcement or evidence update',impactRationale:e.provenance.impactRationale}))
+  ]};
+  const file=join(dir,'reviewed-intake.json');writeFileSync(file,JSON.stringify(payload));
+  const run=(...args)=>{const r=spawnSync(process.execPath,[join(dir,'scripts/ingest-global-ai.mjs'),file,...args],{cwd:dir,encoding:'utf8',timeout:90000,maxBuffer:4*1024*1024});assert.equal(r.status,0,r.error?.message||r.stdout+'\n'+r.stderr);return r.stdout};
+  const baseline=snapshot();assert.match(run('--dry-run'),/Dry-run validated/);unchanged(baseline);
+  run();const after=snapshot(),[next,nextView,nextLog]=after.map(b=>JSON.parse(b));
+  assert.equal(next.length,startEvents.length+2);assert.equal(nextView.eventIds.length,startView.eventIds.length+2);
+  assert.ok(after[3].equals(baseline[3]),'causal links changed');
+  for(const e of fixture.corrections){const old=fixture.before.find(b=>b.id===e.id),updated=next.find(x=>x.id===e.id);assert.equal(updated.date,e.date);assert.equal(updated.impactScore,old.impactScore);assert.deepEqual(nextView.presentation[e.id],startView.presentation[e.id]);assert.deepEqual(nextLog.at(-1).changes.find(c=>c.id===e.id).before,old)}
+  assert.equal(nextLog.at(-1).changes.length,4);assert.match(run(),/Idempotent no-op/);unchanged(after);
+ }finally{rmSync(dir,{recursive:true,force:true})}
+});
