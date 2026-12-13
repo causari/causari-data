@@ -21,3 +21,30 @@ test('reject unsupported presentation and evidence at overview',()=>{
  p.items[0].presentation.lod=2;
  assert.equal(plan(p,[],view,[]).view.presentation['test-only'].lod,2);
 });
+
+test('legacy core correction retains exact URL-less provenance and existing LOD',()=>{
+ const seed={type:'demo-seed',citation:'Legacy baseline',reliability:.95};
+ const old={...event,sources:[seed]};
+ delete old.knowledgeLayer;delete old.globalVisibility;
+ const p=structuredClone(payload);p.items[0].action='correct';p.items[0].expectedEventHash=hash(old);
+ p.items[0].event.sources.unshift(seed);delete p.items[0].presentation;
+ const legacyView={eventIds:[old.id],presentation:{[old.id]:{lod:1}}};
+ const result=plan(p,[old],legacyView,[]);
+ assert.equal(result.events[0].canonicalOrigin,'core');
+ assert.deepEqual(result.events[0].sources[0],seed);
+ assert.deepEqual(result.view,legacyView);
+ assert.deepEqual(result.log[0].changes[0].before,old);
+ const missing=structuredClone(p);missing.items[0].event.sources.shift();
+ assert.throws(()=>plan(missing,[old],legacyView,[]),/preserve prior sources/);
+ const altered=structuredClone(p);altered.items[0].event.sources[0].citation='Altered';
+ assert.throws(()=>plan(altered,[old],legacyView,[]),/sources required/);
+ const noEvidence=structuredClone(p);noEvidence.items[0].event.sources=[seed];
+ assert.throws(()=>plan(noEvidence,[old],legacyView,[]),/sources required/);
+ const ambiguousView={...legacyView,promotedFromPacks:{'legacy-pack':[old.id]}};
+ assert.throws(()=>plan(p,[old],ambiguousView,[]),/ambiguous legacy/);
+ const explicit={...old,canonicalOrigin:'ai-career-radar-2026'};
+ const pack=structuredClone(p);pack.items[0].expectedEventHash=hash(explicit);
+ assert.throws(()=>plan(pack,[explicit],legacyView,[]),/pack-owned/);
+ const create=structuredClone(payload);create.items[0].event.sources.unshift(seed);
+ assert.throws(()=>plan(create,[],view,[]),/sources required/);
+});

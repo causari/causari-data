@@ -37,5 +37,18 @@ test('CLI dry-run, contention, apply, replay and rejected collision',()=>{
   const replay=run();success(replay);assert.match(replay.stdout,/Idempotent no-op/);unchanged(applied);
   input.items[0].reason='Different payload with same identity';save();
   const collision=run();assert.notEqual(collision.status,0);assert.match(collision.stderr,/ingestId collision/);unchanged(applied);
+  // Real legacy record in an isolated checkout; no production data is modified.
+  const legacy=next.find(e=>e.id==='chatgpt');
+  assert.ok(legacy&&!Object.hasOwn(legacy,'canonicalOrigin')&&legacy.sources.some(s=>!s.url),'Need legacy ChatGPT fixture');
+  const corrected={...legacy,knowledgeLayer:'world',globalVisibility:'major',sources:[...legacy.sources,{type:'official',citation:'OpenAI, Introducing ChatGPT, 30 November 2022',url:'https://openai.com/index/chatgpt/'}]};
+  input.ingestId='ci-cli-legacy-fixture';input.checkedAt='2026-12-13';
+  input.items=[{action:'correct',reason:'Isolated legacy correction fixture',impactRationale:'Retain existing editorial score',event:corrected,expectedEventHash:hash(legacy),includeInGlobal:true}];
+  save();success(run('--dry-run'));unchanged(applied);success(run());
+  const final=snapshot(),[finalEvents,finalView,finalLog]=final.map(b=>JSON.parse(b));
+  assert.equal(finalEvents.length,events.length);
+  assert.equal(finalEvents.find(e=>e.id==='chatgpt').canonicalOrigin,'core');
+  assert.deepEqual(finalView.presentation.chatgpt,nextView.presentation.chatgpt);
+  assert.deepEqual(finalLog.at(-1).changes[0].before,legacy);
+  success(run());unchanged(final);
  }finally{rmSync(dir,{recursive:true,force:true});}
 });
