@@ -730,5 +730,35 @@
       "signals": []
     },
     "promotedToGlobal": []
+  },
+  {
+    "ingestId": "2026-12-13-oecd-global-economic-survey-ai",
+    "checkedAt": "2026-12-13",
+    "substantive": true,
+    "payloadHash": "caf4c9856ac7223543d2bccabb07ace6c1739d12f1780ef902376b6ace0c72c1",
+    "summary": "OECD working paper published Dec 11, 2026, DOI 10.1787/ab2795bf-en: harmonized survey in 62 countries; daily work AI use averages 6% of adults across OECD countries, and 20% of employed respondents report using AI for core tasks. Self-reported adoption, not payroll change, job displacement, or a causal estimate. No new signal or numerical confidence; global contextual evidence promotion because of cross-country scope.",
+    "created": {
+      "sources": [
+        "source-oecd-global-economic-survey-ai-2026"
+      ],
+      "events": [
+        "oecd-global-ai-adoption-survey-2026"
+      ],
+      "evidence": [
+        "evidence-oecd-global-ai-adoption-work-2026"
+      ],
+      "claims": [],
+      "signals": []
+    },
+    "updated": {
+      "sources": [],
+      "events": [],
+      "evidence": [],
+      "claims": [],
+      "signals": []
+    },
+    "promotedToGlobal": [
+      "oecd-global-ai-adoption-survey-2026"
+    ]
   }
 ]

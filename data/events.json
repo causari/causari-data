@@ -8661,5 +8661,43 @@
       "curationNote": "GT-03 gap batch; 0.80 is the lower boundary of the schema's major watershed editorial category, not a measured statistic. LOD1 proposed because of global institutional or societal relevance; provisional pending review.",
       "sourceReviewedAt": "2026-12-13"
     }
+  },
+  {
+    "id": "oecd-global-ai-adoption-survey-2026",
+    "title": "OECD publishes Global Economic Survey on AI evidence",
+    "title_vi": "OECD công bố nghiên cứu khảo sát kinh tế toàn cầu về AI",
+    "description": "OECD published a working paper using harmonized survey measures from 62 countries. Workplace adoption remains shallow relative to reported general use: daily work use averages 6% of adults across OECD countries, and 20% of employed respondents use AI for core tasks. These are survey results, not observed job displacement.",
+    "description_vi": "OECD công bố nghiên cứu sử dụng dữ liệu khảo sát hài hòa từ 62 quốc gia. Mức sử dụng AI tại nơi làm việc còn hạn chế: trung bình 6% người trưởng thành ở các nước OECD sử dụng AI hằng ngày cho công việc, và 20% người có việc làm tham gia khảo sát dùng AI cho nhiệm vụ cốt lõi. Đây là kết quả khảo sát, không phải số liệu việc làm bị thay thế.",
+    "date": "2026-12-11",
+    "dateLabel": "11 Dec 2026",
+    "yearNum": 2026,
+    "yearLabel": "11 Dec 2026",
+    "precision": "day",
+    "domains": [
+      "technology",
+      "economy"
+    ],
+    "impactScore": 0.6,
+    "tags": [
+      "ai",
+      "adoption",
+      "work",
+      "survey"
+    ],
+    "knowledgeLayer": "evidence",
+    "provenance": {
+      "curationNote": "Provisional editorial score 0.60: lower bound of schema notable category, not a survey statistic or confidence estimate.",
+      "publicationDate": "2026-12-11",
+      "evidenceIds": [
+        "evidence-oecd-global-ai-adoption-work-2026"
+      ],
+      "pack": "ai-career-radar-2026",
+      "sourceIds": [
+        "source-oecd-global-economic-survey-ai-2026"
+      ]
+    },
+    "scope": "world",
+    "globalVisibility": "contextual",
+    "canonicalOrigin": "ai-career-radar-2026"
   }
 ]

@@ -149,5 +149,12 @@
     "sourceTier": "primary",
     "support": "US employers announced 75,321 planned cuts in November, of which 20,992 (28%) cited AI, versus 1,265 in October. Year-to-date AI-cited announcements reached 142,393, up 160% year on year, while all announced cuts fell 41%. Announcements and stated reasons are not verified separations or independent causal estimates.",
     "locator": "Why are companies cutting?; Table 4"
+  },
+  {
+    "id": "evidence-oecd-global-ai-adoption-work-2026",
+    "sourceId": "source-oecd-global-economic-survey-ai-2026",
+    "sourceTier": "primary",
+    "support": "Official abstract reports harmonized survey data from 62 countries. Daily work use averages 6% of adults across OECD countries; 20% of employed respondents report use of AI for core tasks. These denominators differ, and neither measure demonstrates employment displacement or causal productivity gains.",
+    "locator": "Official working paper landing page, Abstract; DOI 10.1787/ab2795bf-en"
   }
 ]

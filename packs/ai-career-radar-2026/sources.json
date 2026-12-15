@@ -91,5 +91,14 @@
     "publishedAt": "2026-12-03",
     "url": "https://www.challengergray.com/blog/challenger-report-november-2026-job-cut-plans-rise-71/",
     "notes": "Industry tracker of announced US employer job-cut plans and reported reasons; not comprehensive administrative payroll or causal identification."
+  },
+  {
+    "id": "source-oecd-global-economic-survey-ai-2026",
+    "title": "AI adoption is widespread but still shallow: Evidence from the new Global Economic Survey on AI",
+    "publisher": "OECD",
+    "tier": "primary",
+    "publishedAt": "2026-12-11",
+    "url": "https://www.oecd.org/en/publications/ai-adoption-is-widespread-but-still-shallow_ab2795bf-en.html",
+    "notes": "OECD Artificial Intelligence Papers No. 71; DOI 10.1787/ab2795bf-en. Survey self-reports, not administrative employment statistics. Claims limited to official publication abstract."
   }
 ]

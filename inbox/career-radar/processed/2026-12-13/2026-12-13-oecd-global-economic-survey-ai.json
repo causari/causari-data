@@ -1,0 +1,79 @@
+{
+  "ingestId": "2026-12-13-oecd-global-economic-survey-ai",
+  "checkedAt": "2026-12-13",
+  "summary": "OECD working paper published Dec 11, 2026, DOI 10.1787/ab2795bf-en: harmonized survey in 62 countries; daily work AI use averages 6% of adults across OECD countries, and 20% of employed respondents report using AI for core tasks. Self-reported adoption, not payroll change, job displacement, or a causal estimate. No new signal or numerical confidence; global contextual evidence promotion because of cross-country scope.",
+  "quality": {
+    "substantive": true,
+    "sourceReviewComplete": true,
+    "observedVsForecastSeparated": true,
+    "correlationCausalityReviewed": true
+  },
+  "sources": [
+    {
+      "id": "source-oecd-global-economic-survey-ai-2026",
+      "title": "AI adoption is widespread but still shallow: Evidence from the new Global Economic Survey on AI",
+      "publisher": "OECD",
+      "tier": "primary",
+      "publishedAt": "2026-12-11",
+      "url": "https://www.oecd.org/en/publications/ai-adoption-is-widespread-but-still-shallow_ab2795bf-en.html",
+      "notes": "OECD Artificial Intelligence Papers No. 71; DOI 10.1787/ab2795bf-en. Survey self-reports, not administrative employment statistics. Claims limited to official publication abstract."
+    }
+  ],
+  "events": [
+    {
+      "id": "oecd-global-ai-adoption-survey-2026",
+      "title": "OECD publishes Global Economic Survey on AI evidence",
+      "title_vi": "OECD công bố nghiên cứu khảo sát kinh tế toàn cầu về AI",
+      "description": "OECD published a working paper using harmonized survey measures from 62 countries. Workplace adoption remains shallow relative to reported general use: daily work use averages 6% of adults across OECD countries, and 20% of employed respondents use AI for core tasks. These are survey results, not observed job displacement.",
+      "description_vi": "OECD công bố nghiên cứu sử dụng dữ liệu khảo sát hài hòa từ 62 quốc gia. Mức sử dụng AI tại nơi làm việc còn hạn chế: trung bình 6% người trưởng thành ở các nước OECD sử dụng AI hằng ngày cho công việc, và 20% người có việc làm tham gia khảo sát dùng AI cho nhiệm vụ cốt lõi. Đây là kết quả khảo sát, không phải số liệu việc làm bị thay thế.",
+      "date": "2026-12-11",
+      "dateLabel": "11 Dec 2026",
+      "yearNum": 2026,
+      "yearLabel": "11 Dec 2026",
+      "precision": "day",
+      "domains": [
+        "technology",
+        "economy"
+      ],
+      "impactScore": 0.6,
+      "tags": [
+        "ai",
+        "adoption",
+        "work",
+        "survey"
+      ],
+      "knowledgeLayer": "evidence",
+      "sourceIds": [
+        "source-oecd-global-economic-survey-ai-2026"
+      ],
+      "provenance": {
+        "curationNote": "Provisional editorial score 0.60: lower bound of schema notable category, not a survey statistic or confidence estimate.",
+        "publicationDate": "2026-12-11",
+        "evidenceIds": [
+          "evidence-oecd-global-ai-adoption-work-2026"
+        ]
+      },
+      "promotion": {
+        "globalVisibility": "contextual",
+        "includeInGlobal": true,
+        "reason": "Broad harmonized cross-country adoption evidence informs global AI diffusion, rather than a standalone labor-market forecast.",
+        "presentation": {
+          "lod": 2,
+          "tag": "AI-Career",
+          "lane": "career"
+        }
+      }
+    }
+  ],
+  "claims": [],
+  "evidence": [
+    {
+      "id": "evidence-oecd-global-ai-adoption-work-2026",
+      "sourceId": "source-oecd-global-economic-survey-ai-2026",
+      "sourceTier": "primary",
+      "support": "Official abstract reports harmonized survey data from 62 countries. Daily work use averages 6% of adults across OECD countries; 20% of employed respondents report use of AI for core tasks. These denominators differ, and neither measure demonstrates employment displacement or causal productivity gains.",
+      "locator": "Official working paper landing page, Abstract; DOI 10.1787/ab2795bf-en"
+    }
+  ],
+  "signals": []
+}
