@@ -118,7 +118,8 @@
     "openai-gpt63-astra-2026",
     "lehman-brothers-bankruptcy-2008",
     "paris-agreement-adoption-2015",
-    "who-covid19-pandemic-assessment-2020"
+    "who-covid19-pandemic-assessment-2020",
+    "oecd-global-ai-adoption-survey-2026"
   ],
   "presentation": {
     "big-bang": {
@@ -545,6 +546,11 @@
       "lod": 1,
       "lane": "modern-world",
       "tag": "Health"
+    },
+    "oecd-global-ai-adoption-survey-2026": {
+      "lod": 2,
+      "tag": "AI-Career",
+      "lane": "career"
     }
   },
   "promotedFromPacks": {
@@ -555,7 +561,8 @@
       "oecd-skill-shortages-2026",
       "imf-asia-ai-labor-market-2026",
       "borri-agentic-labor-research-2026",
-      "anthropic-working-with-ai-research-2026"
+      "anthropic-working-with-ai-research-2026",
+      "oecd-global-ai-adoption-survey-2026"
     ],
     "modern-world-2000-2026": [
       "rest_api",
