@@ -8426,5 +8426,98 @@
     "provenance": {
       "curationNote": "impactScore 0.60 is the lower bound of the schema's notable editorial category, not a measured source statistic; provisional pending review."
     }
+  },
+  {
+    "id": "anthropic-automated-rd-risk-update-2026",
+    "date": "2026-12-10",
+    "yearNum": 2026,
+    "yearLabel": "2026-12-10",
+    "dateLabel": "2026-12-10",
+    "precision": "day",
+    "impactScore": 0.6,
+    "globalVisibility": "contextual",
+    "scope": "world",
+    "status": "completed",
+    "canonicalOrigin": "core",
+    "title": "Anthropic updates automated AI R&D risk assessment",
+    "title_vi": "Anthropic cập nhật đánh giá rủi ro AI R&D tự động",
+    "description": "Anthropic published an update rating catastrophic risk from automated AI R&D as uncertain, rather than low; misalignment risk remained low but had increased in its assessment. This is the developer's risk assessment, not an observed catastrophe or proof of fully autonomous AI research.",
+    "description_vi": "Anthropic công bố đánh giá rủi ro thảm họa từ AI R&D tự động là chưa chắc chắn thay vì thấp; rủi ro lệch mục tiêu vẫn được xếp thấp nhưng tăng theo đánh giá của hãng. Đây là đánh giá rủi ro, không phải thảm họa đã xảy ra hay bằng chứng AI R&D hoàn toàn tự động.",
+    "domains": [
+      "technology",
+      "science",
+      "systems"
+    ],
+    "tags": [
+      "ai",
+      "ai-safety",
+      "risk-assessment",
+      "automated-rd"
+    ],
+    "entities": [
+      "Anthropic"
+    ],
+    "knowledgeLayer": "evidence",
+    "sources": [
+      {
+        "type": "official",
+        "citation": "Anthropic — Updating the alignment and AI R&D risk assessments from our August Risk Report, 10 Dec 2026",
+        "url": "https://www.anthropic.com/news/risk-report-updates"
+      }
+    ],
+    "provenance": {
+      "curationNote": "Provisional editorial score 0.60: lower bound of SCHEMA.md notable category, consistent with Qwen4/MedGemma 2; not a measured statistic or confidence estimate.",
+      "publicationDate": "2026-12-10",
+      "impactRationale": "Changes a frontier developer's published risk assessment; relevant to long-term governance of autonomous research. Contextual evidence, not a realized outcome."
+    }
+  },
+  {
+    "id": "openai-gpt63-astra-2026",
+    "date": "2026-12-11",
+    "yearNum": 2026,
+    "yearLabel": "2026-12-11",
+    "dateLabel": "2026-12-11",
+    "precision": "day",
+    "impactScore": 0.6,
+    "globalVisibility": "contextual",
+    "scope": "world",
+    "status": "completed",
+    "canonicalOrigin": "core",
+    "title": "OpenAI introduces GPT-6.3 Astra and persistent mode",
+    "title_vi": "OpenAI giới thiệu GPT-6.3 Astra và Persistent Mode",
+    "description": "OpenAI announced GPT-6.3 Astra rollout and persistent mode for Codex and the Responses API, enabling individual requests to run for hours or longer. It also announced native audio/video understanding. Reported evaluation gains are vendor-reported and not proof of general unattended reliability.",
+    "description_vi": "OpenAI công bố triển khai GPT-6.3 Astra cùng Persistent Mode cho Codex và Responses API, cho phép xử lý một yêu cầu trong nhiều giờ hoặc lâu hơn, đồng thời công bố khả năng hiểu âm thanh/video trực tiếp. Kết quả đánh giá do hãng công bố không chứng minh độ tin cậy tự chủ trong mọi tác vụ.",
+    "domains": [
+      "technology",
+      "systems"
+    ],
+    "tags": [
+      "ai",
+      "agents",
+      "frontier-models",
+      "persistent-mode"
+    ],
+    "entities": [
+      "OpenAI",
+      "GPT-6.3 Astra"
+    ],
+    "knowledgeLayer": "world",
+    "sources": [
+      {
+        "type": "official",
+        "citation": "OpenAI — Introducing GPT-6.3 Astra, 11 Dec 2026",
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+      },
+      {
+        "type": "official",
+        "citation": "OpenAI — GPT-6.3 Astra System Card, 11 Dec 2026",
+        "url": "https://deploymentsafety.openai.com/gpt-6-3-astra"
+      }
+    ],
+    "provenance": {
+      "curationNote": "Provisional editorial score 0.60: lower bound of SCHEMA.md notable category, consistent with Qwen4/MedGemma 2; not a measured statistic or confidence estimate.",
+      "publicationDate": "2026-12-11",
+      "impactRationale": "Changes supported execution horizon and input modalities of frontier agents; actual reliability and adoption remain to be measured."
+    }
   }
 ]
