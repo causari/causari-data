@@ -1,6 +1,6 @@
 {
   "id": "global-canvas-v1",
-  "version": "1.6.1",
+  "version": "1.6.2",
   "title": "Causari Global Canvas",
   "description": "Curated projection of canonical Causari events for the default /app timeline. This is not the union of all packs.",
   "source": "data/events.json",
@@ -115,7 +115,10 @@
     "alibaba-qwen4-release-2026",
     "google-medgemma2-release-2026",
     "anthropic-automated-rd-risk-update-2026",
-    "openai-gpt63-astra-2026"
+    "openai-gpt63-astra-2026",
+    "lehman-brothers-bankruptcy-2008",
+    "paris-agreement-adoption-2015",
+    "who-covid19-pandemic-assessment-2020"
   ],
   "presentation": {
     "big-bang": {
@@ -527,6 +530,21 @@
       "lod": 2,
       "lane": "modern-world",
       "tag": "AI"
+    },
+    "lehman-brothers-bankruptcy-2008": {
+      "lod": 1,
+      "lane": "modern-world",
+      "tag": "Economy"
+    },
+    "paris-agreement-adoption-2015": {
+      "lod": 1,
+      "lane": "modern-world",
+      "tag": "Climate"
+    },
+    "who-covid19-pandemic-assessment-2020": {
+      "lod": 1,
+      "lane": "modern-world",
+      "tag": "Health"
     }
   },
   "promotedFromPacks": {
