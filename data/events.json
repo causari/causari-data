@@ -456,10 +456,10 @@
   {
     "id": "transformer",
     "title": "Transformer Architecture",
-    "description": "The 'Attention Is All You Need' paper — the architecture underlying GPT, Claude, and every modern LLM. Made language a first-class computational object.",
+    "description": "Vaswani et al. first submitted Attention Is All You Need to arXiv, proposing an attention-only sequence transduction architecture without recurrence or convolution. The paper reported improved machine translation results and greater training parallelism. Transformer architectures later became foundational to many large language models.",
     "yearNum": 2017,
-    "yearLabel": "2017",
-    "precision": "year",
+    "yearLabel": "2017-06-12",
+    "precision": "day",
     "domains": [
       "technology",
       "science"
@@ -478,8 +478,26 @@
         "type": "demo-seed",
         "reliability": 0.95,
         "citation": "Causari demo-v2.0.html curated baseline"
+      },
+      {
+        "type": "paper",
+        "citation": "Vaswani et al., Attention Is All You Need, arXiv:1706.03762, v1 submitted 12 June 2017",
+        "url": "https://arxiv.org/abs/1706.03762"
       }
-    ]
+    ],
+    "title_vi": "Kiến trúc Transformer",
+    "description_vi": "Vaswani và cộng sự đăng bản nghiên cứu Attention Is All You Need lần đầu trên arXiv, đề xuất kiến trúc chuyển đổi chuỗi chỉ dùng cơ chế attention, không dùng hồi quy hay tích chập. Nghiên cứu báo cáo kết quả dịch máy tốt hơn và khả năng song song hóa huấn luyện. Kiến trúc Transformer sau đó trở thành nền tảng của nhiều mô hình ngôn ngữ lớn.",
+    "date": "2017-06-12",
+    "dateLabel": "2017-06-12",
+    "knowledgeLayer": "world",
+    "globalVisibility": "major",
+    "provenance": {
+      "publicationDate": "2017-06-12",
+      "correctionNote": "Day precision and factual description verified from original source; legacy seed retained for historical audit; existing editorial score unchanged.",
+      "correctionBaseCommit": "98563ecb817c4e657525858d79e6c774ba6b9428",
+      "correctedAt": "2026-12-13"
+    },
+    "canonicalOrigin": "core"
   },
   {
     "id": "ai",
@@ -1521,10 +1539,10 @@
   {
     "id": "chatgpt",
     "title": "ChatGPT",
-    "description": "GPT-3.5 wrapped in a conversational UI + RLHF — 1M users in 5 days, 100M in 2 months. The product moment AI crossed from research demo to mass consumer tool. Same day, AI moved from \"interesting\" to \"strategic\" for every company.",
+    "description": "OpenAI released ChatGPT as a public research preview, fine-tuned from the GPT-3.5 series using supervised learning and reinforcement learning from human feedback (RLHF). The release enabled users to evaluate a conversational model; OpenAI documented limitations including plausible but incorrect answers.",
     "yearNum": 2022,
-    "yearLabel": "2022",
-    "precision": "year",
+    "yearLabel": "2022-11-30",
+    "precision": "day",
     "domains": [
       "technology",
       "economy",
@@ -1545,8 +1563,26 @@
         "type": "demo-seed",
         "reliability": 0.95,
         "citation": "Causari curated baseline — AI history extension"
+      },
+      {
+        "type": "official",
+        "citation": "OpenAI, Introducing ChatGPT, 30 November 2022",
+        "url": "https://openai.com/index/chatgpt/"
       }
-    ]
+    ],
+    "title_vi": "ChatGPT",
+    "description_vi": "OpenAI phát hành ChatGPT dưới dạng bản thử nghiệm nghiên cứu công khai, tinh chỉnh từ dòng GPT-3.5 bằng học có giám sát và học tăng cường từ phản hồi con người (RLHF). Người dùng có thể đánh giá mô hình hội thoại; OpenAI cũng ghi nhận hạn chế như câu trả lời có vẻ hợp lý nhưng sai.",
+    "date": "2022-11-30",
+    "dateLabel": "2022-11-30",
+    "knowledgeLayer": "world",
+    "globalVisibility": "major",
+    "provenance": {
+      "publicationDate": "2022-11-30",
+      "correctionNote": "Day precision and factual description verified from original source; legacy seed retained for historical audit; existing editorial score unchanged.",
+      "correctionBaseCommit": "98563ecb817c4e657525858d79e6c774ba6b9428",
+      "correctedAt": "2026-12-13"
+    },
+    "canonicalOrigin": "core"
   },
   {
     "id": "babbage_engine",
