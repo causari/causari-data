@@ -1,6 +1,6 @@
 {
   "id": "global-canvas-v1",
-  "version": "1.6.0",
+  "version": "1.6.2",
   "title": "Causari Global Canvas",
   "description": "Curated projection of canonical Causari events for the default /app timeline. This is not the union of all packs.",
   "source": "data/events.json",
@@ -113,7 +113,12 @@
     "us-ai-cryptography-disclosure-response-2026",
     "big-tech-joint-pqc-transition-2026",
     "alibaba-qwen4-release-2026",
-    "google-medgemma2-release-2026"
+    "google-medgemma2-release-2026",
+    "anthropic-automated-rd-risk-update-2026",
+    "openai-gpt63-astra-2026",
+    "lehman-brothers-bankruptcy-2008",
+    "paris-agreement-adoption-2015",
+    "who-covid19-pandemic-assessment-2020"
   ],
   "presentation": {
     "big-bang": {
@@ -310,7 +315,7 @@
       "y": 105
     },
     "imf-asia-ai-labor-market-2026": {
-      "lod": 0,
+      "lod": 2,
       "lane": "career",
       "color": "#00f2ff",
       "tag": "AI-Career",
@@ -515,6 +520,31 @@
       "lod": 2,
       "lane": "modern-world",
       "tag": "AI"
+    },
+    "anthropic-automated-rd-risk-update-2026": {
+      "lod": 2,
+      "lane": "modern-world",
+      "tag": "AI"
+    },
+    "openai-gpt63-astra-2026": {
+      "lod": 2,
+      "lane": "modern-world",
+      "tag": "AI"
+    },
+    "lehman-brothers-bankruptcy-2008": {
+      "lod": 1,
+      "lane": "modern-world",
+      "tag": "Economy"
+    },
+    "paris-agreement-adoption-2015": {
+      "lod": 1,
+      "lane": "modern-world",
+      "tag": "Climate"
+    },
+    "who-covid19-pandemic-assessment-2020": {
+      "lod": 1,
+      "lane": "modern-world",
+      "tag": "Health"
     }
   },
   "promotedFromPacks": {

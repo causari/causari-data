@@ -3,6 +3,10 @@ on:
   pull_request:
     paths:
       - 'scripts/ingest-global-ai*'
+      - 'scripts/fixtures/global-ai-reviewed*'
+      - 'data/events.json'
+      - 'data/views/global-canvas.json'
+      - 'data/links.json'
       - 'data/global-ai-ingest-log.json'
       - '.github/workflows/global-ai-ingest-test.yml'
 jobs:

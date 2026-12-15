@@ -1,0 +1,45 @@
+name: global-timeline-quality
+on:
+  pull_request:
+    paths:
+      - 'data/events.json'
+      - 'data/links.json'
+      - 'data/views/**'
+      - 'scripts/audit-global-timeline.mjs'
+      - '.github/workflows/global-timeline-quality.yml'
+  workflow_dispatch:
+  schedule:
+    - cron: '35 1 * * 1'
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Test audit logic
+        run: node scripts/audit-global-timeline.mjs --self-test
+      - name: Validate projection
+        run: node scripts/validate-global-projection.mjs
+      - name: Measure and compare with PR base
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: |
+          if [ -n "$BASE_SHA" ]; then
+            node scripts/audit-global-timeline.mjs --base "$BASE_SHA" > global-timeline-quality.json
+          else
+            node scripts/audit-global-timeline.mjs > global-timeline-quality.json
+          fi
+      - name: Preserve evidence even on regression
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: global-timeline-quality
+          path: global-timeline-quality.json
+          if-no-files-found: warn
+          retention-days: 30
