@@ -1,0 +1,46 @@
+name: career-radar-intake-review
+on:
+  pull_request:
+    paths:
+      - 'inbox/career-radar/pending/*.json'
+      - 'scripts/ingest-career-radar.mjs'
+      - 'scripts/validate-pack.mjs'
+      - 'data/events.json'
+      - 'data/views/global-canvas.json'
+      - 'packs/ai-career-radar-2026/**'
+      - '.github/workflows/career-radar-intake-review.yml'
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Dry-run, isolated apply and idempotent replay
+        shell: bash
+        run: |
+          set -euo pipefail
+          shopt -s nullglob
+          files=(inbox/career-radar/pending/*.json)
+          if [ "${#files[@]}" -eq 0 ]; then
+            echo "No pending intake."
+            exit 0
+          fi
+          for file in "${files[@]}"; do
+            before="$(git diff --binary | sha256sum)"
+            node scripts/ingest-career-radar.mjs "$file" --dry-run
+            test "$before" = "$(git diff --binary | sha256sum)"
+            node scripts/ingest-career-radar.mjs "$file"
+            applied="$(git diff --binary | sha256sum)"
+            node scripts/ingest-career-radar.mjs "$file"
+            test "$applied" = "$(git diff --binary | sha256sum)"
+          done
+          node scripts/validate-pack.mjs ai-career-radar-2026
+          node scripts/validate-global-projection.mjs
+          node scripts/audit-canonical-quality.mjs
+          node scripts/causal-quality.mjs
+          echo "Isolated acceptance complete; no push or deployment."
