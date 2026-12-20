@@ -1,6 +1,6 @@
 {
   "id": "global-canvas-v1",
-  "version": "1.6.2",
+  "version": "1.6.3",
   "title": "Causari Global Canvas",
   "description": "Curated projection of canonical Causari events for the default /app timeline. This is not the union of all packs.",
   "source": "data/events.json",
@@ -119,7 +119,10 @@
     "lehman-brothers-bankruptcy-2008",
     "paris-agreement-adoption-2015",
     "who-covid19-pandemic-assessment-2020",
-    "oecd-global-ai-adoption-survey-2026"
+    "oecd-global-ai-adoption-survey-2026",
+    "anthropic-ai-research-safeguards-2026",
+    "anthropic-claude-conjectures-2026",
+    "google-gemini-helium-2026"
   ],
   "presentation": {
     "big-bang": {
@@ -551,6 +554,21 @@
       "lod": 2,
       "tag": "AI-Career",
       "lane": "career"
+    },
+    "anthropic-ai-research-safeguards-2026": {
+      "lod": 2,
+      "lane": "modern-world",
+      "tag": "AI"
+    },
+    "anthropic-claude-conjectures-2026": {
+      "lod": 2,
+      "lane": "modern-world",
+      "tag": "AI"
+    },
+    "google-gemini-helium-2026": {
+      "lod": 2,
+      "lane": "modern-world",
+      "tag": "AI"
     }
   },
   "promotedFromPacks": {
