@@ -4494,52 +4494,6 @@
     ]
   },
   {
-    "id": "wc2026-w95-w96-0711",
-    "title": "W95 vs W96",
-    "description": "Quarter-final fixture: W95 vs W96, July 11, 2026 at Kansas City.",
-    "yearNum": 2026,
-    "yearLabel": "2026",
-    "precision": "day",
-    "domains": [
-      "culture",
-      "systems"
-    ],
-    "impactScore": 0.5,
-    "tags": [
-      "world-cup-2026",
-      "quarter-final",
-      "w95",
-      "w96"
-    ],
-    "date": "2026-07-11",
-    "dateLabel": "July 11, 2026",
-    "status": "scheduled",
-    "entities": [
-      "W95",
-      "W96",
-      "Quarter-final"
-    ],
-    "whyItMatters": "A place in the final four is the prize as two last-16 winners meet in a decisive World Cup quarter-final.",
-    "sources": [
-      {
-        "type": "open-data",
-        "citation": "openfootball/worldcup.json (public domain)",
-        "url": "https://github.com/openfootball/worldcup.json"
-      }
-    ],
-    "nextWatchpoints": [
-      "The two sides who progress to contest this tie",
-      "The semi-final berth at stake for the winner",
-      "How this result shapes the run to the final"
-    ],
-    "whyItMatters_vi": "Một suất vào tốp bốn là phần thưởng khi hai đội thắng ở vòng 1/8 gặp nhau trong một trận tứ kết World Cup mang tính quyết định.",
-    "nextWatchpoints_vi": [
-      "Hai đội đi tiếp để tranh cặp đấu này",
-      "Suất bán kết đặt cược cho đội chiến thắng",
-      "Kết quả này định hình chặng đường đến chung kết ra sao"
-    ]
-  },
-  {
     "id": "wc2026-w97-w98-0714",
     "title": "W97 vs W98",
     "description": "Semi-final fixture: W97 vs W98, July 14, 2026 at Dallas (Arlington).",
@@ -5803,8 +5757,8 @@
   },
   {
     "id": "wc2026-argentina-switzerland-0711",
-    "title": "Argentina 1–1 Switzerland",
-    "description": "Argentina drew Switzerland 1–1 in Quarter-final.",
+    "title": "Argentina 3–1 Switzerland",
+    "description": "Argentina beat Switzerland 3–1 after extra time in Quarter-final.",
     "yearNum": 2026,
     "yearLabel": "2026",
     "precision": "day",
@@ -5812,7 +5766,7 @@
       "culture",
       "systems"
     ],
-    "impactScore": 0.52,
+    "impactScore": 0.62,
     "tags": [
       "world-cup-2026",
       "quarter-final",
@@ -5830,9 +5784,9 @@
     "whyItMatters": "Scorers: Alexis Mac Allister, Julián Álvarez, Lautaro Martínez, Dan Ndoye.",
     "sources": [
       {
-        "type": "open-data",
-        "citation": "openfootball/worldcup.json (public domain)",
-        "url": "https://github.com/openfootball/worldcup.json"
+        "type": "news",
+        "citation": "Reuters — Argentina beat Switzerland 3-1 after extra time, cited in wc2026/history/2026-07-11.json",
+        "url": "https://www.reuters.com/sports/soccer/argentina-beat-switzerland-3-1-after-extra-time-reach-world-cup-semi-finals-2026-07-12/"
       }
     ]
   },
@@ -5943,8 +5897,8 @@
   },
   {
     "id": "wc2026-spain-argentina-0719",
-    "title": "Spain 0–0 Argentina",
-    "description": "Spain drew Argentina 0–0 in Final.",
+    "title": "Spain 1–0 Argentina",
+    "description": "Spain beat Argentina 1–0 after extra time in Final.",
     "yearNum": 2026,
     "yearLabel": "2026",
     "precision": "day",
@@ -5952,7 +5906,7 @@
       "culture",
       "systems"
     ],
-    "impactScore": 0.52,
+    "impactScore": 0.57,
     "tags": [
       "world-cup-2026",
       "final",
@@ -5970,9 +5924,9 @@
     "whyItMatters": "Scorers: Ferran Torres.",
     "sources": [
       {
-        "type": "open-data",
-        "citation": "openfootball/worldcup.json (public domain)",
-        "url": "https://github.com/openfootball/worldcup.json"
+        "type": "news",
+        "citation": "Reuters — Substitute Torres rescues grim final to make Spain world champions, cited in wc2026/history/2026-07-19.json",
+        "url": "https://www.reuters.com/sports/soccer/torres-grabs-extra-time-winner-spain-beat-toothless-argentina-win-their-second-2026-07-19/"
       }
     ]
   }
