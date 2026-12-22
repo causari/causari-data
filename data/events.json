@@ -8816,5 +8816,43 @@
       "curationNote": "Provisional editorial score 0.60, lower bound of SCHEMA.md notable category, consistent with PR #40; not a measured statistic or confidence estimate.",
       "impactRationale": "Targets inference efficiency for high-volume agent workloads; contextual rather than civilization-level milestone."
     }
+  },
+  {
+    "id": "anthropic-claude-opus-sonnet-56-2026",
+    "date": "2026-12-21",
+    "yearNum": 2026,
+    "yearLabel": "2026-12-21",
+    "dateLabel": "2026-12-21",
+    "precision": "day",
+    "impactScore": 0.6,
+    "globalVisibility": "contextual",
+    "scope": "world",
+    "status": "completed",
+    "canonicalOrigin": "core",
+    "title": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6",
+    "title_vi": "Anthropic ra mắt Claude Opus 5.6 và Sonnet 5.6",
+    "description": "Anthropic announced Claude Opus 5.6 and Sonnet 5.6 for coding, analysis and design, retaining their predecessors’ per-token prices. The company reported gains in vision and spatial reasoning; benchmark results are vendor-reported.",
+    "description_vi": "Anthropic công bố Claude Opus 5.6 và Sonnet 5.6 cho lập trình, phân tích và thiết kế, giữ giá mỗi token như phiên bản trước. Các cải thiện về thị giác và suy luận không gian do hãng báo cáo.",
+    "domains": [
+      "technology",
+      "systems"
+    ],
+    "tags": [
+      "ai",
+      "models"
+    ],
+    "knowledgeLayer": "world",
+    "sources": [
+      {
+        "type": "official",
+        "citation": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 — 2026-12-21",
+        "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+      }
+    ],
+    "provenance": {
+      "publicationDate": "2026-12-21",
+      "curationNote": "Provisional editorial score 0.60, not an empirical measurement.",
+      "impactRationale": "Contextual release milestone for general-purpose AI models used in applied software and design workflows."
+    }
   }
 ]
