@@ -1,12 +1,12 @@
 name: ingest-worldcup
 
-# Refresh the worldcup-2026 pack from openfootball (real, public-domain data)
-# every day. The ingest script validates in memory and writes nothing on error;
-# if the data changed, commit it — which triggers the gated Pages deploy.
+# Manual refresh of the worldcup-2026 pack from openfootball (public domain).
+# The daily cron is off: openfootball stores 90-minute scores, so a scheduled
+# run would overwrite extra-time results (England 2–1 Norway, 11 July 2026).
+# workflow_dispatch stays for a deliberate hand run. The script validates in
+# memory and writes nothing on error; a changed pack is committed and pushed.
 
 on:
-  schedule:
-    - cron: "0 6 * * *"   # daily 06:00 UTC (after most match days finish)
   workflow_dispatch:
 
 permissions:

@@ -4494,52 +4494,6 @@
     ]
   },
   {
-    "id": "wc2026-w91-w92-0711",
-    "title": "W91 vs W92",
-    "description": "Quarter-final fixture: W91 vs W92, July 11, 2026 at Miami (Miami Gardens).",
-    "yearNum": 2026,
-    "yearLabel": "2026",
-    "precision": "day",
-    "domains": [
-      "culture",
-      "systems"
-    ],
-    "impactScore": 0.5,
-    "tags": [
-      "world-cup-2026",
-      "quarter-final",
-      "w91",
-      "w92"
-    ],
-    "date": "2026-07-11",
-    "dateLabel": "July 11, 2026",
-    "status": "scheduled",
-    "entities": [
-      "W91",
-      "W92",
-      "Quarter-final"
-    ],
-    "whyItMatters": "This quarter-final decides who advances to the semi-finals — a win here puts a side on the doorstep of the final.",
-    "sources": [
-      {
-        "type": "open-data",
-        "citation": "openfootball/worldcup.json (public domain)",
-        "url": "https://github.com/openfootball/worldcup.json"
-      }
-    ],
-    "nextWatchpoints": [
-      "Which Round-of-16 victors book this fixture",
-      "The semi-final showdown the winner earns",
-      "How the bottom half of the bracket resolves"
-    ],
-    "whyItMatters_vi": "Trận tứ kết này quyết định ai sẽ đi tiếp vào bán kết — một chiến thắng ở đây đưa đội bóng đến ngay ngưỡng cửa chung kết.",
-    "nextWatchpoints_vi": [
-      "Những đội thắng ở vòng 1/8 nào sẽ ghi tên vào cặp đấu này",
-      "Cuộc so tài bán kết mà đội chiến thắng giành được",
-      "Nửa dưới của nhánh đấu ngã ngũ ra sao"
-    ]
-  },
-  {
     "id": "wc2026-w95-w96-0711",
     "title": "W95 vs W96",
     "description": "Quarter-final fixture: W95 vs W96, July 11, 2026 at Kansas City.",
@@ -5757,8 +5711,8 @@
   },
   {
     "id": "wc2026-norway-england-0711",
-    "title": "Norway 1–1 England",
-    "description": "Norway drew England 1–1 in Quarter-final.",
+    "title": "England 2–1 Norway",
+    "description": "England beat Norway 2–1 after extra time in Quarter-final.",
     "yearNum": 2026,
     "yearLabel": "2026",
     "precision": "day",
@@ -5766,27 +5720,27 @@
       "culture",
       "systems"
     ],
-    "impactScore": 0.52,
+    "impactScore": 0.57,
     "tags": [
       "world-cup-2026",
       "quarter-final",
-      "norway",
-      "england"
+      "england",
+      "norway"
     ],
     "date": "2026-07-11",
     "dateLabel": "July 11, 2026",
     "status": "completed",
     "entities": [
-      "Norway",
       "England",
+      "Norway",
       "Quarter-final"
     ],
     "whyItMatters": "A quarter-final pitting England's tournament pedigree against a Norway side riding Haaland's firepower — the winner books a semi-final and moves within touching distance of the final.",
     "sources": [
       {
-        "type": "open-data",
-        "citation": "openfootball/worldcup.json (public domain)",
-        "url": "https://github.com/openfootball/worldcup.json"
+        "type": "news",
+        "citation": "Reuters — Bellingham double guides England to World Cup semis after extra time, cited in wc2026/history/2026-07-11.json",
+        "url": "https://www.reuters.com/sports/soccer/bellingham-double-guides-england-world-cup-semis-extra-time-win-over-norway-2026-07-11/"
       }
     ],
     "whyItMatters_vi": "Một trận tứ kết đặt bề dày kinh nghiệm ở các giải lớn của tuyển Anh trước một Na Uy đang nương vào hỏa lực của Haaland — đội thắng giành vé bán kết và tiến đến sát ngưỡng cửa chung kết.",
