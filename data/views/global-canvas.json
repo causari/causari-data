@@ -1,6 +1,6 @@
 {
   "id": "global-canvas-v1",
-  "version": "1.6.3",
+  "version": "1.6.4",
   "title": "Causari Global Canvas",
   "description": "Curated projection of canonical Causari events for the default /app timeline. This is not the union of all packs.",
   "source": "data/events.json",
@@ -122,7 +122,8 @@
     "oecd-global-ai-adoption-survey-2026",
     "anthropic-ai-research-safeguards-2026",
     "anthropic-claude-conjectures-2026",
-    "google-gemini-helium-2026"
+    "google-gemini-helium-2026",
+    "anthropic-claude-opus-sonnet-56-2026"
   ],
   "presentation": {
     "big-bang": {
@@ -566,6 +567,11 @@
       "tag": "AI"
     },
     "google-gemini-helium-2026": {
+      "lod": 2,
+      "lane": "modern-world",
+      "tag": "AI"
+    },
+    "anthropic-claude-opus-sonnet-56-2026": {
       "lod": 2,
       "lane": "modern-world",
       "tag": "AI"
