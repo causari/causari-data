@@ -48,3 +48,75 @@ test('legacy core correction retains exact URL-less provenance and existing LOD'
  const create=structuredClone(payload);create.items[0].event.sources.unshift(seed);
  assert.throws(()=>plan(create,[],view,[]),/sources required/);
 });
+
+// Correction fixture: a legacy core event with optional, nested and harness-managed data.
+const stored={...event,date:'2026-12-05',title_vi:'Mẫu',description_vi:'Chỉ để kiểm thử.',wikidataId:'Q1',entities:['Fixture'],metrics:{unit:'users',range:{low:1,high:2}},canonicalOrigin:'core',provenance:{publicationDate:'2026-12-05',globalAiIngestId:'earlier',impactRationale:'Earlier'}};
+const correction=(mutate=()=>{},old=stored)=>{const p=structuredClone(payload);p.ingestId='fixture-correct';Object.assign(p.items[0],{action:'correct',expectedEventHash:hash(old),event:structuredClone(old)});mutate(p.items[0].event,p.items[0],p);return p};
+const storedView={eventIds:[stored.id],presentation:{[stored.id]:{lod:2,lane:'modern-world',tag:'AI'}}};
+const correct=(mutate,old=stored)=>plan(correction(mutate,old),[old],storedView,[]);
+
+test('correction that omits or blanks stored data is rejected by name',()=>{
+ for(const [mutate,names] of [
+  [e=>{delete e.title_vi},['title_vi']],
+  [e=>{delete e.title_vi;delete e.description_vi;delete e.wikidataId},['title_vi','description_vi','wikidataId']],
+  [e=>{e.title_vi=null},['title_vi']],
+  [e=>{e.description_vi=' '},['description_vi']],
+  [e=>{e.entities=[]},['entities']],
+  [e=>{delete e.metrics.unit},['metrics.unit']],
+  [e=>{delete e.metrics.range.high},['metrics.range.high']],
+  [e=>{delete e.metrics},['metrics.unit','metrics.range.low','metrics.range.high']],
+  [e=>{e.metrics='users'},['metrics.unit']],
+  [e=>{delete e.provenance.publicationDate},['provenance.publicationDate']],
+  [e=>{delete e.provenance},['provenance.publicationDate']]
+ ])assert.throws(()=>correct(mutate),error=>/correction omits stored fields/.test(error.message)&&names.every(n=>error.message.includes(n)),names.join());
+});
+test('complete correction may change every value and omit only harness-managed fields',()=>{
+ const r=correct(e=>{e.title='Corrected';e.title_vi='Đã sửa';e.metrics.range.high=3;delete e.canonicalOrigin;delete e.provenance.globalAiIngestId;delete e.provenance.impactRationale});
+ assert.equal(r.events[0].title_vi,'Đã sửa');assert.equal(r.events[0].metrics.range.high,3);
+ assert.equal(r.events[0].canonicalOrigin,'core');assert.equal(r.events[0].provenance.globalAiIngestId,'fixture-correct');
+});
+test('declared removeFields are removed and audited',()=>{
+ const r=correct((e,item)=>{delete e.title_vi;delete e.metrics.range.low;item.removeFields=['title_vi','metrics.range.low']});
+ assert.ok(!Object.hasOwn(r.events[0],'title_vi'));assert.deepEqual(r.events[0].metrics,{unit:'users',range:{high:2}});
+ assert.equal(r.events[0].description_vi,stored.description_vi);
+ assert.deepEqual(r.log[0].changes[0].removedFields,['title_vi','metrics.range.low']);
+ assert.deepEqual(r.log[0].changes[0].before,stored);
+ const whole=correct((e,item)=>{delete e.metrics;item.removeFields=['metrics']});
+ assert.ok(!Object.hasOwn(whole.events[0],'metrics'));
+ assert.throws(()=>correct((e,item)=>{delete e.title_vi;delete e.description_vi;item.removeFields=['title_vi']}),/omits stored fields: description_vi/);
+});
+test('removeFields rejects protected, unknown, contradictory and malformed names',()=>{
+ for(const name of ['id','title','description','yearNum','yearLabel','precision','domains','impactScore','tags','wikidataId','canonicalOrigin','sources','provenance','provenance.publicationDate','knowledgeLayer','globalVisibility'])
+  assert.throws(()=>correct((e,item)=>{item.removeFields=[name]}),/protected field/,name);
+ for(const name of ['titel_vi','whyItMatters','metrics.missing','entities.0','constructor','title_vi.length',''])
+  assert.throws(()=>correct((e,item)=>{item.removeFields=[name]}),/not in stored event|must list/,name);
+ assert.throws(()=>correct((e,item)=>{item.removeFields=['title_vi']}),/still present/);
+ assert.throws(()=>correct((e,item)=>{e.title_vi=null;item.removeFields=['title_vi']}),/still present/);
+ for(const bad of ['title_vi',{title_vi:true},[1],['title_vi','title_vi']])
+  assert.throws(()=>correct((e,item)=>{delete e.title_vi;item.removeFields=bad}),/removeFields must list/);
+ const create=structuredClone(payload);create.items[0].removeFields=['title_vi'];
+ assert.throws(()=>plan(create,[],view,[]),/not in stored event/);
+});
+test('stored forecast cannot be corrected into any layer',()=>{
+ const forecast={...stored,yearNum:2025,yearLabel:'2025',precision:'year',knowledgeLayer:'forecast'};delete forecast.date;
+ for(const layer of ['world','evidence'])assert.throws(()=>correct(e=>{e.knowledgeLayer=layer},forecast),/stored forecast/);
+ assert.throws(()=>correct(undefined,forecast),/forecast/);
+});
+const dated=(precision,yearNum,date,checkedAt='2026-12-06')=>{const p=structuredClone(payload);p.checkedAt=checkedAt;const e=p.items[0].event;Object.assign(e,{precision,yearNum,date});if(date===undefined)delete e.date;return p};
+test('events after checkedAt are rejected at their own precision',()=>{
+ for(const args of [['day',2026,'2026-12-07'],['day',2027,'2027-01-01'],['month',2027,'2027-01'],['month',2026,'2026-12','2026-11-30'],['month',2026,'2026-12-31'],['year',2027],['year',2080],['year',2027,'2027'],['year',2026,'2026-12-31']])
+  assert.throws(()=>plan(dated(...args),[],view,[]),/after checkedAt/,args.join());
+ assert.throws(()=>correct(e=>{e.precision='year';e.yearNum=2080;delete e.date},(({date,...rest})=>rest)(stored)),/after checkedAt/);
+});
+test('events on the checkedAt day, month or year are accepted',()=>{
+ for(const args of [['day',2026,'2026-12-06'],['month',2026,'2026-12'],['month',2026,'2026-12-01'],['year',2026],['year',2026,'2026'],['year',-500]])
+  assert.equal(plan(dated(...args),[],view,[]).events.length,1,args.join());
+});
+test('impossible, mismatched or missing dates are rejected at every precision',()=>{
+ for(const args of [['month',2025,'2025-13'],['month',2025,'2025-00'],['month',2025,'2024-12'],['month',2025,'2025'],['month',2025,'2025-02-30'],['month',2025],['year',2025,'2024'],['year',2025,'2024-05'],['year',2025,'2025-13'],['year',2025,'soon'],['year',2025,null],['day',2025,'2025-12'],['day',2025,'2024-12-01']])
+  assert.throws(()=>plan(dated(...args),[],view,[]),/invalid event date/,args.join());
+});
+test('replay of an intake accepted under older rules stays a no-op',()=>{
+ const p=dated('year',2080,undefined,'2099-01-01');
+ assert.equal(plan(p,[],view,[{ingestId:p.ingestId,hash:hash(p)}]),null);
+});

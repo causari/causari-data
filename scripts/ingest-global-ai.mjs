@@ -13,6 +13,22 @@ const httpsSource=s=>{try{return str(s?.citation)&&str(s?.type)&&typeof s.url===
 const exactSource=(a,b)=>hash(a)===hash(b);
 const ownsCore=(old,view)=>old.canonicalOrigin==='core'||(!Object.hasOwn(old,'canonicalOrigin')&&!Object.values(view.promotedFromPacks??{}).some(ids=>ids.includes(old.id)));
 const date=x=>typeof x==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(x)&&Number.isFinite(Date.parse(x))&&new Date(x).toISOString().slice(0,10)===x;
+// YYYY, YYYY-MM or YYYY-MM-DD naming a real calendar date.
+const partialDate=x=>typeof x==='string'&&/^\d{4}(?:-\d{2}){0,2}$/.test(x)&&date((x+'-01-01').slice(0,10));
+const minDateLength={day:10,month:7,year:4};
+const plain=x=>!!x&&typeof x==='object'&&!Array.isArray(x);
+const blank=x=>x==null||typeof x==='string'&&!x.trim()||Array.isArray(x)&&!x.length;
+const hasPath=(x,path)=>path.split('.').every(k=>{const found=plain(x)&&Object.hasOwn(x,k);if(found)x=x[k];return found});
+// Written by the harness on every apply, so a payload need not resend them.
+const managedFields=['canonicalOrigin','provenance.globalAiIngestId','provenance.impactRationale'];
+const protectedFields=['id','title','description','yearNum','yearLabel','precision','domains','impactScore','tags','wikidataId','canonicalOrigin','sources','provenance','knowledgeLayer','globalVisibility'];
+// Stored fields, including nested object keys, that the payload drops or blanks without declaring it.
+const omittedFields=(old,next,removed,prefix='')=>Object.keys(old).flatMap(k=>{
+ const path=prefix+k;
+ if(managedFields.includes(path)||removed.includes(path))return [];
+ if(plain(old[k]))return omittedFields(old[k],plain(next[k])?next[k]:{},removed,path+'.');
+ return Object.hasOwn(next,k)&&(!blank(next[k])||blank(old[k]))?[]:[path];
+});
 export function plan(input,events,view,log){
  assert(input&&typeof input.ingestId==='string'&&/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(input.ingestId)&&date(input.checkedAt),'invalid intake identity');
  assert(input.sourceReviewComplete===true&&input.dedupReviewed===true,'review required');
@@ -25,14 +41,25 @@ export function plan(input,events,view,log){
   const e=item.event;assert(e&&typeof e.id==='string'&&/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(e.id)&&!seen.has(e.id),'invalid or duplicate event id');seen.add(e.id);
   assert(['create','correct'].includes(item.action)&&str(item.reason)&&str(item.impactRationale),'action and rationale required');
   assert(str(e.title)&&str(e.description)&&str(e.yearLabel)&&Number.isFinite(e.yearNum)&&['day','month','year'].includes(e.precision),'invalid event fields');
-  assert(e.precision!=='day'||(date(e.date)&&e.yearNum===Number(e.date.slice(0,4))),'invalid event date');
+  assert(e.date===undefined?e.precision==='year':partialDate(e.date)&&e.date.length>=minDateLength[e.precision]&&e.yearNum===Number(e.date.slice(0,4)),'invalid event date');
+  assert(e.yearNum<=Number(input.checkedAt.slice(0,4))&&(e.date===undefined||e.date<=input.checkedAt.slice(0,e.date.length)),'event occurs after checkedAt');
   assert(Array.isArray(e.domains)&&e.domains.length&&e.domains.every(x=>['technology','humanities','systems','science','economy','geopolitics','philosophy','environment','culture','health'].includes(x))&&Array.isArray(e.tags)&&e.tags.every(str),'invalid domains/tags');
   assert(Number.isFinite(e.impactScore)&&e.impactScore>=0&&e.impactScore<=1,'invalid editorial score');
   assert(['world','evidence','forecast'].includes(e.knowledgeLayer)&&['contextual','major','pack-only'].includes(e.globalVisibility),'explicit classification required');
   assert(e.knowledgeLayer!=='forecast','forecast intake not supported in v0.1');
   const i=events.findIndex(x=>x.id===e.id),old=events[i];
   assert(item.action==='create'?i<0:i>=0,'create/correct mismatch');
+  assert(old?.knowledgeLayer!=='forecast','stored forecast requires separate review');
   if(old){assert(ownsCore(old,view),'pack-owned or ambiguous legacy correction requires pack workflow');assert(item.expectedEventHash===hash(old),'stale correction');}
+  const removed=item.removeFields??[];
+  assert(Array.isArray(removed)&&removed.every(str)&&new Set(removed).size===removed.length,'removeFields must list unique field names');
+  for(const path of removed){
+   assert(!protectedFields.includes(path.split('.')[0]),'removeFields names a protected field: '+path);
+   assert(hasPath(old,path),'removeFields names a field not in stored event: '+path);
+   assert(!hasPath(e,path),'removeFields names a field still present in payload: '+path);
+  }
+  const omitted=old?omittedFields(old,e,removed):[];
+  assert(!omitted.length,'correction omits stored fields: '+omitted.join(', ')+' (resend them or declare removeFields)');
   const priorSources=old?.sources??[];
   assert(Array.isArray(e.sources)&&e.sources.some(httpsSource)&&e.sources.every(s=>httpsSource(s)||priorSources.some(p=>exactSource(p,s))),'sources required: new sources must have HTTPS URLs');
   if(old){assert(priorSources.every(s=>e.sources.some(t=>httpsSource(s)?s.url===t.url:exactSource(s,t))),'preserve prior sources');}
@@ -49,18 +76,21 @@ export function plan(input,events,view,log){
    if(!alreadyProjected)view.eventIds.push(e.id);
    if(item.presentation!=null)view.presentation[e.id]={...view.presentation[e.id],...item.presentation};
   }
-  changes.push({id:e.id,action:item.action,reason:item.reason,before:old||null,afterHash:hash(next)});
+  changes.push({id:e.id,action:item.action,reason:item.reason,removedFields:removed,before:old||null,afterHash:hash(next)});
  }
  log.push({ingestId:input.ingestId,checkedAt:input.checkedAt,hash:digest,changes});
  return {events,view,log};
 }
 export {hash};
 if(process.argv[1]&&fileURLToPath(import.meta.url)===process.argv[1]){
- const args=process.argv.slice(2),file=args.find(x=>!x.startsWith('--'));assert(file,'intake file required');
+ const args=process.argv.slice(2),files=args.filter(x=>x!=='--dry-run'),file=files[0];
+ assert(files.length===1&&!file.startsWith('-'),'usage: node scripts/ingest-global-ai.mjs <file> [--dry-run]; got: '+args.join(' '));
  const paths=['data/events.json','data/views/global-canvas.json','data/global-ai-ingest-log.json'];
  const originals=paths.map(p=>readFileSync(join(root,p)));
- const result=plan(JSON.parse(readFileSync(file,'utf8')),...originals.map(b=>JSON.parse(b)));
+ const input=JSON.parse(readFileSync(file,'utf8')),result=plan(input,...originals.map(b=>JSON.parse(b)));
  if(!result){console.log('Idempotent no-op');process.exit(0)}
+ // One day of slack: the reviewer's local date can be ahead of UTC.
+ assert(input.checkedAt<=new Date(Date.now()+864e5).toISOString().slice(0,10),'checkedAt is in the future');
  const values=[result.events,result.view,result.log],tmp=mkdtempSync(join(tmpdir(),'global-ai-'));
  try{for(const dir of ['data','packs','scripts','schema'])cpSync(join(root,dir),join(tmp,dir),{recursive:true});
  paths.forEach((p,i)=>writeFileSync(join(tmp,p),JSON.stringify(values[i],null,2)+'\n'));

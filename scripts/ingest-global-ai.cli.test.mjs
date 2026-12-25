@@ -1,10 +1,10 @@
 // CLI integration test in an isolated copy; never modifies checkout data.
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
-import {readFileSync,writeFileSync,mkdtempSync,cpSync,rmSync,mkdirSync} from 'node:fs';
+import {readFileSync,writeFileSync,mkdtempSync,cpSync,rmSync,mkdirSync,readdirSync,existsSync} from 'node:fs';
 import {tmpdir} from 'node:os';
 import {join} from 'node:path';
-import {fileURLToPath} from 'node:url';
+import {fileURLToPath,pathToFileURL} from 'node:url';
 import {spawnSync} from 'node:child_process';
 import {hash} from './ingest-global-ai.mjs';
 const root=fileURLToPath(new URL('../',import.meta.url));
@@ -89,4 +89,72 @@ test('reviewed real four-item batch: historical corrections plus two new announc
   for(const e of fixture.corrections){const old=fixture.before.find(b=>b.id===e.id),updated=next.find(x=>x.id===e.id);assert.equal(updated.date,e.date);assert.equal(updated.impactScore,old.impactScore);assert.deepEqual(nextView.presentation[e.id],startView.presentation[e.id]);assert.deepEqual(nextLog.at(-1).changes.find(c=>c.id===e.id).before,old)}
   assert.equal(nextLog.at(-1).changes.length,4);assert.match(run(),/Idempotent no-op/);unchanged(after);
  }finally{rmSync(dir,{recursive:true,force:true})}
+});
+
+// Isolated checkout holding the pinned pre-correction records; removed after the test.
+const targets=['data/events.json','data/views/global-canvas.json','data/global-ai-ingest-log.json'];
+const sandbox=t=>{
+ const dir=mkdtempSync(join(tmpdir(),'global-ai-cli-test-')),work=mkdtempSync(join(tmpdir(),'global-ai-intake-'));
+ t.after(()=>[dir,work].forEach(d=>rmSync(d,{recursive:true,force:true})));
+ for(const name of ['data','packs','scripts','schema'])cpSync(join(root,name),join(dir,name),{recursive:true});
+ const fixture=JSON.parse(readFileSync(join(root,'scripts/fixtures/global-ai-reviewed-2026-12-13.json'),'utf8'));
+ const read=i=>JSON.parse(readFileSync(join(dir,targets[i]),'utf8'));
+ // Mixed trailing whitespace: a rollback that re-serialises JSON would not match these bytes.
+ const write=(i,value)=>writeFileSync(join(dir,targets[i]),JSON.stringify(value,null,2)+'\r\n \n');
+ write(0,read(0).map(e=>fixture.before.find(b=>b.id===e.id)??e));write(1,read(1));write(2,read(2));
+ const files=()=>readdirSync(dir,{recursive:true,withFileTypes:true}).filter(f=>f.isFile()).map(f=>join(f.parentPath??f.path,f.name)).sort();
+ const tree=()=>new Map(files().map(f=>[f,readFileSync(f)]));
+ const unchanged=before=>{const now=tree();assert.deepEqual([...now.keys()],[...before.keys()]);for(const [f,b] of now)assert.ok(b.equals(before.get(f)),f+' changed unexpectedly');assert.ok(!existsSync(join(dir,'.global-ai-ingest-lock')),'lock left behind')};
+ const intake=(id='transformer')=>({ingestId:'cli-'+id,checkedAt:fixture.asOf,sourceReviewComplete:true,dedupReviewed:true,items:[{action:'correct',reason:'Isolated fixture',impactRationale:'Retain existing editorial score',event:structuredClone(fixture.corrections.find(e=>e.id===id)),expectedEventHash:hash(read(0).find(e=>e.id===id)),includeInGlobal:true}]});
+ const run=(input,args=['--dry-run'],node=[])=>{const file=join(work,'intake.json');writeFileSync(file,JSON.stringify(input));return spawnSync(process.execPath,[...node,join(dir,'scripts/ingest-global-ai.mjs'),file,...args],{cwd:dir,encoding:'utf8',timeout:90000,maxBuffer:4*1024*1024})};
+ const rejects=(r,pattern)=>{assert.notEqual(r.status,0,'expected rejection\n'+r.stdout);assert.match(r.stderr,pattern)};
+ return {dir,work,read,write,tree,unchanged,intake,run,rejects};
+};
+
+test('CLI rejects unknown flags and stray arguments without writing',t=>{
+ const s=sandbox(t),before=s.tree();
+ for(const args of [['--dryrun'],['--dry-run=true'],['-n'],['--dry-run','--force'],['dry-run'],['\u2014dry-run']]){s.rejects(s.run(s.intake(),args),/usage:/);s.unchanged(before)}
+});
+
+test('CLI rejects omitted fields and forecast relabelling on real records',t=>{
+ const s=sandbox(t),before=s.tree();
+ const omitted=s.intake('chatgpt');delete omitted.items[0].event.wikidataId;
+ s.rejects(s.run(omitted,[]),/omits stored fields: wikidataId/);s.unchanged(before);
+ const mar=s.read(0).find(e=>e.id==='mar');assert.equal(mar.knowledgeLayer,'forecast','Need a stored forecast fixture');
+ const relabelled=s.intake();
+ relabelled.items[0]={...relabelled.items[0],expectedEventHash:hash(mar),includeInGlobal:s.read(1).eventIds.includes('mar'),event:{...mar,knowledgeLayer:'world',globalVisibility:'contextual',precision:'year',sources:[...mar.sources,{type:'official',citation:'Fixture',url:'https://example.org/mars'}]}};
+ s.rejects(s.run(relabelled,[]),/after checkedAt/);s.unchanged(before);
+ // Backdating the same forecast must not get around the stored-layer guard.
+ Object.assign(relabelled.items[0].event,{yearNum:2025,yearLabel:'2025'});
+ s.rejects(s.run(relabelled,[]),/stored forecast/);s.unchanged(before);
+});
+
+test('CLI bounds checkedAt by today plus one timezone day; replay stays a no-op',t=>{
+ const s=sandbox(t),before=s.tree(),utc=n=>new Date(Date.now()+n*864e5).toISOString().slice(0,10);
+ const at=n=>{let day,r;do{day=utc(0);r=s.run({...s.intake(),checkedAt:utc(n)})}while(day!==utc(0));return r};
+ const tomorrow=at(1);assert.equal(tomorrow.status,0,tomorrow.stderr);
+ for(const n of [2,400]){s.rejects(at(n),/checkedAt is in the future/);s.unchanged(before)}
+ const old={...s.intake(),checkedAt:utc(400)};
+ s.write(2,[...s.read(2),{ingestId:old.ingestId,checkedAt:old.checkedAt,hash:hash(old),changes:[]}]);
+ const logged=s.tree(),replay=s.run(old,[]);assert.equal(replay.status,0,replay.stderr);assert.match(replay.stdout,/Idempotent no-op/);s.unchanged(logged);
+});
+
+test('failed second or third write restores all three files byte for byte',t=>{
+ const s=sandbox(t),before=s.tree(),preload=join(s.work,'fail-write.mjs');
+ // Fail one real fs call in the child, after recording how many targets already changed.
+ for(const op of ['writeFileSync','renameSync'])for(const nth of [1,2]){
+  writeFileSync(preload,`import fs from 'node:fs';import {syncBuiltinESMExports} from 'node:module';
+const real=fs.${op},targets=${JSON.stringify(targets.map(p=>join(s.dir,p)))},originals=targets.map(p=>fs.readFileSync(p));
+fs.${op}=(path,...rest)=>{if(String(path).endsWith('next-${nth}')){console.error('INJECTED after '+targets.filter((p,i)=>!fs.readFileSync(p).equals(originals[i])).length+' replaced');throw Error('injected ${op}')}return real(path,...rest)};syncBuiltinESMExports();`);
+  const r=s.run(s.intake(),[],['--import',pathToFileURL(preload).href]);
+  s.rejects(r,new RegExp('injected '+op));assert.match(r.stderr,new RegExp('INJECTED after '+nth+' replaced'));s.unchanged(before);
+ }
+ const retry=s.run(s.intake(),[]);assert.equal(retry.status,0,retry.stderr);assert.match(retry.stdout,/Applied/);
+});
+
+test('validator failure leaves the whole checkout byte-identical',t=>{
+ const s=sandbox(t),before=s.tree(),input=s.intake();
+ // Moving Transformer after its own successors passes intake rules but creates retro-causal links.
+ Object.assign(input.items[0].event,{yearNum:2026,date:'2026-01-01',yearLabel:'2026-01-01',dateLabel:'2026-01-01'});
+ const r=s.run(input,[]);s.rejects(r,/canonical-quality error/);assert.doesNotMatch(r.stdout,/Applied/);s.unchanged(before);
 });
