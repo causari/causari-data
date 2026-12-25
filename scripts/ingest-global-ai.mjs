@@ -17,7 +17,9 @@ const date=x=>typeof x==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(x)&&Number.isFinit
 const partialDate=x=>typeof x==='string'&&/^\d{4}(?:-\d{2}){0,2}$/.test(x)&&date((x+'-01-01').slice(0,10));
 const minDateLength={day:10,month:7,year:4};
 const plain=x=>!!x&&typeof x==='object'&&!Array.isArray(x);
-const blank=x=>x==null||typeof x==='string'&&!x.trim()||Array.isArray(x)&&!x.length;
+const blank=x=>x==null||typeof x==='string'&&!x.trim()||Array.isArray(x)&&x.every(blank);
+const kind=x=>x===null?'null':Array.isArray(x)?'array':typeof x;
+const sameType=(a,b)=>kind(a)===kind(b)&&(!Array.isArray(a)||b.every(v=>a.some(w=>kind(w)===kind(v))));
 const hasPath=(x,path)=>path.split('.').every(k=>{const found=plain(x)&&Object.hasOwn(x,k);if(found)x=x[k];return found});
 // Written by the harness on every apply, so a payload need not resend them.
 const managedFields=['canonicalOrigin','provenance.globalAiIngestId','provenance.impactRationale'];
@@ -28,6 +30,14 @@ const omittedFields=(old,next,removed,prefix='')=>Object.keys(old).flatMap(k=>{
  if(managedFields.includes(path)||removed.includes(path))return [];
  if(plain(old[k]))return omittedFields(old[k],plain(next[k])?next[k]:{},removed,path+'.');
  return Object.hasOwn(next,k)&&(!blank(next[k])||blank(old[k]))?[]:[path];
+});
+// Stored fields whose replacement is another JSON type, such as {} for a string.
+const retypedFields=(old,next,prefix='')=>Object.keys(old).filter(k=>Object.hasOwn(next,k)&&!managedFields.includes(prefix+k)&&!blank(old[k])).flatMap(k=>
+ !sameType(old[k],next[k])?[prefix+k]:plain(old[k])?retypedFields(old[k],next[k],prefix+k+'.'):[]);
+// Prior sources absent from the payload in their exact stored form; a URL match names the differing keys.
+const alteredSources=(prior,next)=>prior.filter(s=>!next.some(t=>exactSource(s,t))).flatMap(s=>{
+ const label='sources['+(s.url??s.citation)+']',t=s.url&&next.find(x=>x.url===s.url);
+ return t?[...new Set([...Object.keys(s),...Object.keys(t)])].filter(k=>hash([s[k]??null,Object.hasOwn(s,k)])!==hash([t[k]??null,Object.hasOwn(t,k)])).map(k=>label+'.'+k):[label];
 });
 export function plan(input,events,view,log){
  assert(input&&typeof input.ingestId==='string'&&/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(input.ingestId)&&date(input.checkedAt),'invalid intake identity');
@@ -50,6 +60,9 @@ export function plan(input,events,view,log){
   const i=events.findIndex(x=>x.id===e.id),old=events[i];
   assert(item.action==='create'?i<0:i>=0,'create/correct mismatch');
   assert(old?.knowledgeLayer!=='forecast','stored forecast requires separate review');
+  const forecastFields=Object.keys(e).filter(k=>k.startsWith('forecast'));
+  assert(!forecastFields.length,'forecast fields require separate review: '+forecastFields.join(', '));
+  assert(e.status===undefined||['completed','live'].includes(e.status),'status must be completed or live');
   if(old){assert(ownsCore(old,view),'pack-owned or ambiguous legacy correction requires pack workflow');assert(item.expectedEventHash===hash(old),'stale correction');}
   const removed=item.removeFields??[];
   assert(Array.isArray(removed)&&removed.every(str)&&new Set(removed).size===removed.length,'removeFields must list unique field names');
@@ -60,9 +73,12 @@ export function plan(input,events,view,log){
   }
   const omitted=old?omittedFields(old,e,removed):[];
   assert(!omitted.length,'correction omits stored fields: '+omitted.join(', ')+' (resend them or declare removeFields)');
+  const retyped=old?retypedFields(old,e):[];
+  assert(!retyped.length,'correction changes the type of stored fields: '+retyped.join(', '));
   const priorSources=old?.sources??[];
   assert(Array.isArray(e.sources)&&e.sources.some(httpsSource)&&e.sources.every(s=>httpsSource(s)||priorSources.some(p=>exactSource(p,s))),'sources required: new sources must have HTTPS URLs');
-  if(old){assert(priorSources.every(s=>e.sources.some(t=>httpsSource(s)?s.url===t.url:exactSource(s,t))),'preserve prior sources');}
+  const altered=alteredSources(priorSources,e.sources);
+  assert(!altered.length,'preserve prior sources verbatim; missing or changed: '+altered.join(', '));
   if(priorSources.some(s=>!httpsSource(s))){assert(e.sources.some(s=>httpsSource(s)&&!priorSources.some(p=>p.url===s.url)),'legacy correction requires new HTTPS evidence');}
   assert(typeof item.includeInGlobal==='boolean','explicit promotion required');
   assert(!item.includeInGlobal||e.globalVisibility!=='pack-only','cannot promote pack-only');
@@ -106,7 +122,12 @@ if(process.argv[1]&&fileURLToPath(import.meta.url)===process.argv[1]){
    paths.forEach((p,i)=>{const staged=join(lock,'next-'+i);writeFileSync(staged,JSON.stringify(values[i],null,2)+'\n');renameSync(staged,join(root,p));});
    started=false;
   }catch(error){
-   if(started){paths.forEach((p,i)=>writeFileSync(join(root,p),originals[i]));started=false;}
+   if(started){
+    const failed=[];
+    paths.forEach((p,i)=>{try{writeFileSync(join(root,p),originals[i])}catch(e){failed.push(p+' ('+e.message+'; backup '+join(lock,String(i))+')')}});
+    if(failed.length)throw Error(error.message+'; rollback also failed for '+failed.join(', '),{cause:error});
+    started=false;
+   }
    throw error;
   }finally{if(!started)rmSync(lock,{recursive:true,force:true});}
  }

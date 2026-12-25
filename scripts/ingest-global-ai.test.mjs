@@ -120,3 +120,36 @@ test('replay of an intake accepted under older rules stays a no-op',()=>{
  const p=dated('year',2080,undefined,'2099-01-01');
  assert.equal(plan(p,[],view,[{ingestId:p.ingestId,hash:hash(p)}]),null);
 });
+
+test('stored HTTPS sources must be resent verbatim; differing keys are named',()=>{
+ const old={...stored,sources:[{...event.sources[0],reliability:.98}]},url=event.sources[0].url;
+ for(const [mutate,key] of [[s=>{delete s.reliability},'reliability'],[s=>{s.reliability=null},'reliability'],[s=>{s.reliability=.5},'reliability'],[s=>{s.citation='Rewritten'},'citation'],[s=>{s.type='blog'},'type'],[s=>{s.note='Added'},'note']])
+  assert.throws(()=>correct(e=>mutate(e.sources[0]),old),error=>error.message.includes('preserve prior sources')&&error.message.includes('sources['+url+'].'+key),key);
+ assert.throws(()=>correct(e=>{e.sources=[{type:'official',citation:'Other',url:'https://example.org/other'}]},old),error=>error.message.includes('preserve prior sources')&&error.message.includes('sources['+url+']'));
+});
+test('a corrected citation is added beside the stored source',()=>{
+ const old={...stored,sources:[{...event.sources[0],reliability:.98}]};
+ const r=correct(e=>{e.sources.push({...e.sources[0],citation:'Corrected'})},old);
+ assert.deepEqual(r.events[0].sources,[old.sources[0],{...old.sources[0],citation:'Corrected'}]);
+});
+test('self-declared forecast or scheduled events are rejected on create and correct',()=>{
+ const intake=(action,mutate)=>action==='create'?(()=>{const p=structuredClone(payload);mutate(p.items[0].event);return plan(p,[],view,[])})():correct(mutate);
+ for(const action of ['create','correct'])for(const layer of ['world','evidence']){
+  for(const status of ['scheduled','forecast','planned',null])assert.throws(()=>intake(action,e=>{e.knowledgeLayer=layer;e.status=status}),/status must be completed or live/,[action,layer,status].join());
+  for(const [key,value] of [['forecastConfidence',.4],['forecastConfidence',null],['forecastReasoning','Trend'],['forecastQuality',{status:'tracked'}]])
+   assert.throws(()=>intake(action,e=>{e.knowledgeLayer=layer;e[key]=value}),error=>error.message.includes('forecast fields')&&error.message.includes(key),[action,layer,key].join());
+ }
+});
+test('completed and live events are still accepted',()=>{
+ for(const status of ['completed','live'])assert.equal(correct(e=>{e.status=status}).events[0].status,status);
+});
+test('correction must keep the stored value type',()=>{
+ for(const [mutate,path] of [
+  [e=>{e.title_vi={}},'title_vi'],[e=>{e.wikidataId={}},'wikidataId'],[e=>{e.wikidataId=1},'wikidataId'],[e=>{e.description_vi=['x']},'description_vi'],[e=>{e.title_vi=false},'title_vi'],
+  [e=>{e.entities='Fixture'},'entities'],[e=>{e.entities={}},'entities'],[e=>{e.entities=[{}]},'entities'],[e=>{e.metrics.unit={}},'metrics.unit'],[e=>{e.metrics.range.low='1'},'metrics.range.low']
+ ])assert.throws(()=>correct(mutate),error=>/changes the type of stored fields/.test(error.message)&&error.message.includes(path),path);
+ for(const entities of [[''],[null],[' ',null]])assert.throws(()=>correct(e=>{e.entities=entities}),/omits stored fields: entities/);
+ const old=structuredClone(stored);delete old.provenance.publicationDate;
+ assert.throws(()=>correct(e=>{e.provenance='text'},old),/changes the type of stored fields: provenance/);
+ assert.deepEqual(correct(e=>{e.entities=['Fixture','Second']}).events[0].entities,['Fixture','Second']);
+});

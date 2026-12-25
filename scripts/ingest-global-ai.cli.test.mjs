@@ -158,3 +158,33 @@ test('validator failure leaves the whole checkout byte-identical',t=>{
  Object.assign(input.items[0].event,{yearNum:2026,date:'2026-01-01',yearLabel:'2026-01-01',dateLabel:'2026-01-01'});
  const r=s.run(input,[]);s.rejects(r,/canonical-quality error/);assert.doesNotMatch(r.stdout,/Applied/);s.unchanged(before);
 });
+
+test('CLI rejects a stripped source key and a renamed forecast copy on real records',t=>{
+ const s=sandbox(t),before=s.tree(),events=s.read(0),view=s.read(1),promoted=Object.values(view.promotedFromPacks??{}).flat();
+ const real=events.find(e=>e.canonicalOrigin==='core'&&e.knowledgeLayer==='world'&&!promoted.includes(e.id)&&e.sources?.some(x=>x.url?.startsWith('https://')&&x.reliability!==undefined));
+ assert.ok(real,'Need a core record with a rated HTTPS source');
+ const input=s.intake(),event=structuredClone(real);delete event.sources.find(x=>x.url&&x.reliability!==undefined).reliability;
+ Object.assign(input.items[0],{event,expectedEventHash:hash(real),includeInGlobal:view.eventIds.includes(real.id)});
+ s.rejects(s.run(input,[]),/preserve prior sources.*\.reliability/);s.unchanged(before);
+ const copy=s.intake(),mar=events.find(e=>e.id==='mar');
+ copy.items=[{action:'create',reason:'Isolated fixture',impactRationale:'Isolated fixture',includeInGlobal:false,event:{...mar,id:'mars-copy',yearNum:2026,yearLabel:'2026',precision:'year',knowledgeLayer:'world',globalVisibility:'contextual',sources:[{type:'official',citation:'Fixture',url:'https://example.org/mars'}]}}];
+ s.rejects(s.run(copy,[]),/forecast fields/);s.unchanged(before);
+});
+
+test('failed rollback still restores the other files and reports both errors with the backup',t=>{
+ for(const victim of [0,1]){
+  const s=sandbox(t),files=targets.map(p=>join(s.dir,p)),before=files.map(p=>readFileSync(p)),lock=join(s.dir,'.global-ai-ingest-lock'),preload=join(s.work,'fail-restore.mjs');
+  // Third rename fails after two files were replaced; then restoring one of them fails too.
+  writeFileSync(preload,`import fs from 'node:fs';import {basename} from 'node:path';import {syncBuiltinESMExports} from 'node:module';
+const rename=fs.renameSync,write=fs.writeFileSync;let failing=false;
+fs.renameSync=(from,to)=>{if(String(from).endsWith('next-2')){failing=true;throw Error('injected apply')}return rename(from,to)};
+fs.writeFileSync=(path,...rest)=>{if(failing&&basename(String(path))===${JSON.stringify(targets[victim].split('/').at(-1))})throw Error('injected restore');return write(path,...rest)};syncBuiltinESMExports();`);
+  const r=s.run(s.intake(),[],['--import',pathToFileURL(preload).href]);
+  s.rejects(r,/injected apply/);assert.match(r.stderr,/injected restore/);
+  assert.ok(r.stderr.includes(targets[victim])&&r.stderr.includes('.global-ai-ingest-lock'),r.stderr);
+  files.forEach((p,i)=>assert.equal(readFileSync(p).equals(before[i]),i!==victim,targets[i]));
+  before.forEach((b,i)=>assert.ok(readFileSync(join(lock,String(i))).equals(b),'backup '+i));
+  // The kept lock blocks another apply until someone recovers the checkout.
+  writeFileSync(files[victim],before[victim]);s.rejects(s.run(s.intake(),[]),/EEXIST/);
+ }
+});
