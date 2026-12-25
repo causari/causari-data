@@ -3360,7 +3360,7 @@
   {
     "id": "wc2026-germany-paraguay-0629",
     "title": "Germany 1–1 Paraguay",
-    "description": "Germany drew Paraguay 1–1 in Round of 32.",
+    "description": "Germany drew Paraguay 1–1 after extra time in Round of 32; Paraguay won 4–3 on penalties and advanced.",
     "yearNum": 2026,
     "yearLabel": "2026",
     "precision": "day",
@@ -3383,7 +3383,7 @@
       "Paraguay",
       "Round of 32"
     ],
-    "whyItMatters": "A 1–1 draw sent the tie to penalties, where Paraguay held their nerve to knock the pre-tournament pick Germany out — one of the shocks of the round.",
+    "whyItMatters": "A 1–1 draw sent the tie to penalties, where Paraguay held their nerve to win 4–3 and knock the pre-tournament pick Germany out — one of the shocks of the round.",
     "sources": [
       {
         "type": "open-data",
@@ -3396,7 +3396,7 @@
       "How Germany regroup after an early exit",
       "Whether more favourites fall on penalties"
     ],
-    "whyItMatters_vi": "Trận hòa 1-1 đưa cặp đấu vào loạt luân lưu, nơi Paraguay giữ vững thần kinh thép để loại ứng viên vô địch được dự đoán trước giải là Đức - một trong những cú sốc của vòng đấu.",
+    "whyItMatters_vi": "Trận hòa 1–1 đưa cặp đấu vào loạt luân lưu, nơi Paraguay giữ vững thần kinh thép thắng 4–3 để đi tiếp và loại ứng viên vô địch được dự đoán trước giải là Đức — một trong những cú sốc của vòng đấu.",
     "nextWatchpoints_vi": [
       "Hành trình tới tứ kết của Paraguay",
       "Đức chấn chỉnh lại đội hình ra sao sau lần bị loại sớm",
@@ -3406,7 +3406,7 @@
   {
     "id": "wc2026-netherlands-morocco-0629",
     "title": "Netherlands 1–1 Morocco",
-    "description": "Netherlands drew Morocco 1–1 in Round of 32.",
+    "description": "Netherlands drew Morocco 1–1 after extra time in Round of 32; Morocco won 3–2 on penalties and advanced.",
     "yearNum": 2026,
     "yearLabel": "2026",
     "precision": "day",
@@ -3429,7 +3429,7 @@
       "Morocco",
       "Round of 32"
     ],
-    "whyItMatters": "Level at 1–1, the tie went to penalties and Morocco advanced, ending the Netherlands’ run and extending Morocco’s march through the knockouts.",
+    "whyItMatters": "Level at 1–1, the tie went to penalties and Morocco won 3–2 to advance, ending the Netherlands’ run and extending Morocco’s march through the knockouts.",
     "sources": [
       {
         "type": "open-data",
@@ -3442,7 +3442,7 @@
       "Whether Morocco’s shootout nerve holds again",
       "Dutch post-tournament questions"
     ],
-    "whyItMatters_vi": "Hòa nhau 1-1, cặp đấu được định đoạt trên chấm luân lưu và Morocco đi tiếp, kết thúc hành trình của Hà Lan và nối dài bước tiến của Morocco qua vòng knock-out.",
+    "whyItMatters_vi": "Hòa nhau 1–1, cặp đấu được định đoạt trên chấm luân lưu và Morocco thắng 3–2 để đi tiếp, kết thúc hành trình của Hà Lan và nối dài bước tiến của Morocco qua vòng knock-out.",
     "nextWatchpoints_vi": [
       "Đối thủ tiếp theo ở vòng knock-out của Morocco",
       "Liệu bản lĩnh luân lưu của Morocco có tiếp tục vững vàng hay không",
@@ -3725,8 +3725,8 @@
   },
   {
     "id": "wc2026-belgium-senegal-0701",
-    "title": "Belgium 2–2 Senegal",
-    "description": "Belgium drew Senegal 2–2 in Round of 32.",
+    "title": "Belgium 3–2 Senegal",
+    "description": "Belgium beat Senegal 3–2 after extra time in Round of 32.",
     "yearNum": 2026,
     "yearLabel": "2026",
     "precision": "day",
@@ -3734,7 +3734,7 @@
       "culture",
       "systems"
     ],
-    "impactScore": 0.52,
+    "impactScore": 0.57,
     "tags": [
       "world-cup-2026",
       "round-of-32",
@@ -3909,8 +3909,8 @@
   },
   {
     "id": "wc2026-argentina-cape-verde-0703",
-    "title": "Argentina 1–1 Cape Verde",
-    "description": "Argentina drew Cape Verde 1–1 in Round of 32.",
+    "title": "Argentina 3–2 Cape Verde",
+    "description": "Argentina beat Cape Verde 3–2 after extra time in Round of 32.",
     "yearNum": 2026,
     "yearLabel": "2026",
     "precision": "day",
@@ -3918,7 +3918,7 @@
       "culture",
       "systems"
     ],
-    "impactScore": 0.52,
+    "impactScore": 0.57,
     "tags": [
       "world-cup-2026",
       "round-of-32",
@@ -4002,7 +4002,7 @@
   {
     "id": "wc2026-australia-egypt-0703",
     "title": "Australia 1–1 Egypt",
-    "description": "Australia drew Egypt 1–1 in Round of 32.",
+    "description": "Australia drew Egypt 1–1 after extra time in Round of 32; Egypt won 4–2 on penalties and advanced.",
     "yearNum": 2026,
     "yearLabel": "2026",
     "precision": "day",
@@ -4025,7 +4025,7 @@
       "Egypt",
       "Round of 32"
     ],
-    "whyItMatters": "A 1–1 draw was settled on penalties, where Egypt edged Australia to reach the next round — a fine-margins result that could have gone either way.",
+    "whyItMatters": "A 1–1 draw was settled on penalties, where Egypt beat Australia 4–2 to reach the next round — a fine-margins result that could have gone either way.",
     "sources": [
       {
         "type": "open-data",
@@ -4038,7 +4038,7 @@
       "Whether spot-kicks keep deciding this round",
       "Australia’s tournament assessment"
     ],
-    "whyItMatters_vi": "Trận hòa 1-1 được phân định trên loạt luân lưu, nơi Ai Cập thắng sát nút Australia để đi tiếp vào vòng sau; một kết quả mong manh mà cán cân có thể ngả về bất cứ bên nào.",
+    "whyItMatters_vi": "Trận hòa 1–1 được phân định trên loạt luân lưu, nơi Ai Cập thắng Australia 4–2 để đi tiếp vào vòng sau; một kết quả mong manh mà cán cân có thể ngả về bất cứ bên nào.",
     "nextWatchpoints_vi": [
       "Trận knock-out tiếp theo của Ai Cập",
       "Liệu những cú đá luân lưu có tiếp tục định đoạt vòng đấu này",
@@ -4360,7 +4360,7 @@
   {
     "id": "wc2026-switzerland-colombia-0707",
     "title": "Switzerland 0–0 Colombia",
-    "description": "Switzerland drew Colombia 0–0 in Round of 16.",
+    "description": "Switzerland drew Colombia 0–0 after extra time in Round of 16; Switzerland won 4–3 on penalties and advanced.",
     "yearNum": 2026,
     "yearLabel": "2026",
     "precision": "day",
@@ -4383,7 +4383,7 @@
       "Colombia",
       "Round of 16"
     ],
-    "whyItMatters": "Switzerland's organised, in-form side meet a fluid Colombia in the Round of 16 — an evenly matched tie that could send either into an open quarter-final section.",
+    "whyItMatters": "A tense 0–0 draw through extra time went to penalties, where Switzerland beat Colombia 4–3 to advance to the quarter-finals for the first time since 1954.",
     "sources": [
       {
         "type": "open-data",
@@ -4392,13 +4392,13 @@
       }
     ],
     "nextWatchpoints": [
-      "Which side reaches an open-looking quarter-final",
-      "Switzerland's defensive record vs Colombia's attacking flair"
+      "Switzerland's quarter-final test against Argentina",
+      "Whether Gregor Kobel's shootout heroics carry Switzerland's defensive momentum"
     ],
-    "whyItMatters_vi": "Một Thụy Sĩ chơi kỷ luật, đang có phong độ tốt chạm trán một Colombia biến ảo ở vòng 1/8 — một cặp đấu cân tài cân sức có thể đưa bất cứ bên nào vào một nhánh tứ kết rộng cửa.",
+    "whyItMatters_vi": "Trận hòa 0–0 căng thẳng qua hiệp phụ được phân định trên loạt luân lưu, nơi Thụy Sĩ thắng Colombia 4–3 để đi tiếp vào tứ kết lần đầu tiên kể từ năm 1954.",
     "nextWatchpoints_vi": [
-      "Đội nào sẽ lọt vào một nhánh tứ kết có vẻ rộng cửa",
-      "Thành tích phòng ngự của Thụy Sĩ đọ với sự hoa mỹ trong tấn công của Colombia"
+      "Thử thách ở tứ kết của Thụy Sĩ trước Argentina",
+      "Liệu phong độ của Gregor Kobel trên chấm luân lưu có giúp hàng thủ Thụy Sĩ tiếp tục đứng vững"
     ]
   },
   {
@@ -4445,236 +4445,6 @@
       "Những đội thắng ở vòng 1/8 nào sẽ xuất hiện để lấp vào cặp đấu này",
       "Suất bán kết đang chờ đợi đội chiến thắng",
       "Nửa trên của nhánh đấu định hình ra sao"
-    ]
-  },
-  {
-    "id": "wc2026-w93-w94-0710",
-    "title": "W93 vs W94",
-    "description": "Quarter-final fixture: W93 vs W94, July 10, 2026 at Los Angeles (Inglewood).",
-    "yearNum": 2026,
-    "yearLabel": "2026",
-    "precision": "day",
-    "domains": [
-      "culture",
-      "systems"
-    ],
-    "impactScore": 0.5,
-    "tags": [
-      "world-cup-2026",
-      "quarter-final",
-      "w93",
-      "w94"
-    ],
-    "date": "2026-07-10",
-    "dateLabel": "July 10, 2026",
-    "status": "scheduled",
-    "entities": [
-      "W93",
-      "W94",
-      "Quarter-final"
-    ],
-    "whyItMatters": "Two last-16 winners collide for a semi-final spot, with the stakes of a deep World Cup run riding on ninety minutes.",
-    "sources": [
-      {
-        "type": "open-data",
-        "citation": "openfootball/worldcup.json (public domain)",
-        "url": "https://github.com/openfootball/worldcup.json"
-      }
-    ],
-    "nextWatchpoints": [
-      "The identities of the two qualifying sides",
-      "The last-four place on offer to the winner",
-      "Where this tie sits in the overall bracket"
-    ],
-    "whyItMatters_vi": "Hai đội thắng ở vòng 1/8 va nhau để tranh một suất bán kết, với toàn bộ giá trị của một hành trình tiến sâu ở World Cup đặt cả vào chín mươi phút.",
-    "nextWatchpoints_vi": [
-      "Danh tính của hai đội giành vé vào cặp đấu này",
-      "Suất vào tốp bốn dành cho đội chiến thắng",
-      "Vị trí của cặp đấu này trong toàn bộ nhánh đấu"
-    ]
-  },
-  {
-    "id": "wc2026-w97-w98-0714",
-    "title": "W97 vs W98",
-    "description": "Semi-final fixture: W97 vs W98, July 14, 2026 at Dallas (Arlington).",
-    "yearNum": 2026,
-    "yearLabel": "2026",
-    "precision": "day",
-    "domains": [
-      "culture",
-      "systems"
-    ],
-    "impactScore": 0.5,
-    "tags": [
-      "world-cup-2026",
-      "semi-final",
-      "w97",
-      "w98"
-    ],
-    "date": "2026-07-14",
-    "dateLabel": "July 14, 2026",
-    "status": "scheduled",
-    "entities": [
-      "W97",
-      "W98",
-      "Semi-final"
-    ],
-    "whyItMatters": "A World Cup semi-final with a place in the showpiece final on the line — the winner is ninety minutes from glory.",
-    "sources": [
-      {
-        "type": "open-data",
-        "citation": "openfootball/worldcup.json (public domain)",
-        "url": "https://github.com/openfootball/worldcup.json"
-      }
-    ],
-    "nextWatchpoints": [
-      "Which quarter-final winners set up this last-four clash",
-      "The final berth awaiting the victor",
-      "The loser's date with the third-place play-off"
-    ],
-    "whyItMatters_vi": "Một trận bán kết World Cup với tấm vé vào trận chung kết trọng đại được đặt cược — đội thắng chỉ còn cách vinh quang chín mươi phút.",
-    "nextWatchpoints_vi": [
-      "Những đội thắng tứ kết nào sẽ tạo nên cuộc chạm trán tốp bốn này",
-      "Suất vào chung kết đang chờ đợi đội chiến thắng",
-      "Cuộc hẹn của đội thua với trận tranh hạng ba"
-    ]
-  },
-  {
-    "id": "wc2026-w99-w100-0715",
-    "title": "W99 vs W100",
-    "description": "Semi-final fixture: W99 vs W100, July 15, 2026 at Atlanta.",
-    "yearNum": 2026,
-    "yearLabel": "2026",
-    "precision": "day",
-    "domains": [
-      "culture",
-      "systems"
-    ],
-    "impactScore": 0.5,
-    "tags": [
-      "world-cup-2026",
-      "semi-final",
-      "w99",
-      "w100"
-    ],
-    "date": "2026-07-15",
-    "dateLabel": "July 15, 2026",
-    "status": "scheduled",
-    "entities": [
-      "W99",
-      "W100",
-      "Semi-final"
-    ],
-    "whyItMatters": "The second semi-final decides who joins the other finalist — one step from the World Cup, one step from heartbreak.",
-    "sources": [
-      {
-        "type": "open-data",
-        "citation": "openfootball/worldcup.json (public domain)",
-        "url": "https://github.com/openfootball/worldcup.json"
-      }
-    ],
-    "nextWatchpoints": [
-      "The two quarter-final winners contesting this tie",
-      "The final place the winner secures",
-      "The loser dropping into the third-place match"
-    ],
-    "whyItMatters_vi": "Trận bán kết thứ hai quyết định ai sẽ sát cánh cùng đội vào chung kết còn lại — một bước tới World Cup, một bước tới nỗi đau tan vỡ.",
-    "nextWatchpoints_vi": [
-      "Hai đội thắng tứ kết tranh tài trong cặp đấu này",
-      "Suất vào chung kết mà đội chiến thắng đảm bảo được",
-      "Đội thua rơi xuống trận tranh hạng ba"
-    ]
-  },
-  {
-    "id": "wc2026-l101-l102-0718",
-    "title": "L101 vs L102",
-    "description": "Match for third place fixture: L101 vs L102, July 18, 2026 at Miami (Miami Gardens).",
-    "yearNum": 2026,
-    "yearLabel": "2026",
-    "precision": "day",
-    "domains": [
-      "culture",
-      "systems"
-    ],
-    "impactScore": 0.5,
-    "tags": [
-      "world-cup-2026",
-      "match-for-third-place",
-      "l101",
-      "l102"
-    ],
-    "date": "2026-07-18",
-    "dateLabel": "July 18, 2026",
-    "status": "scheduled",
-    "entities": [
-      "L101",
-      "L102",
-      "Match for third place"
-    ],
-    "whyItMatters": "The two beaten semi-finalists meet in the third-place play-off, a chance to finish the tournament on the podium.",
-    "sources": [
-      {
-        "type": "open-data",
-        "citation": "openfootball/worldcup.json (public domain)",
-        "url": "https://github.com/openfootball/worldcup.json"
-      }
-    ],
-    "nextWatchpoints": [
-      "Which sides fall into this consolation tie",
-      "The bronze-medal finish on offer",
-      "How each side responds to semi-final disappointment"
-    ],
-    "whyItMatters_vi": "Hai đội thua bán kết gặp nhau ở trận tranh hạng ba, một cơ hội để khép lại giải đấu trên bục vinh danh.",
-    "nextWatchpoints_vi": [
-      "Những đội nào sẽ rơi vào trận đấu an ủi này",
-      "Tấm huy chương đồng đang chờ được trao",
-      "Mỗi đội phản ứng ra sao trước nỗi thất vọng ở bán kết"
-    ]
-  },
-  {
-    "id": "wc2026-w101-w102-0719",
-    "title": "W101 vs W102",
-    "description": "Final fixture: W101 vs W102, July 19, 2026 at New York/New Jersey (East Rutherford).",
-    "yearNum": 2026,
-    "yearLabel": "2026",
-    "precision": "day",
-    "domains": [
-      "culture",
-      "systems"
-    ],
-    "impactScore": 0.5,
-    "tags": [
-      "world-cup-2026",
-      "final",
-      "w101",
-      "w102"
-    ],
-    "date": "2026-07-19",
-    "dateLabel": "July 19, 2026",
-    "status": "scheduled",
-    "entities": [
-      "W101",
-      "W102",
-      "Final"
-    ],
-    "whyItMatters": "The World Cup 2026 final — two semi-final winners meet with the trophy and a place in football history at stake.",
-    "sources": [
-      {
-        "type": "open-data",
-        "citation": "openfootball/worldcup.json (public domain)",
-        "url": "https://github.com/openfootball/worldcup.json"
-      }
-    ],
-    "nextWatchpoints": [
-      "Which two nations emerge from the semi-finals",
-      "The world title decided in a single match",
-      "The tournament's champion crowned to close the summer"
-    ],
-    "whyItMatters_vi": "Trận chung kết World Cup 2026 — hai đội thắng bán kết gặp nhau với chiếc cúp và một chỗ đứng trong lịch sử bóng đá được đặt cược.",
-    "nextWatchpoints_vi": [
-      "Hai quốc gia nào sẽ bước ra từ vòng bán kết",
-      "Ngôi vô địch thế giới được định đoạt trong một trận đấu duy nhất",
-      "Nhà vô địch của giải được xướng tên để khép lại mùa hè"
     ]
   },
   {
@@ -5689,7 +5459,7 @@
       "Norway",
       "Quarter-final"
     ],
-    "whyItMatters": "A quarter-final pitting England's tournament pedigree against a Norway side riding Haaland's firepower — the winner books a semi-final and moves within touching distance of the final.",
+    "whyItMatters": "Jude Bellingham scored twice, including an extra-time winner, as England beat Norway 2–1 in Miami to book a semi-final place and end Norway's knockout run.",
     "sources": [
       {
         "type": "news",
@@ -5697,16 +5467,14 @@
         "url": "https://www.reuters.com/sports/soccer/bellingham-double-guides-england-world-cup-semis-extra-time-win-over-norway-2026-07-11/"
       }
     ],
-    "whyItMatters_vi": "Một trận tứ kết đặt bề dày kinh nghiệm ở các giải lớn của tuyển Anh trước một Na Uy đang nương vào hỏa lực của Haaland — đội thắng giành vé bán kết và tiến đến sát ngưỡng cửa chung kết.",
+    "whyItMatters_vi": "Jude Bellingham lập cú đúp, trong đó có bàn quyết định ở hiệp phụ, giúp tuyển Anh thắng Na Uy 2–1 tại Miami để giành vé vào bán kết và khép lại hành trình knock-out của Na Uy.",
     "nextWatchpoints": [
-      "Whether Norway's attack can outgun England's defensive structure",
-      "The semi-final place on the line for the victor",
-      "Where this tie sits in the overall bracket"
+      "England's semi-final test after 120 minutes in Miami",
+      "Whether Bellingham's match-winning form carries into the last four"
     ],
     "nextWatchpoints_vi": [
-      "Liệu hàng công của Na Uy có áp đảo được hệ thống phòng ngự của tuyển Anh",
-      "Tấm vé bán kết đặt cược cho đội chiến thắng",
-      "Vị trí của cặp đấu này trong toàn bộ nhánh đấu"
+      "Thử thách ở bán kết của tuyển Anh sau 120 phút thi đấu tại Miami",
+      "Liệu phong độ định đoạt trận đấu của Bellingham có tiếp tục ở vòng bán kết"
     ]
   },
   {
