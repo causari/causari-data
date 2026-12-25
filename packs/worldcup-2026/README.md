@@ -4,9 +4,9 @@
 
 This pack is a proof of concept for using Causari as a public communication layer for fast-moving events.
 
-> ✅ **Data status — real & sourced.** Every match is ingested from **[openfootball/worldcup.json](https://github.com/openfootball/worldcup.json)** (public-domain football data) and carries an inline `sources` citation. The pack refreshes from that source via `scripts/ingest-openfootball.mjs`, run daily by `.github/workflows/ingest.yml` — so it tracks the tournament with no manual editing.
+> ✅ **Data status — real & sourced.** Every match is ingested from **[openfootball/worldcup.json](https://github.com/openfootball/worldcup.json)** (public-domain football data) and carries an inline `sources` citation. The pack refreshes from that source via `scripts/ingest-openfootball.mjs`, run manually via `workflow_dispatch` in `.github/workflows/ingest.yml` (the daily schedule was turned off in #46) while preserving curated editorial fields.
 >
-> **Current contents:** all **104 matches** (12 groups + knockouts) — completed results and upcoming fixtures — plus a sparse causal layer over notable (large-margin) results. Validated by `scripts/validate-pack.mjs`.
+> **Current contents:** all **104 matches** (12 groups + knockouts) plus **34 historical-lineage events**, causal links, and curated insight patterns. Validated by `scripts/validate-pack.mjs`.
 
 Instead of only listing match results, it models how each result changes the tournament state:
 
