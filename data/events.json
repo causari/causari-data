@@ -72,7 +72,7 @@
       "knowledge",
       "centralization"
     ],
-    "wikidataId": "Q177260",
+    "wikidataId": "Q435",
     "scope": "world",
     "sources": [
       {
@@ -100,7 +100,7 @@
       "history",
       "system-failure"
     ],
-    "wikidataId": "Q40878",
+    "wikidataId": "Q608613",
     "scope": "world",
     "sources": [
       {
@@ -128,7 +128,7 @@
       "revolution",
       "broadcast"
     ],
-    "wikidataId": "Q11331",
+    "wikidataId": "Q144334",
     "scope": "world",
     "sources": [
       {
@@ -186,7 +186,7 @@
       "revolution",
       "urbanization"
     ],
-    "wikidataId": "Q43332",
+    "wikidataId": "Q2269",
     "scope": "world",
     "sources": [
       {
@@ -215,7 +215,7 @@
       "theory",
       "naturalism"
     ],
-    "wikidataId": "Q83337",
+    "wikidataId": "Q183493",
     "scope": "world",
     "sources": [
       {
@@ -385,7 +385,7 @@
       "code",
       "genome"
     ],
-    "wikidataId": "Q190977",
+    "wikidataId": "Q192446",
     "scope": "world",
     "sources": [
       {
@@ -1162,7 +1162,7 @@
       "theory",
       "foundational"
     ],
-    "wikidataId": "Q3140412",
+    "wikidataId": "Q997716",
     "scope": "world",
     "sources": [
       {
@@ -1190,7 +1190,7 @@
       "history",
       "discipline"
     ],
-    "wikidataId": "Q1141135",
+    "wikidataId": "Q2453355",
     "scope": "world",
     "sources": [
       {
@@ -1246,7 +1246,7 @@
       "funding",
       "history"
     ],
-    "wikidataId": "Q335474",
+    "wikidataId": "Q130258199",
     "scope": "world",
     "sources": [
       {
@@ -1302,7 +1302,7 @@
       "milestone",
       "search"
     ],
-    "wikidataId": "Q102371",
+    "wikidataId": "Q3235334",
     "scope": "world",
     "sources": [
       {
@@ -1330,7 +1330,7 @@
       "computer-vision",
       "benchmark"
     ],
-    "wikidataId": "Q19829071",
+    "wikidataId": "Q24901201",
     "scope": "world",
     "sources": [
       {
@@ -1358,7 +1358,7 @@
       "computer-vision",
       "gpu"
     ],
-    "wikidataId": "Q24729090",
+    "wikidataId": "Q28325009",
     "scope": "world",
     "sources": [
       {
@@ -1386,7 +1386,7 @@
       "go",
       "deepmind"
     ],
-    "wikidataId": "Q20708099",
+    "wikidataId": "Q23016184",
     "scope": "world",
     "sources": [
       {
@@ -1414,7 +1414,7 @@
       "transformer",
       "google"
     ],
-    "wikidataId": "Q56624948",
+    "wikidataId": "Q61726893",
     "scope": "world",
     "sources": [
       {
@@ -1441,7 +1441,7 @@
       "gpt",
       "openai"
     ],
-    "wikidataId": "Q94531571",
+    "wikidataId": "Q95726727",
     "scope": "world",
     "sources": [
       {
@@ -1498,7 +1498,7 @@
       "protein",
       "deepmind"
     ],
-    "wikidataId": "Q103862730",
+    "wikidataId": "Q107711739",
     "scope": "world",
     "sources": [
       {
@@ -1526,7 +1526,7 @@
       "image",
       "multimodal"
     ],
-    "wikidataId": "Q105509175",
+    "wikidataId": "Q105078662",
     "scope": "world",
     "sources": [
       {
@@ -1602,7 +1602,7 @@
       "architecture",
       "babbage"
     ],
-    "wikidataId": "Q151888",
+    "wikidataId": "Q485257",
     "scope": "world",
     "sources": [
       {
@@ -1630,7 +1630,7 @@
       "programming",
       "lovelace"
     ],
-    "wikidataId": "Q7259",
+    "wikidataId": "Q3611580",
     "scope": "world",
     "sources": [
       {
@@ -1686,7 +1686,7 @@
       "punch-cards",
       "ibm"
     ],
-    "wikidataId": "Q574432",
+    "wikidataId": "Q1413513",
     "scope": "world",
     "sources": [
       {
@@ -1713,7 +1713,7 @@
       "vacuum-tubes",
       "electronic"
     ],
-    "wikidataId": "Q33265",
+    "wikidataId": "Q169399",
     "scope": "world",
     "sources": [
       {
@@ -1741,7 +1741,7 @@
       "stored-program",
       "von-neumann"
     ],
-    "wikidataId": "Q753039",
+    "wikidataId": "Q189088",
     "scope": "world",
     "sources": [
       {
@@ -1798,7 +1798,7 @@
       "entropy",
       "bits"
     ],
-    "wikidataId": "Q11153",
+    "wikidataId": "Q131222",
     "scope": "world",
     "sources": [
       {
@@ -1852,7 +1852,7 @@
       "chip",
       "miniaturization"
     ],
-    "wikidataId": "Q5322",
+    "wikidataId": "Q80831",
     "scope": "world",
     "sources": [
       {
@@ -1908,7 +1908,7 @@
       "mainframe",
       "interactive"
     ],
-    "wikidataId": "Q623520",
+    "wikidataId": "Q913876",
     "scope": "world",
     "sources": [
       {
@@ -1936,7 +1936,7 @@
       "semiconductor",
       "prediction"
     ],
-    "wikidataId": "Q165474",
+    "wikidataId": "Q178655",
     "scope": "world",
     "sources": [
       {
@@ -1991,7 +1991,7 @@
       "sql",
       "data-model"
     ],
-    "wikidataId": "Q204200",
+    "wikidataId": "Q755662",
     "scope": "world",
     "sources": [
       {
@@ -2045,7 +2045,7 @@
       "protocol",
       "xerox-parc"
     ],
-    "wikidataId": "Q11946",
+    "wikidataId": "Q79984",
     "scope": "world",
     "sources": [
       {
@@ -2073,7 +2073,7 @@
       "xerox-parc",
       "interface"
     ],
-    "wikidataId": "Q244125",
+    "wikidataId": "Q1140061",
     "scope": "world",
     "sources": [
       {
@@ -2101,7 +2101,7 @@
       "ibm",
       "open-architecture"
     ],
-    "wikidataId": "Q190581",
+    "wikidataId": "Q202712",
     "scope": "world",
     "sources": [
       {
@@ -2129,7 +2129,7 @@
       "tcp-ip",
       "internet"
     ],
-    "wikidataId": "Q8795",
+    "wikidataId": "Q81414",
     "scope": "world",
     "sources": [
       {
@@ -2242,7 +2242,7 @@
       "linux",
       "kernel"
     ],
-    "wikidataId": "Q388",
+    "wikidataId": "Q14579",
     "scope": "world",
     "sources": [
       {
@@ -2435,7 +2435,7 @@
       "software-engineering",
       "process"
     ],
-    "wikidataId": "Q326523",
+    "wikidataId": "Q2746660",
     "scope": "world",
     "sources": [
       {
@@ -2632,7 +2632,7 @@
       "redis",
       "scalability"
     ],
-    "wikidataId": "Q621284",
+    "wikidataId": "Q82231",
     "scope": "world",
     "sources": [
       {
@@ -2661,7 +2661,7 @@
       "identity",
       "protocol"
     ],
-    "wikidataId": "Q384157",
+    "wikidataId": "Q97371579",
     "scope": "world",
     "sources": [
       {
@@ -2804,7 +2804,7 @@
       "infrastructure",
       "declarative"
     ],
-    "wikidataId": "Q21080311",
+    "wikidataId": "Q28957072",
     "scope": "world",
     "sources": [
       {
@@ -2887,7 +2887,7 @@
       "developer-tools",
       "microsoft"
     ],
-    "wikidataId": "Q20829091",
+    "wikidataId": "Q19841877",
     "scope": "world",
     "sources": [
       {
@@ -2915,7 +2915,7 @@
       "real-time",
       "web"
     ],
-    "wikidataId": "Q859917",
+    "wikidataId": "Q859938",
     "scope": "world",
     "sources": [
       {
@@ -2945,7 +2945,7 @@
       "tools",
       "anthropic"
     ],
-    "wikidataId": "Q130901288",
+    "wikidataId": "Q133436854",
     "scope": "world",
     "sources": [
       {
@@ -2973,7 +2973,7 @@
       "distributed",
       "pattern"
     ],
-    "wikidataId": "Q18344264",
+    "wikidataId": "Q18344624",
     "scope": "world",
     "sources": [
       {
@@ -3001,7 +3001,7 @@
       "styling",
       "frontend"
     ],
-    "wikidataId": "Q1068305",
+    "wikidataId": "Q1572865",
     "scope": "world",
     "sources": [
       {
@@ -3029,7 +3029,7 @@
       "grid",
       "component-library"
     ],
-    "wikidataId": "Q1076900",
+    "wikidataId": "Q893195",
     "scope": "world",
     "sources": [
       {
@@ -3057,7 +3057,7 @@
       "design-system",
       "frontend"
     ],
-    "wikidataId": "Q95614011",
+    "wikidataId": "Q102173844",
     "scope": "world",
     "sources": [
       {
@@ -3113,7 +3113,7 @@
       "web2",
       "xhr"
     ],
-    "wikidataId": "Q179239",
+    "wikidataId": "Q134471",
     "scope": "world",
     "sources": [
       {
@@ -3141,7 +3141,7 @@
       "nodejs",
       "javascript"
     ],
-    "wikidataId": "Q7108012",
+    "wikidataId": "Q7067518",
     "scope": "world",
     "sources": [
       {
@@ -3169,7 +3169,7 @@
       "mvc",
       "google"
     ],
-    "wikidataId": "Q12878963",
+    "wikidataId": "Q2849803",
     "scope": "world",
     "sources": [
       {
@@ -3197,7 +3197,7 @@
       "rxjs",
       "enterprise"
     ],
-    "wikidataId": "Q28028784",
+    "wikidataId": "Q28925578",
     "scope": "world",
     "sources": [
       {
@@ -3225,7 +3225,7 @@
       "progressive",
       "frontend"
     ],
-    "wikidataId": "Q28026027",
+    "wikidataId": "Q24589705",
     "scope": "world",
     "sources": [
       {
@@ -3253,7 +3253,7 @@
       "framework",
       "no-virtual-dom"
     ],
-    "wikidataId": "Q60055583",
+    "wikidataId": "Q16863097",
     "scope": "world",
     "sources": [
       {
@@ -3281,7 +3281,7 @@
       "react",
       "functional"
     ],
-    "wikidataId": "Q22001046",
+    "wikidataId": "Q28957057",
     "scope": "world",
     "sources": [
       {
@@ -3309,7 +3309,7 @@
       "build-tool",
       "module"
     ],
-    "wikidataId": "Q22001105",
+    "wikidataId": "Q22909730",
     "scope": "world",
     "sources": [
       {
@@ -3337,7 +3337,7 @@
       "compiler",
       "es6"
     ],
-    "wikidataId": "Q22011024",
+    "wikidataId": "Q55604651",
     "scope": "world",
     "sources": [
       {
@@ -3366,7 +3366,7 @@
       "esm",
       "dx"
     ],
-    "wikidataId": "Q105853128",
+    "wikidataId": "Q111590996",
     "scope": "world",
     "sources": [
       {
@@ -3423,7 +3423,7 @@
       "vercel",
       "fullstack"
     ],
-    "wikidataId": "Q56061525",
+    "wikidataId": "Q56062435",
     "scope": "world",
     "sources": [
       {
@@ -3451,7 +3451,6 @@
       "ssr",
       "fullstack"
     ],
-    "wikidataId": "Q108508847",
     "scope": "world",
     "sources": [
       {
@@ -3480,7 +3479,7 @@
       "web-platform",
       "fullstack"
     ],
-    "wikidataId": "Q110628793",
+    "wikidataId": "Q125635483",
     "scope": "world",
     "sources": [
       {
@@ -3508,7 +3507,7 @@
       "static-site",
       "partial-hydration"
     ],
-    "wikidataId": "Q110879474",
+    "wikidataId": "Q114769542",
     "scope": "world",
     "sources": [
       {
@@ -3536,7 +3535,7 @@
       "runtime",
       "secure"
     ],
-    "wikidataId": "Q60316451",
+    "wikidataId": "Q65070939",
     "scope": "world",
     "sources": [
       {
@@ -3565,7 +3564,7 @@
       "fast",
       "zig"
     ],
-    "wikidataId": "Q117248419",
+    "wikidataId": "Q113048518",
     "scope": "world",
     "sources": [
       {
@@ -3595,7 +3594,7 @@
       "performance",
       "networking"
     ],
-    "wikidataId": "Q1093323",
+    "wikidataId": "Q739120",
     "scope": "world",
     "sources": [
       {
@@ -3624,7 +3623,7 @@
       "portable",
       "runtime"
     ],
-    "wikidataId": "Q27139720",
+    "wikidataId": "Q20155677",
     "scope": "world",
     "sources": [
       {
@@ -3652,7 +3651,7 @@
       "mobile",
       "web-app"
     ],
-    "wikidataId": "Q30433612",
+    "wikidataId": "Q23679990",
     "scope": "world",
     "sources": [
       {
@@ -3680,7 +3679,7 @@
       "background",
       "web-api"
     ],
-    "wikidataId": "Q19592788",
+    "wikidataId": "Q31836133",
     "scope": "world",
     "sources": [
       {
@@ -3707,7 +3706,7 @@
       "shadow-dom",
       "browser-native"
     ],
-    "wikidataId": "Q19855516",
+    "wikidataId": "Q18217380",
     "scope": "world",
     "sources": [
       {
@@ -3735,7 +3734,7 @@
       "chromium",
       "nodejs"
     ],
-    "wikidataId": "Q17107723",
+    "wikidataId": "Q21614124",
     "scope": "world",
     "sources": [
       {
@@ -3763,7 +3762,7 @@
       "tdd",
       "mocking"
     ],
-    "wikidataId": "Q22012789",
+    "wikidataId": "Q65121527",
     "scope": "world",
     "sources": [
       {
@@ -3791,7 +3790,7 @@
       "static-analysis",
       "code-quality"
     ],
-    "wikidataId": "Q22001024",
+    "wikidataId": "Q55452824",
     "scope": "world",
     "sources": [
       {
@@ -3819,7 +3818,7 @@
       "code-style",
       "dx"
     ],
-    "wikidataId": "Q57232682",
+    "wikidataId": "Q30147525",
     "scope": "world",
     "sources": [
       {
@@ -3849,7 +3848,7 @@
       "preview",
       "edge"
     ],
-    "wikidataId": "Q70716765",
+    "wikidataId": "Q56069184",
     "scope": "world",
     "sources": [
       {
@@ -3879,7 +3878,7 @@
       "serverless",
       "frontend"
     ],
-    "wikidataId": "Q28027017",
+    "wikidataId": "Q56102498",
     "scope": "world",
     "sources": [
       {
@@ -3908,7 +3907,7 @@
       "architecture",
       "frontend"
     ],
-    "wikidataId": "Q65079286",
+    "wikidataId": "Q57204236",
     "scope": "world",
     "sources": [
       {
@@ -3937,7 +3936,7 @@
       "cross-platform",
       "native"
     ],
-    "wikidataId": "Q19780481",
+    "wikidataId": "Q55774523",
     "scope": "world",
     "sources": [
       {
@@ -3966,7 +3965,7 @@
       "documentation",
       "dx"
     ],
-    "wikidataId": "Q56059861",
+    "wikidataId": "Q141863116",
     "scope": "world",
     "sources": [
       {
@@ -4024,7 +4023,7 @@
       "load-balancer",
       "c10k"
     ],
-    "wikidataId": "Q2482243",
+    "wikidataId": "Q306144",
     "scope": "world",
     "sources": [
       {
@@ -4053,7 +4052,7 @@
       "proxy",
       "high-availability"
     ],
-    "wikidataId": "Q847059",
+    "wikidataId": "Q5628948",
     "scope": "world",
     "sources": [
       {
@@ -4082,7 +4081,7 @@
       "async",
       "messaging"
     ],
-    "wikidataId": "Q1066003",
+    "wikidataId": "Q2081413",
     "scope": "world",
     "sources": [
       {
@@ -4140,7 +4139,7 @@
       "database",
       "key-value"
     ],
-    "wikidataId": "Q1153693",
+    "wikidataId": "Q2136322",
     "scope": "world",
     "sources": [
       {
@@ -4169,7 +4168,7 @@
       "pipeline",
       "build"
     ],
-    "wikidataId": "Q1454687",
+    "wikidataId": "Q7491312",
     "scope": "world",
     "sources": [
       {
@@ -4198,7 +4197,7 @@
       "self-hosted",
       "git"
     ],
-    "wikidataId": "Q16457575",
+    "wikidataId": "Q16639197",
     "scope": "world",
     "sources": [
       {
@@ -4227,7 +4226,7 @@
       "workflow",
       "yaml"
     ],
-    "wikidataId": "Q65075585",
+    "wikidataId": "Q97185096",
     "scope": "world",
     "sources": [
       {
@@ -4256,7 +4255,7 @@
       "iac",
       "yaml"
     ],
-    "wikidataId": "Q15908534",
+    "wikidataId": "Q2852503",
     "scope": "world",
     "sources": [
       {
@@ -4286,7 +4285,7 @@
       "promql",
       "sre"
     ],
-    "wikidataId": "Q17156677",
+    "wikidataId": "Q52534999",
     "scope": "world",
     "sources": [
       {
@@ -4315,7 +4314,7 @@
       "monitoring",
       "observability"
     ],
-    "wikidataId": "Q59206168",
+    "wikidataId": "Q43399271",
     "scope": "world",
     "sources": [
       {
@@ -4343,7 +4342,6 @@
       "debugging",
       "apm"
     ],
-    "wikidataId": "Q13619910",
     "scope": "world",
     "sources": [
       {
@@ -4372,7 +4370,7 @@
       "observability",
       "saas"
     ],
-    "wikidataId": "Q13599581",
+    "wikidataId": "Q16248637",
     "scope": "world",
     "sources": [
       {
@@ -4402,7 +4400,7 @@
       "vendor-neutral",
       "cncf"
     ],
-    "wikidataId": "Q87089591",
+    "wikidataId": "Q121746046",
     "scope": "world",
     "sources": [
       {
@@ -4432,7 +4430,7 @@
       "microservices",
       "streaming"
     ],
-    "wikidataId": "Q29474706",
+    "wikidataId": "Q26356541",
     "scope": "world",
     "sources": [
       {
@@ -4462,7 +4460,7 @@
       "traffic",
       "envoy"
     ],
-    "wikidataId": "Q47444879",
+    "wikidataId": "Q88464464",
     "scope": "world",
     "sources": [
       {
@@ -4492,7 +4490,7 @@
       "xds",
       "sidecar"
     ],
-    "wikidataId": "Q61801997",
+    "wikidataId": "Q124842894",
     "scope": "world",
     "sources": [
       {
@@ -4521,7 +4519,7 @@
       "charts",
       "deployment"
     ],
-    "wikidataId": "Q55638993",
+    "wikidataId": "Q96869835",
     "scope": "world",
     "sources": [
       {
@@ -4550,7 +4548,7 @@
       "continuous-delivery",
       "declarative"
     ],
-    "wikidataId": "Q87105148",
+    "wikidataId": "Q138660462",
     "scope": "world",
     "sources": [
       {
@@ -4580,7 +4578,7 @@
       "consensus",
       "kubernetes"
     ],
-    "wikidataId": "Q22012795",
+    "wikidataId": "Q96324273",
     "scope": "world",
     "sources": [
       {
@@ -4609,7 +4607,7 @@
       "docker",
       "kubernetes"
     ],
-    "wikidataId": "Q43748082",
+    "wikidataId": "Q102171343",
     "scope": "world",
     "sources": [
       {
@@ -4639,7 +4637,7 @@
       "cloud",
       "declarative"
     ],
-    "wikidataId": "Q61804289",
+    "wikidataId": "Q138634162",
     "scope": "world",
     "sources": [
       {
@@ -4669,7 +4667,7 @@
       "certificate",
       "security"
     ],
-    "wikidataId": "Q22060091",
+    "wikidataId": "Q18786919",
     "scope": "world",
     "sources": [
       {
@@ -4699,7 +4697,7 @@
       "hashicorp",
       "encryption"
     ],
-    "wikidataId": "Q27983753",
+    "wikidataId": "Q88664426",
     "scope": "world",
     "sources": [
       {
@@ -4730,7 +4728,7 @@
       "security",
       "edge"
     ],
-    "wikidataId": "Q2139415",
+    "wikidataId": "Q4778915",
     "scope": "world",
     "sources": [
       {
@@ -4760,7 +4758,7 @@
       "v8",
       "runtime"
     ],
-    "wikidataId": "Q60319975",
+    "wikidataId": "Q131417404",
     "scope": "world",
     "sources": [
       {
@@ -4818,7 +4816,7 @@
       "hashicorp",
       "dns"
     ],
-    "wikidataId": "Q27983895",
+    "wikidataId": "Q28709844",
     "scope": "world",
     "sources": [
       {
@@ -4847,7 +4845,7 @@
       "developer-tools",
       "openai"
     ],
-    "wikidataId": "Q107561544",
+    "wikidataId": "Q107435063",
     "scope": "world",
     "sources": [
       {
@@ -4876,7 +4874,7 @@
       "alerting",
       "sre"
     ],
-    "wikidataId": "Q7126929",
+    "wikidataId": "Q48989804",
     "scope": "world",
     "sources": [
       {
@@ -4906,7 +4904,7 @@
       "networking",
       "security"
     ],
-    "wikidataId": "Q7956239",
+    "wikidataId": "Q116197108",
     "scope": "world",
     "sources": [
       {
@@ -4935,7 +4933,7 @@
       "open-source",
       "sql"
     ],
-    "wikidataId": "Q14565",
+    "wikidataId": "Q850",
     "scope": "world",
     "sources": [
       {
@@ -4993,7 +4991,7 @@
       "database",
       "bson"
     ],
-    "wikidataId": "Q1165412",
+    "wikidataId": "Q1165204",
     "scope": "world",
     "sources": [
       {
@@ -5022,7 +5020,7 @@
       "wide-column",
       "cap-theorem"
     ],
-    "wikidataId": "Q1082089",
+    "wikidataId": "Q616639",
     "scope": "world",
     "sources": [
       {
@@ -5051,7 +5049,7 @@
       "key-value",
       "managed"
     ],
-    "wikidataId": "Q2040449",
+    "wikidataId": "Q15731832",
     "scope": "world",
     "sources": [
       {
@@ -5080,7 +5078,7 @@
       "iot",
       "monitoring"
     ],
-    "wikidataId": "Q18570252",
+    "wikidataId": "Q28127110",
     "scope": "world",
     "sources": [
       {
@@ -5108,7 +5106,7 @@
       "knowledge-graph",
       "relationships"
     ],
-    "wikidataId": "Q10888882",
+    "wikidataId": "Q1628290",
     "scope": "world",
     "sources": [
       {
@@ -5138,7 +5136,6 @@
       "youtube",
       "horizontal-scale"
     ],
-    "wikidataId": "Q15052889",
     "scope": "world",
     "sources": [
       {
@@ -5167,7 +5164,7 @@
       "mobile",
       "google"
     ],
-    "wikidataId": "Q17099233",
+    "wikidataId": "Q59909615",
     "scope": "world",
     "sources": [
       {
@@ -5197,7 +5194,7 @@
       "sql",
       "olap"
     ],
-    "wikidataId": "Q15087027",
+    "wikidataId": "Q4904867",
     "scope": "world",
     "sources": [
       {
@@ -5227,7 +5224,7 @@
       "data-sharing",
       "olap"
     ],
-    "wikidataId": "Q29547026",
+    "wikidataId": "Q22078063",
     "scope": "world",
     "sources": [
       {
@@ -5256,7 +5253,7 @@
       "fast",
       "yandex"
     ],
-    "wikidataId": "Q55051447",
+    "wikidataId": "Q27825826",
     "scope": "world",
     "sources": [
       {
@@ -5285,7 +5282,7 @@
       "postgresql-compatible",
       "raft"
     ],
-    "wikidataId": "Q22010688",
+    "wikidataId": "Q98731903",
     "scope": "world",
     "sources": [
       {
@@ -5313,7 +5310,7 @@
       "sql",
       "data-engineering"
     ],
-    "wikidataId": "Q104078399",
+    "wikidataId": "Q107610347",
     "scope": "world",
     "sources": [
       {
@@ -5341,7 +5338,7 @@
       "firebase-alternative",
       "baas"
     ],
-    "wikidataId": "Q107611116",
+    "wikidataId": "Q136776342",
     "scope": "world",
     "sources": [
       {
@@ -5369,7 +5366,6 @@
       "vitess",
       "schema-branching"
     ],
-    "wikidataId": "Q104390699",
     "scope": "world",
     "sources": [
       {
@@ -5397,7 +5393,7 @@
       "iot",
       "metrics"
     ],
-    "wikidataId": "Q47482765",
+    "wikidataId": "Q111012643",
     "scope": "world",
     "sources": [
       {
@@ -5426,7 +5422,7 @@
       "rag",
       "ai"
     ],
-    "wikidataId": "Q117524023",
+    "wikidataId": "Q136309791",
     "scope": "world",
     "sources": [
       {
@@ -5455,7 +5451,7 @@
       "rag",
       "similarity-search"
     ],
-    "wikidataId": "Q118255003",
+    "wikidataId": "Q135228370",
     "scope": "world",
     "sources": [
       {
@@ -5484,7 +5480,6 @@
       "edge",
       "vercel"
     ],
-    "wikidataId": "Q117524556",
     "scope": "world",
     "sources": [
       {
@@ -5513,7 +5508,7 @@
       "schema",
       "type-safe"
     ],
-    "wikidataId": "Q60319453",
+    "wikidataId": "Q124705023",
     "scope": "world",
     "sources": [
       {
@@ -5541,7 +5536,7 @@
       "database",
       "sql"
     ],
-    "wikidataId": "Q1432598",
+    "wikidataId": "Q1092514",
     "scope": "world",
     "sources": [
       {
@@ -5569,7 +5564,7 @@
       "versioning",
       "sql"
     ],
-    "wikidataId": "Q15052912",
+    "wikidataId": "Q21113187",
     "scope": "world",
     "sources": [
       {
@@ -5598,7 +5593,6 @@
       "serverless",
       "sql"
     ],
-    "wikidataId": "Q117934582",
     "scope": "world",
     "sources": [
       {
@@ -5627,7 +5621,7 @@
       "semantic-search",
       "ai"
     ],
-    "wikidataId": "Q117523977",
+    "wikidataId": "Q106201926",
     "scope": "world",
     "sources": [
       {
@@ -5657,7 +5651,7 @@
       "deep-learning",
       "hardware"
     ],
-    "wikidataId": "Q697928",
+    "wikidataId": "Q477690",
     "scope": "world",
     "sources": [
       {
@@ -5686,7 +5680,7 @@
       "sklearn",
       "data-science"
     ],
-    "wikidataId": "Q1992255",
+    "wikidataId": "Q1026367",
     "scope": "world",
     "sources": [
       {
@@ -5716,7 +5710,7 @@
       "high-level",
       "tensorflow"
     ],
-    "wikidataId": "Q21094516",
+    "wikidataId": "Q28470421",
     "scope": "world",
     "sources": [
       {
@@ -5746,7 +5740,7 @@
       "production",
       "ml-framework"
     ],
-    "wikidataId": "Q22811878",
+    "wikidataId": "Q21447895",
     "scope": "world",
     "sources": [
       {
@@ -5776,7 +5770,7 @@
       "dynamic-graph",
       "facebook"
     ],
-    "wikidataId": "Q39725088",
+    "wikidataId": "Q47509047",
     "scope": "world",
     "sources": [
       {
@@ -5806,7 +5800,7 @@
       "ai",
       "nlp"
     ],
-    "wikidataId": "Q56337160",
+    "wikidataId": "Q131939003",
     "scope": "world",
     "sources": [
       {
@@ -5837,7 +5831,7 @@
       "gpt",
       "library"
     ],
-    "wikidataId": "Q87133766",
+    "wikidataId": "Q107382298",
     "scope": "world",
     "sources": [
       {
@@ -5867,7 +5861,7 @@
       "ai-as-a-service",
       "nlp"
     ],
-    "wikidataId": "Q82069695",
+    "wikidataId": "Q96237091",
     "scope": "world",
     "sources": [
       {
@@ -5896,7 +5890,7 @@
       "open-source",
       "generative-ai"
     ],
-    "wikidataId": "Q114011447",
+    "wikidataId": "Q113660857",
     "scope": "world",
     "sources": [
       {
@@ -5925,7 +5919,7 @@
       "framework",
       "ai-app"
     ],
-    "wikidataId": "Q115913573",
+    "wikidataId": "Q117340550",
     "scope": "world",
     "sources": [
       {
@@ -5955,7 +5949,7 @@
       "pattern",
       "grounding"
     ],
-    "wikidataId": "Q116956004",
+    "wikidataId": "Q121362277",
     "scope": "world",
     "sources": [
       {
@@ -5983,7 +5977,6 @@
       "model-versioning",
       "mlops"
     ],
-    "wikidataId": "Q100213042",
     "scope": "world",
     "sources": [
       {
@@ -6011,7 +6004,7 @@
       "model-registry",
       "databricks"
     ],
-    "wikidataId": "Q87133521",
+    "wikidataId": "Q107381745",
     "scope": "world",
     "sources": [
       {
@@ -6040,7 +6033,7 @@
       "export",
       "standard"
     ],
-    "wikidataId": "Q47444991",
+    "wikidataId": "Q55080116",
     "scope": "world",
     "sources": [
       {
@@ -6070,7 +6063,7 @@
       "open-weights",
       "language-model"
     ],
-    "wikidataId": "Q117142038",
+    "wikidataId": "Q116894231",
     "scope": "world",
     "sources": [
       {
@@ -6099,7 +6092,7 @@
       "gpu",
       "paged-attention"
     ],
-    "wikidataId": "Q122238505",
+    "wikidataId": "Q137793309",
     "scope": "world",
     "sources": [
       {
@@ -6128,7 +6121,7 @@
       "privacy",
       "open-source"
     ],
-    "wikidataId": "Q123474793",
+    "wikidataId": "Q124636097",
     "scope": "world",
     "sources": [
       {
@@ -6157,7 +6150,7 @@
       "vscode",
       "agentic"
     ],
-    "wikidataId": "Q122882773",
+    "wikidataId": "Q131980386",
     "scope": "world",
     "sources": [
       {
@@ -6187,7 +6180,7 @@
       "parallel",
       "training"
     ],
-    "wikidataId": "Q59206178",
+    "wikidataId": "Q105276783",
     "scope": "world",
     "sources": [
       {
@@ -6216,7 +6209,7 @@
       "open-source",
       "audio"
     ],
-    "wikidataId": "Q114726117",
+    "wikidataId": "Q120759195",
     "scope": "world",
     "sources": [
       {
@@ -6246,7 +6239,7 @@
       "privacy",
       "cryptography"
     ],
-    "wikidataId": "Q186675",
+    "wikidataId": "Q1227452",
     "scope": "world",
     "sources": [
       {
@@ -6276,7 +6269,7 @@
       "protocol",
       "web-security"
     ],
-    "wikidataId": "Q214799",
+    "wikidataId": "Q206494",
     "scope": "world",
     "sources": [
       {
@@ -6306,7 +6299,7 @@
       "checklist",
       "appsec"
     ],
-    "wikidataId": "Q281285",
+    "wikidataId": "Q17058065",
     "scope": "world",
     "sources": [
       {
@@ -6336,7 +6329,7 @@
       "disclosure",
       "patching"
     ],
-    "wikidataId": "Q1043098",
+    "wikidataId": "Q94950995",
     "scope": "world",
     "sources": [
       {
@@ -6366,7 +6359,7 @@
       "federation",
       "authentication"
     ],
-    "wikidataId": "Q294811",
+    "wikidataId": "Q1758048",
     "scope": "world",
     "sources": [
       {
@@ -6395,7 +6388,7 @@
       "api-security",
       "oauth"
     ],
-    "wikidataId": "Q29294906",
+    "wikidataId": "Q22284678",
     "scope": "world",
     "sources": [
       {
@@ -6425,7 +6418,7 @@
       "network-security",
       "google"
     ],
-    "wikidataId": "Q97283052",
+    "wikidataId": "Q104852562",
     "scope": "world",
     "sources": [
       {
@@ -6454,7 +6447,7 @@
       "identity",
       "sso"
     ],
-    "wikidataId": "Q5003939",
+    "wikidataId": "Q18385539",
     "scope": "world",
     "sources": [
       {
@@ -6485,7 +6478,7 @@
       "data-protection",
       "europe"
     ],
-    "wikidataId": "Q104202095",
+    "wikidataId": "Q1172506",
     "scope": "world",
     "sources": [
       {
@@ -6515,7 +6508,7 @@
       "enterprise",
       "security"
     ],
-    "wikidataId": "Q17141313",
+    "wikidataId": "Q136309472",
     "scope": "world",
     "sources": [
       {
@@ -6544,7 +6537,7 @@
       "automation",
       "github"
     ],
-    "wikidataId": "Q55638811",
+    "wikidataId": "Q137368720",
     "scope": "world",
     "sources": [
       {
@@ -6573,7 +6566,7 @@
       "vulnerability",
       "shift-left"
     ],
-    "wikidataId": "Q59236131",
+    "wikidataId": "Q108282404",
     "scope": "world",
     "sources": [
       {
@@ -6603,7 +6596,7 @@
       "biometrics",
       "authentication"
     ],
-    "wikidataId": "Q64099893",
+    "wikidataId": "Q55637499",
     "scope": "world",
     "sources": [
       {
@@ -6632,7 +6625,7 @@
       "same-origin",
       "api"
     ],
-    "wikidataId": "Q1073546",
+    "wikidataId": "Q1141085",
     "scope": "world",
     "sources": [
       {
@@ -6661,7 +6654,7 @@
       "crowdsource",
       "responsible-disclosure"
     ],
-    "wikidataId": "Q4998734",
+    "wikidataId": "Q16848759",
     "scope": "world",
     "sources": [
       {
@@ -6692,7 +6685,6 @@
       "solarwinds",
       "log4shell"
     ],
-    "wikidataId": "Q106891116",
     "scope": "world",
     "sources": [
       {
@@ -6722,7 +6714,7 @@
       "enterprise",
       "iam"
     ],
-    "wikidataId": "Q7079832",
+    "wikidataId": "Q55627388",
     "scope": "world",
     "sources": [
       {
@@ -6752,7 +6744,6 @@
       "kubernetes",
       "infrastructure"
     ],
-    "wikidataId": "Q60336079",
     "scope": "world",
     "sources": [
       {
@@ -6812,7 +6803,7 @@
       "marketplace",
       "mobile"
     ],
-    "wikidataId": "Q368744",
+    "wikidataId": "Q368215",
     "scope": "world",
     "sources": [
       {
@@ -6841,7 +6832,7 @@
       "language",
       "type-safe"
     ],
-    "wikidataId": "Q17118040",
+    "wikidataId": "Q17118377",
     "scope": "world",
     "sources": [
       {
@@ -6899,7 +6890,7 @@
       "google",
       "native-rendering"
     ],
-    "wikidataId": "Q56513020",
+    "wikidataId": "Q39072787",
     "scope": "world",
     "sources": [
       {
@@ -6927,7 +6918,6 @@
       "cross-platform",
       "ota-updates"
     ],
-    "wikidataId": "Q97520490",
     "scope": "world",
     "sources": [
       {
@@ -6956,7 +6946,7 @@
       "realtime",
       "serverless"
     ],
-    "wikidataId": "Q17099233",
+    "wikidataId": "Q18150728",
     "scope": "world",
     "sources": [
       {
@@ -6985,7 +6975,7 @@
       "macos",
       "swift"
     ],
-    "wikidataId": "Q306518",
+    "wikidataId": "Q250328",
     "scope": "world",
     "sources": [
       {
@@ -7014,7 +7004,7 @@
       "kotlin",
       "jetbrains"
     ],
-    "wikidataId": "Q13218560",
+    "wikidataId": "Q13233410",
     "scope": "world",
     "sources": [
       {
@@ -7043,7 +7033,7 @@
       "android",
       "automation"
     ],
-    "wikidataId": "Q21097087",
+    "wikidataId": "Q96474452",
     "scope": "world",
     "sources": [
       {
@@ -7072,7 +7062,7 @@
       "google",
       "reactive"
     ],
-    "wikidataId": "Q108508867",
+    "wikidataId": "Q114646061",
     "scope": "world",
     "sources": [
       {
@@ -7101,7 +7091,7 @@
       "ios",
       "macos"
     ],
-    "wikidataId": "Q65073619",
+    "wikidataId": "Q97455771",
     "scope": "world",
     "sources": [
       {
@@ -7130,7 +7120,6 @@
       "webview",
       "cross-platform"
     ],
-    "wikidataId": "Q87133781",
     "scope": "world",
     "sources": [
       {
@@ -7189,7 +7178,7 @@
       "electron-alternative",
       "webview"
     ],
-    "wikidataId": "Q108508879",
+    "wikidataId": "Q124047549",
     "scope": "world",
     "sources": [
       {
@@ -7219,7 +7208,7 @@
       "mapreduce",
       "analytics"
     ],
-    "wikidataId": "Q15852687",
+    "wikidataId": "Q7573619",
     "sources": [
       {
         "type": "wikipedia",
@@ -7250,7 +7239,7 @@
       "python",
       "workflow"
     ],
-    "wikidataId": "Q56521989",
+    "wikidataId": "Q28915062",
     "sources": [
       {
         "type": "wikipedia",
@@ -7281,7 +7270,7 @@
       "event-time",
       "low-latency"
     ],
-    "wikidataId": "Q17141027",
+    "wikidataId": "Q20714460",
     "sources": [
       {
         "type": "wikipedia",
@@ -7312,7 +7301,7 @@
       "analytics",
       "facebook"
     ],
-    "wikidataId": "Q41584752",
+    "wikidataId": "Q22328598",
     "sources": [
       {
         "type": "wikipedia",
@@ -7343,7 +7332,7 @@
       "interactive",
       "reproducible"
     ],
-    "wikidataId": "Q21998543",
+    "wikidataId": "Q55630549",
     "sources": [
       {
         "type": "wikipedia",
@@ -7437,7 +7426,7 @@
       "deterministic",
       "npm"
     ],
-    "wikidataId": "Q27488427",
+    "wikidataId": "Q28518314",
     "sources": [
       {
         "type": "wikipedia",
@@ -7467,7 +7456,7 @@
       "jamstack",
       "frontend"
     ],
-    "wikidataId": "Q60797383",
+    "wikidataId": "Q95972615",
     "sources": [
       {
         "type": "wikipedia",
@@ -7499,7 +7488,7 @@
       "platform",
       "whitehat"
     ],
-    "wikidataId": "Q19599535",
+    "wikidataId": "Q22022648",
     "sources": [
       {
         "type": "wikipedia",
