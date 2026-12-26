@@ -26,6 +26,7 @@ const links = read('data/links.json');
 const view = read('data/views/global-canvas.json');
 const baseline = read('data/quality/canonical-baseline.json');
 const rejectedLinks = read('data/quality/rejected-links.json');
+const wikidataLabels = read('data/quality/wikidata-labels.json');
 
 const errors = [];
 const warnings = [];
@@ -146,8 +147,58 @@ for (const item of rejectedLinks || []) {
   if (!String(item?.rejectionType || '').trim()) errors.push('rejected link missing rejectionType: ' + (item?.id || '<missing>'));
 }
 
+const QID_RE = /^Q[1-9]\d*$/;
+const DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
+const wikidataItems = wikidataLabels?.items && typeof wikidataLabels.items === 'object' ? wikidataLabels.items : null;
+if (!wikidataItems) {
+  errors.push('data/quality/wikidata-labels.json missing items map');
+}
+const wikidataEvents = events.filter((event) => event.wikidataId !== undefined);
+const seenWikidataIds = new Map();
+for (const event of wikidataEvents) {
+  const qid = event.wikidataId;
+  if (typeof qid !== 'string' || !QID_RE.test(qid)) {
+    errors.push('event ' + event.id + ' has invalid wikidataId: ' + JSON.stringify(qid));
+    continue;
+  }
+  if (seenWikidataIds.has(qid)) {
+    errors.push('duplicate wikidataId ' + qid + ' used by events ' + seenWikidataIds.get(qid) + ' and ' + event.id);
+    continue;
+  }
+  seenWikidataIds.set(qid, event.id);
+  if (!wikidataItems) continue;
+  const entry = wikidataItems[qid];
+  if (!entry) {
+    errors.push(
+      'event ' + event.id + ' uses unverified wikidataId ' + qid
+      + ' (missing from data/quality/wikidata-labels.json; run node scripts/refresh-wikidata-labels.mjs and verify the label/description)'
+    );
+    continue;
+  }
+  if (entry.eventId !== event.id) {
+    errors.push(
+      'wikidataId ' + qid + ' on event ' + event.id
+      + ' is registered for different event ' + JSON.stringify(entry.eventId) + ' in data/quality/wikidata-labels.json'
+    );
+  }
+  if (!String(entry.label || '').trim()) {
+    errors.push('wikidata-labels.json entry ' + qid + ' (' + event.id + ') missing label');
+  }
+  if (!DATE_RE.test(String(entry.verifiedAt || ''))) {
+    errors.push('wikidata-labels.json entry ' + qid + ' (' + event.id + ') missing YYYY-MM-DD verifiedAt');
+  }
+}
+if (wikidataItems) {
+  for (const [qid, entry] of Object.entries(wikidataItems)) {
+    if (!seenWikidataIds.has(qid)) {
+      errors.push('stale wikidata-labels.json entry ' + qid + ' (event ' + (entry?.eventId || '<missing>') + ' no longer uses this wikidataId)');
+    }
+  }
+}
+
 console.log('=== canonical-quality ===');
 console.log('  events=' + events.length + ' forecasts=' + forecastEvents.length);
+console.log('  wikidata links=' + wikidataEvents.length + ' (registry entries=' + (wikidataItems ? Object.keys(wikidataItems).length : 0) + ')');
 console.log('  links=' + links.length);
 console.log('  demo-seed links=' + demoLinks.length + ' / baseline ' + ceilings.demoSeedCanonicalLinks);
 console.log('  high-confidence demo-seed links=' + highConfidenceDemoLinks.length + ' / baseline ' + ceilings.highConfidenceDemoSeedLinks);
