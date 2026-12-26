@@ -947,11 +947,6 @@
       "reviewState": "legacy-debt"
     },
     {
-      "id": "printing--caused-->rena",
-      "reason": "The Renaissance predates and overlaps Gutenberg printing; 'caused' is too strong for the historical relationship.",
-      "reviewState": "legacy-debt"
-    },
-    {
       "id": "web--enabled-->genome",
       "reason": "The Web supported later collaboration, but is too strong as an enabling cause of the Human Genome Project event.",
       "reviewState": "legacy-debt"

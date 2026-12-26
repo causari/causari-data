@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-11-03",
+  "generatedAt": "2026-12-27",
   "debtCeilings": {
-    "demoSeedCanonicalLinks": 438,
-    "highConfidenceDemoSeedLinks": 251,
+    "demoSeedCanonicalLinks": 332,
+    "highConfidenceDemoSeedLinks": 168,
     "retroEventLinks": 0,
-    "highConfidenceDemoLifecycleLinks": 7
+    "highConfidenceDemoLifecycleLinks": 6
   },
   "legacyForecastIds": [
     "forecast_agi",
@@ -32,7 +32,6 @@
     "dna_disc--enabled-->internet",
     "genome--enabled-->bitcoin",
     "iphone--enabled-->transformer",
-    "printing--caused-->rena",
     "relativity--enabled-->turing_m",
     "rena--enabled-->darwin_ev",
     "turing_m--enabled-->dna_disc",

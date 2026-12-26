@@ -6,9 +6,9 @@
     "instances": [
       "lang--enabled-->write",
       "write--enabled-->alex",
-      "printing--caused-->rena",
+      "printing--accelerated-->rena",
       "internet--enabled-->web",
-      "transformer--caused-->ai"
+      "transformer--enabled-->ai"
     ],
     "predictiveValue": 0.85,
     "domains": [
@@ -23,7 +23,6 @@
     "pattern": "Substrate Substitution",
     "description": "A capability historically running on substrate A migrates to substrate B once B becomes cheaper or more flexible. Mechanical → electrical (1900s); analog → digital (1970s); silicon → quantum (forecast). The migration creates discontinuities in adjacent industries.",
     "instances": [
-      "indus--enabled-->darwin_ev",
       "turing_m--enabled-->transformer",
       "forecast_quantum--enabled-->forecast_quantum_net"
     ],
@@ -40,7 +39,7 @@
     "description": "Each new communication infrastructure enables a step-change in social organization scale. Writing → cities. Printing → nations. Internet → platforms. Universal translation → ?. Pattern: ~3-4 orders of magnitude per cycle.",
     "instances": [
       "write--enabled-->alex",
-      "printing--enabled-->indus",
+      "printing--accelerated-->indus",
       "internet--enabled-->web",
       "forecast_language--enabled-->forecast_distributed"
     ],
@@ -76,9 +75,9 @@
       "fortran--enabled-->c_language",
       "c_language--enabled-->python",
       "c_language--enabled-->java",
-      "javascript--caused-->typescript",
-      "docker--caused-->kubernetes",
-      "transformer--caused-->ai"
+      "javascript--enabled-->typescript",
+      "docker--enabled-->kubernetes",
+      "transformer--enabled-->ai"
     ],
     "predictiveValue": 0.82,
     "domains": [
@@ -94,7 +93,7 @@
       "tcp_ip_standard--enabled-->web",
       "relational_db--caused-->postgresql",
       "relational_db--enabled-->nosql_movement",
-      "docker--caused-->kubernetes",
+      "docker--enabled-->kubernetes",
       "rest_api--enabled-->graphql"
     ],
     "predictiveValue": 0.78,
@@ -113,7 +112,7 @@
       "unix--inspired-->linux",
       "linux--enabled-->docker",
       "linux--enabled-->aws",
-      "git--caused-->github"
+      "git--enabled-->github"
     ],
     "predictiveValue": 0.75,
     "domains": [

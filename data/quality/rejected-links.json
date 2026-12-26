@@ -471,5 +471,1505 @@
     "rejectionType": "relationship-overstatement",
     "reason": "Direct architectural dependency is better represented as enabled, not caused; replaced by transformer--enabled-->gpt3.",
     "replacedBy": "transformer--enabled-->gpt3"
+  },
+  {
+    "id": "alex--enabled-->printing",
+    "fromEvent": "alex",
+    "toEvent": "printing",
+    "relationship": "enabled",
+    "confidence": 0.8,
+    "evidence": "The library tradition of preserving and copying texts established the cultural infrastructure that the printing press would later automate at scale.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "No source links the Library of Alexandria to Gutenberg's press some 1,700 years later. The original evidence is a broad analogy about copying texts."
+  },
+  {
+    "id": "printing--caused-->rena",
+    "fromEvent": "printing",
+    "toEvent": "rena",
+    "relationship": "caused",
+    "confidence": 0.92,
+    "evidence": "Mechanical reproduction broke clerical knowledge monopoly within a single generation. Cheap books → wider literacy → demand for classical texts → Renaissance.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"caused\" overstated the link: the source shows A speeding up something already under way. Replaced by printing--accelerated-->rena.",
+    "replacedBy": "printing--accelerated-->rena"
+  },
+  {
+    "id": "rena--enabled-->indus",
+    "fromEvent": "rena",
+    "toEvent": "indus",
+    "relationship": "enabled",
+    "confidence": 0.8,
+    "evidence": "Renaissance scientific method (empirical observation, mathematical modeling) provided the epistemological substrate for systematic engineering.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "No source was found for a direct step from Renaissance method to the Industrial Revolution. The influence is too diffuse to encode as enabling."
+  },
+  {
+    "id": "indus--enabled-->darwin_ev",
+    "fromEvent": "indus",
+    "toEvent": "darwin_ev",
+    "relationship": "enabled",
+    "confidence": 0.8,
+    "evidence": "Industrial wealth funded scientific expeditions (HMS Beagle); industrial-era geology established deep time, the prerequisite for evolutionary thinking.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "HMS Beagle sailed as a Royal Navy survey ship, and no source was found for industrial wealth or industrial-era geology enabling Darwin's theory directly."
+  },
+  {
+    "id": "dna_disc--enabled-->transformer",
+    "fromEvent": "dna_disc",
+    "toEvent": "transformer",
+    "relationship": "enabled",
+    "confidence": 0.7,
+    "evidence": "Neural networks were inspired by biological neurons; the explicit \"neural network\" framing depends on understanding biological information processing.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "wrong-target",
+    "reason": "Artificial neural networks go back to models of neurons from 1943, ten years before the structure of DNA was found, and not to molecular biology."
+  },
+  {
+    "id": "transformer--caused-->ai",
+    "fromEvent": "transformer",
+    "toEvent": "ai",
+    "relationship": "caused",
+    "confidence": 0.95,
+    "evidence": "Transformer architecture is the direct technical substrate of GPT, Claude, Gemini. Without 2017's \"Attention Is All You Need\", current LLMs do not exist.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"caused\" overstated the link: the source shows an enabling dependency, not a direct cause. Replaced by transformer--enabled-->ai.",
+    "replacedBy": "transformer--enabled-->ai"
+  },
+  {
+    "id": "printing--enabled-->indus",
+    "fromEvent": "printing",
+    "toEvent": "indus",
+    "relationship": "enabled",
+    "confidence": 0.8,
+    "evidence": "Technical manuals, patents, and scientific journals — all printing-press artifacts — were the knowledge distribution layer of the industrial revolution.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"enabled\" overstated the link: the source shows A speeding up something already under way. Replaced by printing--accelerated-->indus.",
+    "replacedBy": "printing--accelerated-->indus"
+  },
+  {
+    "id": "mcculloch_pitts--enabled-->dartmouth_conf",
+    "fromEvent": "mcculloch_pitts",
+    "toEvent": "dartmouth_conf",
+    "relationship": "enabled",
+    "confidence": 0.8,
+    "evidence": "A formal model of the neuron made artificial intelligence credible as a research programme — Dartmouth could only happen after the foundational mathematics existed.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"enabled\" did not match the source, which describes a conceptual influence. Replaced by mcculloch_pitts--inspired-->dartmouth_conf.",
+    "replacedBy": "mcculloch_pitts--inspired-->dartmouth_conf"
+  },
+  {
+    "id": "dartmouth_conf--enabled-->perceptron",
+    "fromEvent": "dartmouth_conf",
+    "toEvent": "perceptron",
+    "relationship": "enabled",
+    "confidence": 0.8,
+    "evidence": "The Dartmouth workshop established the AI research community; Rosenblatt built the perceptron two years later inside that emerging field.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "No source was found that ties Rosenblatt's perceptron, built at Cornell Aeronautical Laboratory with Navy funding, to the Dartmouth workshop."
+  },
+  {
+    "id": "ai_winter_1--enabled-->backprop",
+    "fromEvent": "ai_winter_1",
+    "toEvent": "backprop",
+    "relationship": "enabled",
+    "confidence": 0.8,
+    "evidence": "The winter forced researchers to address connectionism's core flaw: how to train deeper networks. Rumelhart-Hinton-Williams' 1986 backprop paper was the answer the field had been waiting 12 years to publish.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "direction-mismatch",
+    "reason": "Histories of the field describe backpropagation as helping neural networks recover in the 1980s, not as a product of the funding winter."
+  },
+  {
+    "id": "alexnet--enabled-->transformer",
+    "fromEvent": "alexnet",
+    "toEvent": "transformer",
+    "relationship": "enabled",
+    "confidence": 0.8,
+    "evidence": "AlexNet established that scale + GPU compute + deep architectures beat hand-designed features. The transformer paper assumed that lesson and went bigger on attention rather than convolution.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "The Transformer paper came out of sequence models for translation and does not name AlexNet as a basis. The shared lesson about scale is context, not a mechanism."
+  },
+  {
+    "id": "chatgpt--caused-->ai",
+    "fromEvent": "chatgpt",
+    "toEvent": "ai",
+    "relationship": "caused",
+    "confidence": 0.92,
+    "evidence": "ChatGPT was the inflection point where generative AI crossed from research demo to mass deployment. The \"AI Era\" node represents the world post-November 2022.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"caused\" overstated the link: the source shows A speeding up something already under way. Replaced by chatgpt--accelerated-->ai.",
+    "replacedBy": "chatgpt--accelerated-->ai"
+  },
+  {
+    "id": "javascript--caused-->nodejs",
+    "fromEvent": "javascript",
+    "toEvent": "nodejs",
+    "relationship": "caused",
+    "confidence": 0.95,
+    "evidence": "Node.js is V8 (Chrome's JavaScript engine) on the server. No JavaScript → no Node.js.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — computing"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"caused\" overstated the link: the source shows an enabling dependency, not a direct cause. Replaced by javascript--enabled-->nodejs.",
+    "replacedBy": "javascript--enabled-->nodejs"
+  },
+  {
+    "id": "javascript--caused-->typescript",
+    "fromEvent": "javascript",
+    "toEvent": "typescript",
+    "relationship": "caused",
+    "confidence": 0.95,
+    "evidence": "TypeScript is a strict syntactical superset of JavaScript. It exists only because JavaScript needed types at scale.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — computing"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"caused\" overstated the link: the source shows an enabling dependency, not a direct cause. Replaced by javascript--enabled-->typescript.",
+    "replacedBy": "javascript--enabled-->typescript"
+  },
+  {
+    "id": "git--caused-->github",
+    "fromEvent": "git",
+    "toEvent": "github",
+    "relationship": "caused",
+    "confidence": 0.95,
+    "evidence": "GitHub is a hosted Git service. No Git → no GitHub. GitHub added the social and PR workflow layer on top.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — computing"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"caused\" overstated the link: the source shows an enabling dependency, not a direct cause. Replaced by git--enabled-->github.",
+    "replacedBy": "git--enabled-->github"
+  },
+  {
+    "id": "aws--enabled-->docker",
+    "fromEvent": "aws",
+    "toEvent": "docker",
+    "relationship": "enabled",
+    "confidence": 0.8,
+    "evidence": "Cloud made disposable infrastructure normal. Docker made the deployment unit portable. Together they created the container-in-the-cloud paradigm.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — computing"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "non-causal-complementarity",
+    "reason": "The original evidence describes how cloud servers and containers work well together. No source was found for AWS enabling Docker, which began as an internal project at dotCloud."
+  },
+  {
+    "id": "docker--caused-->kubernetes",
+    "fromEvent": "docker",
+    "toEvent": "kubernetes",
+    "relationship": "caused",
+    "confidence": 0.9,
+    "evidence": "Kubernetes orchestrates Docker containers (and OCI containers). Docker created the packaging format; K8s automated running them at scale.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — computing"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"caused\" overstated the link: the source shows an enabling dependency, not a direct cause. Replaced by docker--enabled-->kubernetes.",
+    "replacedBy": "docker--enabled-->kubernetes"
+  },
+  {
+    "id": "agile_manifesto--enabled-->docker",
+    "fromEvent": "agile_manifesto",
+    "toEvent": "docker",
+    "relationship": "enabled",
+    "confidence": 0.6,
+    "evidence": "Agile demanded frequent, reliable deployments. Docker made \"deploy often\" technically feasible by solving environment consistency.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — computing"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "No source links the Agile Manifesto to the creation of Docker. The original evidence is an inference about faster deployment."
+  },
+  {
+    "id": "agile_manifesto--enabled-->git",
+    "fromEvent": "agile_manifesto",
+    "toEvent": "git",
+    "relationship": "enabled",
+    "confidence": 0.6,
+    "evidence": "Agile's emphasis on collaboration and frequent integration drove demand for better version control. Git's branching model fits agile workflows perfectly.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — computing"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Git's own history says it was started in 2005 because the free use of BitKeeper for the Linux kernel ended. Agile practice is not mentioned."
+  },
+  {
+    "id": "golang--caused-->docker",
+    "fromEvent": "golang",
+    "toEvent": "docker",
+    "relationship": "caused",
+    "confidence": 0.85,
+    "evidence": "Docker is written in Go. Go's static binaries and Linux syscall access made it ideal for container runtime development.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — computing"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"caused\" overstated the link: the source shows an enabling dependency, not a direct cause. Replaced by golang--enabled-->docker.",
+    "replacedBy": "golang--enabled-->docker"
+  },
+  {
+    "id": "golang--caused-->kubernetes",
+    "fromEvent": "golang",
+    "toEvent": "kubernetes",
+    "relationship": "caused",
+    "confidence": 0.85,
+    "evidence": "Kubernetes is written in Go. Google chose Go for K8s because of its concurrency model and deployment simplicity.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — computing"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"caused\" overstated the link: the source shows an enabling dependency, not a direct cause. Replaced by golang--enabled-->kubernetes.",
+    "replacedBy": "golang--enabled-->kubernetes"
+  },
+  {
+    "id": "golang--caused-->terraform",
+    "fromEvent": "golang",
+    "toEvent": "terraform",
+    "relationship": "caused",
+    "confidence": 0.85,
+    "evidence": "Terraform is written in Go. HashiCorp adopted Go for all its infrastructure tools (Consul, Vault, Nomad) for the same static-binary advantages.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — computing"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"caused\" overstated the link: the source shows an enabling dependency, not a direct cause. Replaced by golang--enabled-->terraform.",
+    "replacedBy": "golang--enabled-->terraform"
+  },
+  {
+    "id": "imagenet--enabled-->aws",
+    "fromEvent": "imagenet",
+    "toEvent": "aws",
+    "relationship": "enabled",
+    "confidence": 0.5,
+    "evidence": "Large-scale datasets like ImageNet required cloud storage and compute for distribution and training. The data-hungry ML era drove cloud GPU demand.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — computing"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "targetFacet": "adoption",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "direction-mismatch",
+    "reason": "The documented dependency runs the other way: ImageNet's images were labelled through Amazon Mechanical Turk. Replaced by aws--enabled-->imagenet.",
+    "replacedBy": "aws--enabled-->imagenet"
+  },
+  {
+    "id": "rest_api--enabled-->mcp_protocol",
+    "fromEvent": "rest_api",
+    "toEvent": "mcp_protocol",
+    "relationship": "enabled",
+    "confidence": 0.6,
+    "evidence": "MCP borrows REST-like resource/tool patterns and applies them to AI agent-tool communication. The resource-oriented thinking came from REST.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — computing"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "wrong-target",
+    "reason": "MCP is built on JSON-RPC 2.0, and its specification names the Language Server Protocol as an inspiration, not REST. See vscode--inspired-->mcp_protocol.",
+    "replacedBy": "vscode--inspired-->mcp_protocol"
+  },
+  {
+    "id": "chatgpt--enabled-->mcp_protocol",
+    "fromEvent": "chatgpt",
+    "toEvent": "mcp_protocol",
+    "relationship": "enabled",
+    "confidence": 0.75,
+    "evidence": "The explosion of AI agents after ChatGPT created demand for a standard protocol connecting agents to tools. MCP fills the same role HTTP filled for the web.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — computing"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Anthropic's launch post presents MCP as a way to connect assistants to data sources and does not mention ChatGPT as a reason for it."
+  },
+  {
+    "id": "golang--caused-->esbuild",
+    "fromEvent": "golang",
+    "toEvent": "esbuild",
+    "relationship": "caused",
+    "confidence": 0.88,
+    "evidence": "esbuild is written in Go. Its speed advantage comes entirely from Go's parallel processing and native compilation — JS tooling written in JS can't match it.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — web ecosystem"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"caused\" overstated the link: the source shows an enabling dependency, not a direct cause. Replaced by golang--enabled-->esbuild.",
+    "replacedBy": "golang--enabled-->esbuild"
+  },
+  {
+    "id": "rust_1_0--enabled-->webassembly",
+    "fromEvent": "rust_1_0",
+    "toEvent": "webassembly",
+    "relationship": "enabled",
+    "confidence": 0.82,
+    "evidence": "Rust is the dominant WASM compilation target — wasm-pack, wasm-bindgen make Rust→WASM ergonomic. WASM's systems-programming use cases overwhelmingly use Rust.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — web ecosystem"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"enabled\" overstated the link: the source shows A speeding up something already under way. Replaced by rust_1_0--accelerated-->webassembly.",
+    "replacedBy": "rust_1_0--accelerated-->webassembly"
+  },
+  {
+    "id": "electron--caused-->vscode",
+    "fromEvent": "electron",
+    "toEvent": "vscode",
+    "relationship": "caused",
+    "confidence": 0.95,
+    "evidence": "VS Code is built on Electron. Microsoft chose Electron specifically to enable a cross-platform editor written in TypeScript/JavaScript.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — web ecosystem"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"caused\" overstated the link: the source shows an enabling dependency, not a direct cause. Replaced by electron--enabled-->vscode.",
+    "replacedBy": "electron--enabled-->vscode"
+  },
+  {
+    "id": "javascript--caused-->jquery",
+    "fromEvent": "javascript",
+    "toEvent": "jquery",
+    "relationship": "caused",
+    "confidence": 0.95,
+    "evidence": "jQuery is a JavaScript library — it requires JavaScript to exist. jQuery extended JS with cross-browser abstractions that the language itself lacked in 2006.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — web ecosystem"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"caused\" overstated the link: the source shows an enabling dependency, not a direct cause. Replaced by javascript--enabled-->jquery.",
+    "replacedBy": "javascript--enabled-->jquery"
+  },
+  {
+    "id": "javascript--caused-->webpack",
+    "fromEvent": "javascript",
+    "toEvent": "webpack",
+    "relationship": "caused",
+    "confidence": 0.9,
+    "evidence": "Webpack solves a JavaScript problem: how to use CommonJS/ES modules in a browser that doesn't support them. JS modules → module bundler demand.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — web ecosystem"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"caused\" overstated the link: the source shows an enabling dependency, not a direct cause. Replaced by javascript--enabled-->webpack.",
+    "replacedBy": "javascript--enabled-->webpack"
+  },
+  {
+    "id": "javascript--caused-->babel",
+    "fromEvent": "javascript",
+    "toEvent": "babel",
+    "relationship": "caused",
+    "confidence": 0.95,
+    "evidence": "Babel exists to compile newer JavaScript to older JavaScript. Without JavaScript itself, there is no Babel.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — web ecosystem"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"caused\" overstated the link: the source shows an enabling dependency, not a direct cause. Replaced by javascript--enabled-->babel.",
+    "replacedBy": "javascript--enabled-->babel"
+  },
+  {
+    "id": "http2--caused-->grpc",
+    "fromEvent": "http2",
+    "toEvent": "grpc",
+    "relationship": "caused",
+    "confidence": 0.92,
+    "evidence": "gRPC is built on HTTP/2 — it uses HTTP/2 multiplexing, flow control, and header compression. HTTP/2 is the transport layer gRPC requires.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — web ecosystem"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"caused\" overstated the link: the source shows an enabling dependency, not a direct cause. Replaced by http2--enabled-->grpc.",
+    "replacedBy": "http2--enabled-->grpc"
+  },
+  {
+    "id": "git--caused-->argocd",
+    "fromEvent": "git",
+    "toEvent": "argocd",
+    "relationship": "caused",
+    "confidence": 0.88,
+    "evidence": "ArgoCD's core concept — Git is the source of truth for cluster state — directly derives from Git's design. No Git branching/merging model → no GitOps concept.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — cloud & devops"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"caused\" overstated the link: the source shows an enabling dependency, not a direct cause. Replaced by git--enabled-->argocd.",
+    "replacedBy": "git--enabled-->argocd"
+  },
+  {
+    "id": "kubernetes--caused-->argocd",
+    "fromEvent": "kubernetes",
+    "toEvent": "argocd",
+    "relationship": "caused",
+    "confidence": 0.92,
+    "evidence": "ArgoCD is a Kubernetes-native tool — it runs as controllers inside a Kubernetes cluster and manages Kubernetes resources. No Kubernetes → no ArgoCD.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — cloud & devops"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"caused\" overstated the link: the source shows an enabling dependency, not a direct cause. Replaced by kubernetes--enabled-->argocd.",
+    "replacedBy": "kubernetes--enabled-->argocd"
+  },
+  {
+    "id": "kubernetes--caused-->helm",
+    "fromEvent": "kubernetes",
+    "toEvent": "helm",
+    "relationship": "caused",
+    "confidence": 0.9,
+    "evidence": "Helm was created because raw Kubernetes YAML is unmanageable at scale. Helm solves Kubernetes's own packaging problem — templated, versioned, shareable YAML bundles.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — cloud & devops"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"caused\" overstated the link: the source shows an enabling dependency, not a direct cause. Replaced by kubernetes--enabled-->helm.",
+    "replacedBy": "kubernetes--enabled-->helm"
+  },
+  {
+    "id": "linux--caused-->ebpf",
+    "fromEvent": "linux",
+    "toEvent": "ebpf",
+    "relationship": "caused",
+    "confidence": 0.95,
+    "evidence": "eBPF is a Linux kernel feature — it requires the Linux kernel's BPF infrastructure. No Linux → no eBPF. The \"extended\" in eBPF refers to extensions made to Linux's existing BPF.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — cloud & devops"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"caused\" overstated the link: the source shows an enabling dependency, not a direct cause. Replaced by linux--enabled-->ebpf.",
+    "replacedBy": "linux--enabled-->ebpf"
+  },
+  {
+    "id": "envoy_proxy--caused-->istio",
+    "fromEvent": "envoy_proxy",
+    "toEvent": "istio",
+    "relationship": "caused",
+    "confidence": 0.92,
+    "evidence": "Istio's data plane is entirely Envoy proxies. Envoy sidecars in each pod handle all traffic. Google, IBM, and Lyft (Envoy's creator) co-built Istio on top of Envoy.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — cloud & devops"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"caused\" overstated the link: the source shows an enabling dependency, not a direct cause. Replaced by envoy_proxy--enabled-->istio.",
+    "replacedBy": "envoy_proxy--enabled-->istio"
+  },
+  {
+    "id": "linux--caused-->docker",
+    "fromEvent": "linux",
+    "toEvent": "docker",
+    "relationship": "caused",
+    "confidence": 0.92,
+    "evidence": "Docker uses Linux kernel features: cgroups for resource limits, namespaces for isolation, union filesystems for layers. Docker is Linux kernel features with a good UX. No Linux → no Docker.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — cloud & devops"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"caused\" overstated the link: the source shows an enabling dependency, not a direct cause. Replaced by linux--enabled-->docker.",
+    "replacedBy": "linux--enabled-->docker"
+  },
+  {
+    "id": "golang--caused-->etcd",
+    "fromEvent": "golang",
+    "toEvent": "etcd",
+    "relationship": "caused",
+    "confidence": 0.88,
+    "evidence": "etcd is written in Go. The Raft implementation, gRPC-based client protocol, and concurrent request handling are all Go-native patterns. Go's concurrency model fit distributed consensus perfectly.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — cloud & devops"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"caused\" overstated the link: the source shows an enabling dependency, not a direct cause. Replaced by golang--enabled-->etcd.",
+    "replacedBy": "golang--enabled-->etcd"
+  },
+  {
+    "id": "github_copilot--enabled-->mcp_protocol",
+    "fromEvent": "github_copilot",
+    "toEvent": "mcp_protocol",
+    "relationship": "enabled",
+    "confidence": 0.65,
+    "evidence": "Copilot proved that AI coding tools could be integrated into developer workflows. MCP extends the same concept — instead of code completion, structured tool calls. Copilot established developer acceptance of AI IDE tools.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — cloud & devops"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "No source links GitHub Copilot to the creation of MCP. The original evidence is an analogy between two kinds of tool."
+  },
+  {
+    "id": "cloudflare_workers--enabled-->mcp_protocol",
+    "fromEvent": "cloudflare_workers",
+    "toEvent": "mcp_protocol",
+    "relationship": "enabled",
+    "confidence": 0.6,
+    "evidence": "Cloudflare Workers is a deployment target for MCP servers — run the MCP server at the edge, close to the agent. The edge-native runtime fits MCP's low-latency tool-call model.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — cloud & devops"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "direction-mismatch",
+    "reason": "Cloudflare Workers became a place to host MCP servers after MCP was released. It did not enable the protocol."
+  },
+  {
+    "id": "cuda--caused-->alexnet",
+    "fromEvent": "cuda",
+    "toEvent": "alexnet",
+    "relationship": "caused",
+    "confidence": 0.95,
+    "evidence": "AlexNet was trained on two NVIDIA GTX 580 GPUs using CUDA. The 2012 ImageNet win was only possible because CUDA made GPU-accelerated matrix operations available to researchers. No CUDA → no AlexNet training in weeks, only in years.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — AI tooling"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"caused\" overstated the link: the source shows an enabling dependency, not a direct cause. Replaced by cuda--enabled-->alexnet.",
+    "replacedBy": "cuda--enabled-->alexnet"
+  },
+  {
+    "id": "tensorflow--inspired-->pytorch",
+    "fromEvent": "tensorflow",
+    "toEvent": "pytorch",
+    "relationship": "inspired",
+    "confidence": 0.78,
+    "evidence": "PyTorch was built as a reaction to TensorFlow's \"define-and-run\" graph paradigm, which made debugging painful. PyTorch's \"define-by-run\" dynamic graphs are the anti-TensorFlow design decision.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — AI tooling"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "PyTorch's documented lineage is Torch, torch-autograd and Chainer. Its authors describe the static graphs of TensorFlow as an approach with costs, not as an inspiration."
+  },
+  {
+    "id": "transformer--accelerated-->tensorflow",
+    "fromEvent": "transformer",
+    "toEvent": "tensorflow",
+    "relationship": "accelerated",
+    "confidence": 0.72,
+    "evidence": "The Transformer paper was implemented in TensorFlow (the dominant 2017 framework). TensorFlow's adoption accelerated the operationalization of Transformer models in production.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — AI tooling"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "targetFacet": "adoption",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "direction-mismatch",
+    "reason": "The original evidence runs the other way: the Transformer was trained and evaluated with Tensor2Tensor, a TensorFlow library. Replaced by tensorflow--enabled-->transformer.",
+    "replacedBy": "tensorflow--enabled-->transformer"
+  },
+  {
+    "id": "bert--caused-->huggingface_hub",
+    "fromEvent": "bert",
+    "toEvent": "huggingface_hub",
+    "relationship": "caused",
+    "confidence": 0.88,
+    "evidence": "BERT's release as open weights was the founding use case for Hugging Face. The Transformers library started as \"easy BERT inference\" and expanded from there.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — AI tooling"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "No original page says BERT led to the Hub. The documented path runs through the Transformers library: bert--caused-->transformers_lib and transformers_lib--enabled-->huggingface_hub."
+  },
+  {
+    "id": "chatgpt--enabled-->cursor_ide",
+    "fromEvent": "chatgpt",
+    "toEvent": "cursor_ide",
+    "relationship": "enabled",
+    "confidence": 0.82,
+    "evidence": "ChatGPT demonstrated that LLMs could engage in extended coding conversations. Cursor took that conversation interface and embedded it into the code editor with codebase context.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — AI tooling"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "wrong-target",
+    "reason": "Cursor's founders name GitHub Copilot and early access to GPT-4 as the turning points, not ChatGPT."
+  },
+  {
+    "id": "transformer--caused-->rag_pattern",
+    "fromEvent": "transformer",
+    "toEvent": "rag_pattern",
+    "relationship": "caused",
+    "confidence": 0.9,
+    "evidence": "RAG uses Transformer embeddings for document retrieval and a Transformer LLM for generation. Without the Transformer architecture on both sides, RAG doesn't work.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — AI tooling"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"caused\" overstated the link: the source shows an enabling dependency, not a direct cause. Replaced by transformer--enabled-->rag_pattern.",
+    "replacedBy": "transformer--enabled-->rag_pattern"
+  },
+  {
+    "id": "openai_api--inspired-->stable_diffusion",
+    "fromEvent": "openai_api",
+    "toEvent": "stable_diffusion",
+    "relationship": "inspired",
+    "confidence": 0.72,
+    "evidence": "OpenAI's DALL-E (February 2021) proved text-to-image was a viable API product. Stable Diffusion (open-source) was the community's response: replicate that capability, make it accessible to everyone without an API key.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — AI tooling"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "wrong-target",
+    "reason": "The original evidence is about DALL·E, not the OpenAI API. See dalle--inspired-->stable_diffusion.",
+    "replacedBy": "dalle--inspired-->stable_diffusion"
+  },
+  {
+    "id": "pytorch--caused-->vllm",
+    "fromEvent": "pytorch",
+    "toEvent": "vllm",
+    "relationship": "caused",
+    "confidence": 0.9,
+    "evidence": "vLLM is built on PyTorch and CUDA. Its PagedAttention kernels are CUDA extensions, and the model loading uses PyTorch's weight format. No PyTorch → no vLLM.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — AI tooling"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"caused\" overstated the link: the source shows an enabling dependency, not a direct cause. Replaced by pytorch--enabled-->vllm.",
+    "replacedBy": "pytorch--enabled-->vllm"
+  },
+  {
+    "id": "llama_meta--caused-->ollama",
+    "fromEvent": "llama_meta",
+    "toEvent": "ollama",
+    "relationship": "caused",
+    "confidence": 0.88,
+    "evidence": "Ollama's library of models is primarily LLaMA variants (Llama 3, Code Llama, Mistral-based). LLaMA's open weights enabled the local inference ecosystem Ollama serves.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — AI tooling"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"caused\" overstated the link: the source shows an enabling dependency, not a direct cause. Replaced by llama_meta--enabled-->ollama.",
+    "replacedBy": "llama_meta--enabled-->ollama"
+  },
+  {
+    "id": "transformer--caused-->llama_meta",
+    "fromEvent": "transformer",
+    "toEvent": "llama_meta",
+    "relationship": "caused",
+    "confidence": 0.95,
+    "evidence": "LLaMA is a Transformer decoder LLM — same architecture as GPT. Meta's contribution was scaling the architecture efficiently and releasing the weights openly.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — AI tooling"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"caused\" overstated the link: the source shows an enabling dependency, not a direct cause. Replaced by transformer--enabled-->llama_meta.",
+    "replacedBy": "transformer--enabled-->llama_meta"
+  },
+  {
+    "id": "chatgpt--accelerated-->llama_meta",
+    "fromEvent": "chatgpt",
+    "toEvent": "llama_meta",
+    "relationship": "accelerated",
+    "confidence": 0.78,
+    "evidence": "ChatGPT's success motivated Meta to release LLaMA — to ensure the open-source community had competitive weights rather than ceding AI to closed-source providers.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — AI tooling"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Meta's launch post and paper for LLaMA do not mention ChatGPT, and no source was found for the claimed motive."
+  },
+  {
+    "id": "github_copilot--accelerated-->cursor_ide",
+    "fromEvent": "github_copilot",
+    "toEvent": "cursor_ide",
+    "relationship": "accelerated",
+    "confidence": 0.82,
+    "evidence": "Copilot proved that AI completions in an IDE had real PMF. Cursor raised the ceiling: \"what if the whole editor was designed for AI, not just completions?\" Copilot's success validated the category.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — AI tooling"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"accelerated\" did not match the source, which describes a conceptual influence. Replaced by github_copilot--inspired-->cursor_ide.",
+    "replacedBy": "github_copilot--inspired-->cursor_ide"
+  },
+  {
+    "id": "cursor_ide--enabled-->mcp_protocol",
+    "fromEvent": "cursor_ide",
+    "toEvent": "mcp_protocol",
+    "relationship": "enabled",
+    "confidence": 0.72,
+    "evidence": "Cursor adopted MCP as one of the first IDEs. Cursor's success with tool-augmented coding validated the MCP use case — agents need structured tool access, not just LLM intelligence.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — AI tooling"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "direction-mismatch",
+    "reason": "Cursor adopted MCP after the protocol was released in November 2024. It did not enable it."
+  },
+  {
+    "id": "pytorch--accelerated-->transformer",
+    "fromEvent": "pytorch",
+    "toEvent": "transformer",
+    "relationship": "accelerated",
+    "confidence": 0.82,
+    "evidence": "The Transformer architecture's research velocity was enabled by PyTorch's expressiveness for custom attention implementations. BERT, GPT-2, and every subsequent model was developed and iterated on in PyTorch.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — AI tooling"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "wrong-target",
+    "reason": "The original Transformer was trained with Tensor2Tensor, a TensorFlow library, not with PyTorch. Replaced by tensorflow--enabled-->transformer.",
+    "replacedBy": "tensorflow--enabled-->transformer"
+  },
+  {
+    "id": "huggingface_hub--enabled-->mcp_protocol",
+    "fromEvent": "huggingface_hub",
+    "toEvent": "mcp_protocol",
+    "relationship": "enabled",
+    "confidence": 0.6,
+    "evidence": "HuggingFace models are a primary MCP resource — agents can query model documentation, run inference via Inference API, and access model metadata. The Hub's API is MCP-composable.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — AI tooling"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "non-causal-complementarity",
+    "reason": "The original evidence only says that Hub models can be used through MCP. No source links the Hub to the creation of the protocol."
+  },
+  {
+    "id": "rag_pattern--enabled-->mcp_protocol",
+    "fromEvent": "rag_pattern",
+    "toEvent": "mcp_protocol",
+    "relationship": "enabled",
+    "confidence": 0.72,
+    "evidence": "MCP's Resource primitive is architecturally similar to RAG retrieval — fetch structured context before generation. MCP formalizes the retrieval-then-generate pattern into a protocol standard.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — AI tooling"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "non-causal-complementarity",
+    "reason": "The likeness between MCP resources and retrieval is a comparison. No source says that RAG led to MCP."
+  },
+  {
+    "id": "cve_system--caused-->snyk",
+    "fromEvent": "cve_system",
+    "toEvent": "snyk",
+    "relationship": "caused",
+    "confidence": 0.88,
+    "evidence": "Snyk's security database is built on CVE data. Snyk scans for CVE-listed vulnerabilities in dependencies. Without the CVE numbering system, Snyk's vulnerability tracking lacks a common identifier.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — security"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"caused\" overstated the link: the source shows an enabling dependency, not a direct cause. Replaced by cve_system--enabled-->snyk.",
+    "replacedBy": "cve_system--enabled-->snyk"
+  },
+  {
+    "id": "cve_system--caused-->dependabot",
+    "fromEvent": "cve_system",
+    "toEvent": "dependabot",
+    "relationship": "caused",
+    "confidence": 0.9,
+    "evidence": "Dependabot opens PRs when dependencies have known CVE vulnerabilities. The CVE database is Dependabot's primary signal for what is dangerous. No CVE → no meaningful Dependabot alerts.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — security"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"caused\" overstated the link: the source shows an enabling dependency, not a direct cause. Replaced by cve_system--enabled-->dependabot.",
+    "replacedBy": "cve_system--enabled-->dependabot"
+  },
+  {
+    "id": "github--caused-->dependabot",
+    "fromEvent": "github",
+    "toEvent": "dependabot",
+    "relationship": "caused",
+    "confidence": 0.92,
+    "evidence": "Dependabot was a startup (Dependabot.io) acquired by GitHub in 2019. GitHub built it into every repository for free. GitHub's distribution made Dependabot the default dependency scanner.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — security"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"caused\" overstated the link: the source shows A speeding up something already under way. Replaced by github--accelerated-->dependabot.",
+    "replacedBy": "github--accelerated-->dependabot"
+  },
+  {
+    "id": "web--caused-->owasp",
+    "fromEvent": "web",
+    "toEvent": "owasp",
+    "relationship": "caused",
+    "confidence": 0.9,
+    "evidence": "OWASP was created to address web application security. The web's openness (anyone can submit data, anyone can access endpoints) created the attack surface OWASP documents.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — security"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"caused\" overstated the link: the source shows an enabling dependency, not a direct cause. Replaced by web--enabled-->owasp.",
+    "replacedBy": "web--enabled-->owasp"
+  },
+  {
+    "id": "iphone--accelerated-->android",
+    "fromEvent": "iphone",
+    "toEvent": "android",
+    "relationship": "accelerated",
+    "confidence": 0.82,
+    "evidence": "Android existed before iPhone launch but was originally BlackBerry-like. iPhone's touchscreen paradigm forced Android's complete UI redesign. iPhone acceleration of Android's consumer-friendliness is documented by former Google engineers.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — mobile"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"accelerated\" did not match the source, which describes a conceptual influence. Replaced by iphone--inspired-->android.",
+    "replacedBy": "iphone--inspired-->android"
+  },
+  {
+    "id": "linux--caused-->android",
+    "fromEvent": "linux",
+    "toEvent": "android",
+    "relationship": "caused",
+    "confidence": 0.95,
+    "evidence": "Android is built on a modified Linux kernel. Linux provides the hardware abstraction layer, process management, and driver model that Android runs on. No Linux → no Android.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — mobile"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"caused\" overstated the link: the source shows an enabling dependency, not a direct cause. Replaced by linux--enabled-->android.",
+    "replacedBy": "linux--enabled-->android"
+  },
+  {
+    "id": "java--caused-->android",
+    "fromEvent": "java",
+    "toEvent": "android",
+    "relationship": "caused",
+    "confidence": 0.88,
+    "evidence": "Android's original development language was Java — Android apps ran on the Dalvik JVM (later ART). Google chose Java to leverage the massive Java developer community. No Java → Android would have needed a different language.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — mobile"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"caused\" overstated the link: the source shows an enabling dependency, not a direct cause. Replaced by java--enabled-->android.",
+    "replacedBy": "java--enabled-->android"
+  },
+  {
+    "id": "java--caused-->kotlin",
+    "fromEvent": "java",
+    "toEvent": "kotlin",
+    "relationship": "caused",
+    "confidence": 0.88,
+    "evidence": "Kotlin is a JVM language — it compiles to the same bytecode as Java and interoperates with Java libraries. No Java/JVM → no Kotlin. Kotlin exists to improve Java, not replace the JVM.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — mobile"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"caused\" overstated the link: the source shows an enabling dependency, not a direct cause. Replaced by java--enabled-->kotlin.",
+    "replacedBy": "java--enabled-->kotlin"
+  },
+  {
+    "id": "kotlin--caused-->jetpack_compose",
+    "fromEvent": "kotlin",
+    "toEvent": "jetpack_compose",
+    "relationship": "caused",
+    "confidence": 0.95,
+    "evidence": "Jetpack Compose is written in Kotlin and requires Kotlin — composable functions use Kotlin's language features (coroutines, DSL builders, extension functions). No Kotlin → no Compose.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — mobile"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"caused\" overstated the link: the source shows an enabling dependency, not a direct cause. Replaced by kotlin--enabled-->jetpack_compose.",
+    "replacedBy": "kotlin--enabled-->jetpack_compose"
   }
 ]

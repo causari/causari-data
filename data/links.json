@@ -37,71 +37,18 @@
     "scope": "world"
   },
   {
-    "id": "alex--enabled-->printing",
-    "fromEvent": "alex",
-    "toEvent": "printing",
-    "relationship": "enabled",
-    "confidence": 0.8,
-    "evidence": "The library tradition of preserving and copying texts established the cultural infrastructure that the printing press would later automate at scale.",
-    "sources": [
-      {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline"
-      }
-    ],
-    "contributedBy": "system",
-    "validated": true,
-    "scope": "world"
-  },
-  {
-    "id": "printing--caused-->rena",
+    "id": "printing--accelerated-->rena",
     "fromEvent": "printing",
     "toEvent": "rena",
-    "relationship": "caused",
-    "confidence": 0.92,
-    "evidence": "Mechanical reproduction broke clerical knowledge monopoly within a single generation. Cheap books → wider literacy → demand for classical texts → Renaissance.",
+    "relationship": "accelerated",
+    "confidence": 0.64,
+    "evidence": "The Renaissance began in 14th-century Italy before Gutenberg's press, and printing spread across Europe after c. 1440, accelerating wider access to classical and vernacular texts.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline"
-      }
-    ],
-    "contributedBy": "system",
-    "validated": true,
-    "scope": "world"
-  },
-  {
-    "id": "rena--enabled-->indus",
-    "fromEvent": "rena",
-    "toEvent": "indus",
-    "relationship": "enabled",
-    "confidence": 0.8,
-    "evidence": "Renaissance scientific method (empirical observation, mathematical modeling) provided the epistemological substrate for systematic engineering.",
-    "sources": [
-      {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline"
-      }
-    ],
-    "contributedBy": "system",
-    "validated": true,
-    "scope": "world"
-  },
-  {
-    "id": "indus--enabled-->darwin_ev",
-    "fromEvent": "indus",
-    "toEvent": "darwin_ev",
-    "relationship": "enabled",
-    "confidence": 0.8,
-    "evidence": "Industrial wealth funded scientific expeditions (HMS Beagle); industrial-era geology established deep time, the prerequisite for evolutionary thinking.",
-    "sources": [
-      {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline"
+        "type": "wikipedia",
+        "reliability": 0.85,
+        "citation": "Wikipedia, Renaissance: \"Renaissance authors […] combined with the introduction of the printing press, this allowed many more people access to books\"",
+        "url": "https://en.wikipedia.org/wiki/Renaissance"
       }
     ],
     "contributedBy": "system",
@@ -204,13 +151,14 @@
     "fromEvent": "web",
     "toEvent": "iphone",
     "relationship": "enabled",
-    "confidence": 0.8,
-    "evidence": "A mobile device only makes sense if there is a content layer to consume. The web at scale (2007) created the demand for ubiquitous mobile access.",
+    "confidence": 0.75,
+    "evidence": "Apple introduced the first iPhone in 2007 as three products in one, and one of them was an Internet communications device with desktop-class web browsing.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Apple Newsroom, 9 January 2007, Apple Reinvents the Phone with iPhone: \"Apple® today introduced iPhone […] a breakthrough Internet communications device with desktop-class email, web browsing, searching and maps\"",
+        "url": "https://www.apple.com/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone/"
       }
     ],
     "contributedBy": "system",
@@ -272,24 +220,6 @@
     "scope": "world"
   },
   {
-    "id": "dna_disc--enabled-->transformer",
-    "fromEvent": "dna_disc",
-    "toEvent": "transformer",
-    "relationship": "enabled",
-    "confidence": 0.7,
-    "evidence": "Neural networks were inspired by biological neurons; the explicit \"neural network\" framing depends on understanding biological information processing.",
-    "sources": [
-      {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline"
-      }
-    ],
-    "contributedBy": "system",
-    "validated": true,
-    "scope": "world"
-  },
-  {
     "id": "iphone--enabled-->transformer",
     "fromEvent": "iphone",
     "toEvent": "transformer",
@@ -308,17 +238,18 @@
     "scope": "world"
   },
   {
-    "id": "transformer--caused-->ai",
+    "id": "transformer--enabled-->ai",
     "fromEvent": "transformer",
     "toEvent": "ai",
-    "relationship": "caused",
-    "confidence": 0.95,
-    "evidence": "Transformer architecture is the direct technical substrate of GPT, Claude, Gemini. Without 2017's \"Attention Is All You Need\", current LLMs do not exist.",
+    "relationship": "enabled",
+    "confidence": 0.78,
+    "evidence": "The Transformer architecture, proposed in 2017, was later widely adopted for training the large language models behind today's AI systems.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline"
+        "type": "wikipedia",
+        "reliability": 0.85,
+        "citation": "Wikipedia, Transformer (deep learning): \"Later variations have been widely adopted for training large language models (LLMs) on large (language) datasets\"",
+        "url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning)"
       }
     ],
     "contributedBy": "system",
@@ -344,17 +275,18 @@
     "scope": "world"
   },
   {
-    "id": "printing--enabled-->indus",
+    "id": "printing--accelerated-->indus",
     "fromEvent": "printing",
     "toEvent": "indus",
-    "relationship": "enabled",
-    "confidence": 0.8,
-    "evidence": "Technical manuals, patents, and scientific journals — all printing-press artifacts — were the knowledge distribution layer of the industrial revolution.",
+    "relationship": "accelerated",
+    "confidence": 0.55,
+    "evidence": "Printed encyclopaedias, the papers of learned societies and, from the 1790s, trade periodicals spread technical methods during the Industrial Revolution.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline"
+        "type": "wikipedia",
+        "reliability": 0.85,
+        "citation": "Wikipedia, Industrial Revolution: \"Technical encyclopaedias disseminated methods. […] Periodicals on manufacturing and patents emerged in the 1790s\"",
+        "url": "https://en.wikipedia.org/wiki/Industrial_Revolution"
       }
     ],
     "contributedBy": "system",
@@ -564,13 +496,14 @@
     "fromEvent": "turing_m",
     "toEvent": "mcculloch_pitts",
     "relationship": "enabled",
-    "confidence": 0.8,
-    "evidence": "Turing's computability framework provided the formal substrate for McCulloch & Pitts to ask whether neurons themselves could be Turing-complete.",
+    "confidence": 0.82,
+    "evidence": "In 1943 Warren McCulloch and Walter Pitts became the first to suggest that something like Turing's 1936 machine could model the mind, using networks of idealized neurons.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline"
+        "type": "academic",
+        "reliability": 0.95,
+        "citation": "Stanford Encyclopedia of Philosophy, The Computational Theory of Mind: \"Warren McCulloch and Walter Pitts (1943) first suggested that something resembling the Turing machine might provide a good model for the mind.\"",
+        "url": "https://plato.stanford.edu/entries/computational-mind/"
       }
     ],
     "contributedBy": "system",
@@ -578,35 +511,18 @@
     "scope": "world"
   },
   {
-    "id": "mcculloch_pitts--enabled-->dartmouth_conf",
+    "id": "mcculloch_pitts--inspired-->dartmouth_conf",
     "fromEvent": "mcculloch_pitts",
     "toEvent": "dartmouth_conf",
-    "relationship": "enabled",
-    "confidence": 0.8,
-    "evidence": "A formal model of the neuron made artificial intelligence credible as a research programme — Dartmouth could only happen after the foundational mathematics existed.",
+    "relationship": "inspired",
+    "confidence": 0.6,
+    "evidence": "The 1955 proposal for the Dartmouth workshop listed neuron nets among its topics and pointed to earlier work on them by Pitts and McCulloch, among others.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline"
-      }
-    ],
-    "contributedBy": "system",
-    "validated": true,
-    "scope": "world"
-  },
-  {
-    "id": "dartmouth_conf--enabled-->perceptron",
-    "fromEvent": "dartmouth_conf",
-    "toEvent": "perceptron",
-    "relationship": "enabled",
-    "confidence": 0.8,
-    "evidence": "The Dartmouth workshop established the AI research community; Rosenblatt built the perceptron two years later inside that emerging field.",
-    "sources": [
-      {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline"
+        "type": "primary",
+        "reliability": 0.95,
+        "citation": "McCarthy, Minsky, Rochester and Shannon, 31 August 1955, Dartmouth proposal, topic 3: Neuron Nets: \"Considerable theoretical and experimental work has been done on this problem by […] Pitts and McCulloch\"",
+        "url": "https://www-formal.stanford.edu/jmc/history/dartmouth/dartmouth.html"
       }
     ],
     "contributedBy": "system",
@@ -619,30 +535,13 @@
     "toEvent": "ai_winter_1",
     "relationship": "caused",
     "confidence": 0.85,
-    "evidence": "Minsky & Papert's 1969 \"Perceptrons\" book proved the single-layer perceptron could not learn XOR — combined with public overhype, this triggered the funding collapse that became the first AI winter.",
+    "evidence": "Minsky and Papert's 1969 book Perceptrons emphasized the limits of single-layer perceptrons, contributing to the decline of neural network research and funding ahead of the first AI winter.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline"
-      }
-    ],
-    "contributedBy": "system",
-    "validated": true,
-    "scope": "world"
-  },
-  {
-    "id": "ai_winter_1--enabled-->backprop",
-    "fromEvent": "ai_winter_1",
-    "toEvent": "backprop",
-    "relationship": "enabled",
-    "confidence": 0.8,
-    "evidence": "The winter forced researchers to address connectionism's core flaw: how to train deeper networks. Rumelhart-Hinton-Williams' 1986 backprop paper was the answer the field had been waiting 12 years to publish.",
-    "sources": [
-      {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline"
+        "type": "wikipedia",
+        "reliability": 0.85,
+        "citation": "Wikipedia, AI winter: \"Mainstream research into perceptrons ended partially because the 1969 book Perceptrons […] emphasized the limits of what perceptrons could do.\"",
+        "url": "https://en.wikipedia.org/wiki/AI_winter"
       }
     ],
     "contributedBy": "system",
@@ -692,31 +591,14 @@
     "fromEvent": "alexnet",
     "toEvent": "alphago",
     "relationship": "enabled",
-    "confidence": 0.8,
-    "evidence": "AlexNet validated deep CNNs as state-of-the-art perception; AlphaGo's policy and value networks reused the same architecture family to score Go board positions.",
+    "confidence": 0.75,
+    "evidence": "AlphaGo's 2016 paper points to the success of deep convolutional networks in image classification, citing AlexNet, and uses a similar architecture to read the Go board.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline"
-      }
-    ],
-    "contributedBy": "system",
-    "validated": true,
-    "scope": "world"
-  },
-  {
-    "id": "alexnet--enabled-->transformer",
-    "fromEvent": "alexnet",
-    "toEvent": "transformer",
-    "relationship": "enabled",
-    "confidence": 0.8,
-    "evidence": "AlexNet established that scale + GPU compute + deep architectures beat hand-designed features. The transformer paper assumed that lesson and went bigger on attention rather than convolution.",
-    "sources": [
-      {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline"
+        "type": "academic",
+        "reliability": 0.95,
+        "citation": "Silver et al., Nature, 2016, Mastering the game of Go with deep neural networks and tree search: \"deep convolutional neural networks have achieved unprecedented performance in visual domains […] We employ a similar architecture for the game of Go.\"",
+        "url": "https://storage.googleapis.com/deepmind-media/alphago/AlphaGoNaturePaper.pdf"
       }
     ],
     "contributedBy": "system",
@@ -800,17 +682,18 @@
     "scope": "world"
   },
   {
-    "id": "chatgpt--caused-->ai",
+    "id": "chatgpt--accelerated-->ai",
     "fromEvent": "chatgpt",
     "toEvent": "ai",
-    "relationship": "caused",
-    "confidence": 0.92,
-    "evidence": "ChatGPT was the inflection point where generative AI crossed from research demo to mass deployment. The \"AI Era\" node represents the world post-November 2022.",
+    "relationship": "accelerated",
+    "confidence": 0.64,
+    "evidence": "ChatGPT popularized generative AI after its November 2022 launch and accelerated the modern AI boom, driving rapid investment and widespread public adoption.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline"
+        "type": "wikipedia",
+        "reliability": 0.85,
+        "citation": "Wikipedia, ChatGPT: \"ChatGPT popularized the use of generative AI and accelerated the AI boom, a period marked by rapid investment and public attention toward AI.\"",
+        "url": "https://en.wikipedia.org/wiki/ChatGPT"
       }
     ],
     "contributedBy": "system",
@@ -985,12 +868,13 @@
     "toEvent": "moores_law",
     "relationship": "caused",
     "confidence": 0.92,
-    "evidence": "Moore observed the doubling trend specifically in integrated circuit transistor counts. The IC is the object of the law.",
+    "evidence": "In 1965 Gordon Moore plotted the number of components per integrated circuit from 1959 to 1964 and projected that it would keep doubling. That projection became Moore's law.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — computing"
+        "type": "academic",
+        "reliability": 0.95,
+        "citation": "Computer History Museum, Moore's Law Predicts the Future of Integrated Circuits: \"drew a line through five points representing the number of components per integrated circuit for minimum cost per component\"",
+        "url": "https://www.computerhistory.org/siliconengine/moores-law-predicts-the-future-of-integrated-circuits/"
       }
     ],
     "contributedBy": "system",
@@ -1180,17 +1064,18 @@
     "scope": "world"
   },
   {
-    "id": "javascript--caused-->nodejs",
+    "id": "javascript--enabled-->nodejs",
     "fromEvent": "javascript",
     "toEvent": "nodejs",
-    "relationship": "caused",
-    "confidence": 0.95,
-    "evidence": "Node.js is V8 (Chrome's JavaScript engine) on the server. No JavaScript → no Node.js.",
+    "relationship": "enabled",
+    "confidence": 0.82,
+    "evidence": "Node.js is an open-source, cross-platform JavaScript runtime environment that lets developers run JavaScript for servers, command-line tools, and scripts.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — computing"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Node.js, Official Website: \"Node.js® is a free, open-source, cross-platform JavaScript runtime environment that lets developers create servers, web apps, command line tools and scripts.\"",
+        "url": "https://nodejs.org/en"
       }
     ],
     "contributedBy": "system",
@@ -1198,17 +1083,18 @@
     "scope": "world"
   },
   {
-    "id": "javascript--caused-->typescript",
+    "id": "javascript--enabled-->typescript",
     "fromEvent": "javascript",
     "toEvent": "typescript",
-    "relationship": "caused",
-    "confidence": 0.95,
-    "evidence": "TypeScript is a strict syntactical superset of JavaScript. It exists only because JavaScript needed types at scale.",
+    "relationship": "enabled",
+    "confidence": 0.82,
+    "evidence": "TypeScript is a strongly typed programming language that builds on JavaScript to add static types and tooling at scale.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — computing"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "TypeScript, Official Website: \"TypeScript is a strongly typed programming language that builds on JavaScript, giving you better tooling at any scale.\"",
+        "url": "https://www.typescriptlang.org/"
       }
     ],
     "contributedBy": "system",
@@ -1418,13 +1304,14 @@
     "fromEvent": "web",
     "toEvent": "rest_api",
     "relationship": "enabled",
-    "confidence": 0.8,
-    "evidence": "REST was designed around HTTP semantics (GET, POST, PUT, DELETE). It's a web-native architectural style.",
+    "confidence": 0.82,
+    "evidence": "Roy Fielding described REST in his 2000 dissertation as the architectural style behind the Web, optimized for the Web's common case of moving large-grain hypermedia.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — computing"
+        "type": "academic",
+        "reliability": 0.95,
+        "citation": "Roy Fielding, 2000, Architectural Styles and the Design of Network-based Software Architectures, chapter 5: \"The REST interface is designed to be efficient for large-grain hypermedia data transfer, optimizing for the common case of the Web\"",
+        "url": "https://ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm"
       }
     ],
     "contributedBy": "system",
@@ -1531,9 +1418,10 @@
     "evidence": "Torvalds built Git specifically to manage the Linux kernel source after the BitKeeper license was revoked. Linux's scale requirements shaped Git's design.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — computing"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Pro Git, A Short History of Git: \"This prompted the Linux development community (and in particular Linus Torvalds, the creator of Linux) to develop their own tool\"",
+        "url": "https://git-scm.com/book/en/v2/Getting-Started-A-Short-History-of-Git"
       }
     ],
     "contributedBy": "system",
@@ -1541,17 +1429,18 @@
     "scope": "world"
   },
   {
-    "id": "git--caused-->github",
+    "id": "git--enabled-->github",
     "fromEvent": "git",
     "toEvent": "github",
-    "relationship": "caused",
-    "confidence": 0.95,
-    "evidence": "GitHub is a hosted Git service. No Git → no GitHub. GitHub added the social and PR workflow layer on top.",
+    "relationship": "enabled",
+    "confidence": 0.82,
+    "evidence": "GitHub is built on Git, hosting Git repositories in the cloud and adding planning and collaboration tools on top.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — computing"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "GitHub Docs, What is GitHub?: \"GitHub builds on Git by hosting your Git projects, called repositories, in the cloud, as well as adding planning and collaboration tools\"",
+        "url": "https://docs.github.com/en/get-started/start-your-journey/what-is-github"
       }
     ],
     "contributedBy": "system",
@@ -1578,35 +1467,18 @@
     "targetFacet": "ecosystem"
   },
   {
-    "id": "aws--enabled-->docker",
-    "fromEvent": "aws",
-    "toEvent": "docker",
-    "relationship": "enabled",
-    "confidence": 0.8,
-    "evidence": "Cloud made disposable infrastructure normal. Docker made the deployment unit portable. Together they created the container-in-the-cloud paradigm.",
-    "sources": [
-      {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — computing"
-      }
-    ],
-    "contributedBy": "system",
-    "validated": true,
-    "scope": "world"
-  },
-  {
-    "id": "docker--caused-->kubernetes",
+    "id": "docker--enabled-->kubernetes",
     "fromEvent": "docker",
     "toEvent": "kubernetes",
-    "relationship": "caused",
-    "confidence": 0.9,
-    "evidence": "Kubernetes orchestrates Docker containers (and OCI containers). Docker created the packaging format; K8s automated running them at scale.",
+    "relationship": "enabled",
+    "confidence": 0.82,
+    "evidence": "Docker popularized a lightweight container runtime and a simple way to package applications, which created the need for an orchestrator across many machines. Kubernetes co-founder Brendan Burns wrote that Kubernetes would not exist without that shift.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — computing"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Brendan Burns, Kubernetes Blog, 20 July 2018, The History of Kubernetes & the Community Behind It: \"Were it not for Docker's shifting of the cloud developer's perspective, Kubernetes simply would not exist.\"",
+        "url": "https://kubernetes.io/blog/2018/07/20/the-history-of-kubernetes-the-community-behind-it/"
       }
     ],
     "contributedBy": "system",
@@ -1638,42 +1510,6 @@
     "relationship": "accelerated",
     "confidence": 0.65,
     "evidence": "K8s popularized declarative infrastructure. Terraform extended the same principle to cloud resources beyond containers.",
-    "sources": [
-      {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — computing"
-      }
-    ],
-    "contributedBy": "system",
-    "validated": true,
-    "scope": "world"
-  },
-  {
-    "id": "agile_manifesto--enabled-->docker",
-    "fromEvent": "agile_manifesto",
-    "toEvent": "docker",
-    "relationship": "enabled",
-    "confidence": 0.6,
-    "evidence": "Agile demanded frequent, reliable deployments. Docker made \"deploy often\" technically feasible by solving environment consistency.",
-    "sources": [
-      {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — computing"
-      }
-    ],
-    "contributedBy": "system",
-    "validated": true,
-    "scope": "world"
-  },
-  {
-    "id": "agile_manifesto--enabled-->git",
-    "fromEvent": "agile_manifesto",
-    "toEvent": "git",
-    "relationship": "enabled",
-    "confidence": 0.6,
-    "evidence": "Agile's emphasis on collaboration and frequent integration drove demand for better version control. Git's branching model fits agile workflows perfectly.",
     "sources": [
       {
         "type": "demo-seed",
@@ -1924,18 +1760,20 @@
     "fromEvent": "nodejs",
     "toEvent": "reactjs",
     "relationship": "enabled",
-    "confidence": 0.8,
-    "evidence": "React's toolchain (webpack, babel, create-react-app) runs on Node.js. npm is the distribution mechanism for React and its ecosystem.",
+    "confidence": 0.65,
+    "evidence": "Create React App, the starter kit React's team introduced in 2016, installs through npm and needs Node.js to run.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — computing"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Dan Abramov, React Blog, 22 July 2016, Create Apps with No Configuration: \"Create React App is a new officially supported way to create single-page React applications. […] Node.js 4.x or higher is required.\"",
+        "url": "https://legacy.reactjs.org/blog/2016/07/22/create-apps-with-no-configuration.html"
       }
     ],
     "contributedBy": "system",
     "validated": true,
-    "scope": "world"
+    "scope": "world",
+    "targetFacet": "ecosystem"
   },
   {
     "id": "reactjs--accelerated-->graphql",
@@ -1956,17 +1794,18 @@
     "scope": "world"
   },
   {
-    "id": "golang--caused-->docker",
+    "id": "golang--enabled-->docker",
     "fromEvent": "golang",
     "toEvent": "docker",
-    "relationship": "caused",
-    "confidence": 0.85,
-    "evidence": "Docker is written in Go. Go's static binaries and Linux syscall access made it ideal for container runtime development.",
+    "relationship": "enabled",
+    "confidence": 0.75,
+    "evidence": "Docker is written in Go; creator Solomon Hykes cited Go's standard library, concurrency primitives, and ease of deployment as key factors in its success.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — computing"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "The Go Blog, Four years of Go: \"To put it simply, if Docker had not been written in Go, it would not have been as successful.\"",
+        "url": "https://go.dev/blog/4years"
       }
     ],
     "contributedBy": "system",
@@ -1974,17 +1813,18 @@
     "scope": "world"
   },
   {
-    "id": "golang--caused-->kubernetes",
+    "id": "golang--enabled-->kubernetes",
     "fromEvent": "golang",
     "toEvent": "kubernetes",
-    "relationship": "caused",
-    "confidence": 0.85,
-    "evidence": "Kubernetes is written in Go. Google chose Go for K8s because of its concurrency model and deployment simplicity.",
+    "relationship": "enabled",
+    "confidence": 0.72,
+    "evidence": "Kubernetes is written in Go, alongside core cloud-native infrastructure projects such as Docker, etcd, and Terraform.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — computing"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "The Go Blog, Ten Years of Go: \"Every major cloud provider today uses core cloud infrastructure written in Go, such as Docker, Etcd, Istio, Kubernetes, Prometheus, and Terraform\"",
+        "url": "https://go.dev/blog/10years"
       }
     ],
     "contributedBy": "system",
@@ -1992,17 +1832,18 @@
     "scope": "world"
   },
   {
-    "id": "golang--caused-->terraform",
+    "id": "golang--enabled-->terraform",
     "fromEvent": "golang",
     "toEvent": "terraform",
-    "relationship": "caused",
-    "confidence": 0.85,
-    "evidence": "Terraform is written in Go. HashiCorp adopted Go for all its infrastructure tools (Consul, Vault, Nomad) for the same static-binary advantages.",
+    "relationship": "enabled",
+    "confidence": 0.72,
+    "evidence": "Terraform is written in Go, part of the wave of cloud infrastructure tools built with the language.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — computing"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "The Go Blog, Ten Years of Go: \"Every major cloud provider today uses core cloud infrastructure written in Go, such as Docker, Etcd, Istio, Kubernetes, Prometheus, and Terraform\"",
+        "url": "https://go.dev/blog/10years"
       }
     ],
     "contributedBy": "system",
@@ -2050,13 +1891,14 @@
     "fromEvent": "aws",
     "toEvent": "ai",
     "relationship": "enabled",
-    "confidence": 0.8,
-    "evidence": "Cloud computing provides the elastic GPU clusters needed for LLM training and inference. No cloud → AI stays in university labs.",
+    "confidence": 0.75,
+    "evidence": "AI labs train and deploy foundation models on cloud platforms. In 2023 Anthropic made AWS its primary cloud provider for that work.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — computing"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Anthropic, 25 September 2023, Expanding access to safer AI with Amazon: \"AWS will become Anthropic's primary cloud provider […] providing our team with access to leading compute infrastructure […] for model training and deployment.\"",
+        "url": "https://www.anthropic.com/news/anthropic-amazon"
       }
     ],
     "contributedBy": "system",
@@ -2080,25 +1922,6 @@
     "contributedBy": "system",
     "validated": true,
     "scope": "world"
-  },
-  {
-    "id": "imagenet--enabled-->aws",
-    "fromEvent": "imagenet",
-    "toEvent": "aws",
-    "relationship": "enabled",
-    "confidence": 0.5,
-    "evidence": "Large-scale datasets like ImageNet required cloud storage and compute for distribution and training. The data-hungry ML era drove cloud GPU demand.",
-    "sources": [
-      {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — computing"
-      }
-    ],
-    "contributedBy": "system",
-    "validated": true,
-    "scope": "world",
-    "targetFacet": "adoption"
   },
   {
     "id": "gnu_project--enabled-->agile_manifesto",
@@ -2161,42 +1984,6 @@
     "relationship": "accelerated",
     "confidence": 0.7,
     "evidence": "TypeScript + React became the dominant frontend stack. Type-safe props, hooks, and component APIs caught bugs earlier and improved DX.",
-    "sources": [
-      {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — computing"
-      }
-    ],
-    "contributedBy": "system",
-    "validated": true,
-    "scope": "world"
-  },
-  {
-    "id": "rest_api--enabled-->mcp_protocol",
-    "fromEvent": "rest_api",
-    "toEvent": "mcp_protocol",
-    "relationship": "enabled",
-    "confidence": 0.6,
-    "evidence": "MCP borrows REST-like resource/tool patterns and applies them to AI agent-tool communication. The resource-oriented thinking came from REST.",
-    "sources": [
-      {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — computing"
-      }
-    ],
-    "contributedBy": "system",
-    "validated": true,
-    "scope": "world"
-  },
-  {
-    "id": "chatgpt--enabled-->mcp_protocol",
-    "fromEvent": "chatgpt",
-    "toEvent": "mcp_protocol",
-    "relationship": "enabled",
-    "confidence": 0.75,
-    "evidence": "The explosion of AI agents after ChatGPT created demand for a standard protocol connecting agents to tools. MCP fills the same role HTTP filled for the web.",
     "sources": [
       {
         "type": "demo-seed",
@@ -2614,17 +2401,18 @@
     "scope": "world"
   },
   {
-    "id": "golang--caused-->esbuild",
+    "id": "golang--enabled-->esbuild",
     "fromEvent": "golang",
     "toEvent": "esbuild",
-    "relationship": "caused",
-    "confidence": 0.88,
-    "evidence": "esbuild is written in Go. Its speed advantage comes entirely from Go's parallel processing and native compilation — JS tooling written in JS can't match it.",
+    "relationship": "enabled",
+    "confidence": 0.82,
+    "evidence": "esbuild is written in Go and compiles to native code, leveraging Go's native execution and parallelism for fast JavaScript bundling.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — web ecosystem"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "esbuild, FAQ: \"Why is esbuild fast? Several reasons: It's written in Go and compiles to native code.\"",
+        "url": "https://esbuild.github.io/faq/"
       }
     ],
     "contributedBy": "system",
@@ -2709,12 +2497,13 @@
     "toEvent": "angular2",
     "relationship": "caused",
     "confidence": 0.88,
-    "evidence": "Angular 2 is a complete rewrite of AngularJS. The causal link is the brand + team continuity. AngularJS's success justified Google investing in the rewrite.",
+    "evidence": "Google's AngularJS team designed Angular (v2+) as a ground-up, component-based rewrite of AngularJS.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — web ecosystem"
+        "type": "wikipedia",
+        "reliability": 0.85,
+        "citation": "Wikipedia, Angular (web framework): \"Angular is a complete rewrite from the same team that built AngularJS.\"",
+        "url": "https://en.wikipedia.org/wiki/Angular_(web_framework)"
       }
     ],
     "contributedBy": "system",
@@ -3100,22 +2889,24 @@
     "scope": "world"
   },
   {
-    "id": "rust_1_0--enabled-->webassembly",
+    "id": "rust_1_0--accelerated-->webassembly",
     "fromEvent": "rust_1_0",
     "toEvent": "webassembly",
-    "relationship": "enabled",
-    "confidence": 0.82,
-    "evidence": "Rust is the dominant WASM compilation target — wasm-pack, wasm-bindgen make Rust→WASM ergonomic. WASM's systems-programming use cases overwhelmingly use Rust.",
+    "relationship": "accelerated",
+    "confidence": 0.6,
+    "evidence": "In 2018 Mozilla introduced wasm-pack, a tool that packages Rust code as WebAssembly modules that JavaScript developers can install from npm.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — web ecosystem"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Mozilla Hacks, April 2018, Hello wasm-pack!: \"wasm-pack is a tool for assembling and packaging Rust crates that target WebAssembly. These packages can be published to the npm Registry\"",
+        "url": "https://hacks.mozilla.org/2018/04/hello-wasm-pack/"
       }
     ],
     "contributedBy": "system",
     "validated": true,
-    "scope": "world"
+    "scope": "world",
+    "targetFacet": "ecosystem"
   },
   {
     "id": "nodejs--caused-->electron",
@@ -3141,12 +2932,13 @@
     "toEvent": "electron",
     "relationship": "caused",
     "confidence": 0.92,
-    "evidence": "GitHub created Electron to build the GitHub Desktop app and the Atom editor. The company that built Electron is GitHub. Direct organizational causation.",
+    "evidence": "GitHub originally built Electron (as Atom Shell) as the cross-platform application shell for its Atom text editor before spinning it out for general desktop apps.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — web ecosystem"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Electron Blog, Atom Shell is now Electron: \"Electron is the cross-platform application shell we originally built for the Atom editor to handle the Chromium/Node.js event loop integration and native APIs.\"",
+        "url": "https://www.electronjs.org/blog/electron"
       }
     ],
     "contributedBy": "system",
@@ -3154,17 +2946,18 @@
     "scope": "world"
   },
   {
-    "id": "electron--caused-->vscode",
+    "id": "electron--enabled-->vscode",
     "fromEvent": "electron",
     "toEvent": "vscode",
-    "relationship": "caused",
-    "confidence": 0.95,
-    "evidence": "VS Code is built on Electron. Microsoft chose Electron specifically to enable a cross-platform editor written in TypeScript/JavaScript.",
+    "relationship": "enabled",
+    "confidence": 0.78,
+    "evidence": "Microsoft's Visual Studio Code desktop editor is built on the Electron framework, which combines Chromium and Node.js for cross-platform desktop applications.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — web ecosystem"
+        "type": "wikipedia",
+        "reliability": 0.85,
+        "citation": "Wikipedia, Electron (software framework): \"Desktop applications built with Electron include Atom […] and Visual Studio Code.\"",
+        "url": "https://en.wikipedia.org/wiki/Electron_(software_framework)"
       }
     ],
     "contributedBy": "system",
@@ -3480,17 +3273,18 @@
     "scope": "world"
   },
   {
-    "id": "javascript--caused-->jquery",
+    "id": "javascript--enabled-->jquery",
     "fromEvent": "javascript",
     "toEvent": "jquery",
-    "relationship": "caused",
-    "confidence": 0.95,
-    "evidence": "jQuery is a JavaScript library — it requires JavaScript to exist. jQuery extended JS with cross-browser abstractions that the language itself lacked in 2006.",
+    "relationship": "enabled",
+    "confidence": 0.82,
+    "evidence": "jQuery is a lightweight, cross-browser JavaScript library built to simplify DOM manipulation, event handling, and Ajax in JavaScript.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — web ecosystem"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "jQuery, Official Website: \"jQuery is a fast, small, and feature-rich JavaScript library.\"",
+        "url": "https://jquery.com/"
       }
     ],
     "contributedBy": "system",
@@ -3516,17 +3310,18 @@
     "scope": "world"
   },
   {
-    "id": "javascript--caused-->webpack",
+    "id": "javascript--enabled-->webpack",
     "fromEvent": "javascript",
     "toEvent": "webpack",
-    "relationship": "caused",
-    "confidence": 0.9,
-    "evidence": "Webpack solves a JavaScript problem: how to use CommonJS/ES modules in a browser that doesn't support them. JS modules → module bundler demand.",
+    "relationship": "enabled",
+    "confidence": 0.82,
+    "evidence": "webpack is a static module bundler for modern JavaScript applications that builds a dependency graph and bundles modules into static assets.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — web ecosystem"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "webpack Documentation, Concepts: \"At its core, webpack is a static module bundler for modern JavaScript applications.\"",
+        "url": "https://webpack.js.org/concepts/"
       }
     ],
     "contributedBy": "system",
@@ -3534,17 +3329,18 @@
     "scope": "world"
   },
   {
-    "id": "javascript--caused-->babel",
+    "id": "javascript--enabled-->babel",
     "fromEvent": "javascript",
     "toEvent": "babel",
-    "relationship": "caused",
-    "confidence": 0.95,
-    "evidence": "Babel exists to compile newer JavaScript to older JavaScript. Without JavaScript itself, there is no Babel.",
+    "relationship": "enabled",
+    "confidence": 0.82,
+    "evidence": "Babel is a JavaScript compiler toolchain primarily used to convert ECMAScript 2015+ code into backwards-compatible JavaScript for current and older environments.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — web ecosystem"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Babel Documentation, What is Babel?: \"Babel is a toolchain that is mainly used to convert ECMAScript 2015+ code into a backwards compatible version of JavaScript\"",
+        "url": "https://babeljs.io/docs/"
       }
     ],
     "contributedBy": "system",
@@ -3552,17 +3348,18 @@
     "scope": "world"
   },
   {
-    "id": "http2--caused-->grpc",
+    "id": "http2--enabled-->grpc",
     "fromEvent": "http2",
     "toEvent": "grpc",
-    "relationship": "caused",
-    "confidence": 0.92,
-    "evidence": "gRPC is built on HTTP/2 — it uses HTTP/2 multiplexing, flow control, and header compression. HTTP/2 is the transport layer gRPC requires.",
+    "relationship": "enabled",
+    "confidence": 0.82,
+    "evidence": "gRPC is built over HTTP/2, following HTTP semantics while supporting full-duplex streaming.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — web ecosystem"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "gRPC Docs, FAQ: \"gRPC largely follows HTTP semantics over HTTP/2 but we explicitly allow for full-duplex streaming.\"",
+        "url": "https://grpc.io/docs/what-is-grpc/faq/"
       }
     ],
     "contributedBy": "system",
@@ -3593,12 +3390,13 @@
     "toEvent": "nginx",
     "relationship": "caused",
     "confidence": 0.92,
-    "evidence": "Nginx was created specifically to solve Apache's C10K problem. Igor Sysoev observed Apache's process-per-connection model collapse under load and built an event-driven alternative.",
+    "evidence": "Igor Sysoev created Nginx to address the C10K concurrency problem with an event-based architecture rather than Apache's style of spawning processes or threads per request.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — cloud & devops"
+        "type": "primary",
+        "reliability": 0.95,
+        "citation": "The Architecture of Open Source Applications, nginx: \"nginx is event-based, so it does not follow Apache's style of spawning new processes or threads for each web page request.\"",
+        "url": "https://aosabook.org/en/v2/nginx.html"
       }
     ],
     "contributedBy": "system",
@@ -3828,12 +3626,13 @@
     "toEvent": "github_actions",
     "relationship": "caused",
     "confidence": 0.92,
-    "evidence": "GitHub Actions is CI/CD built into GitHub — not a separate product but a platform feature. GitHub's market position (100M+ developers) made integrated CI the logical next product step.",
+    "evidence": "GitHub created GitHub Actions as a built-in workflow and CI/CD platform triggered by events inside GitHub repositories.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — cloud & devops"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "The GitHub Blog, GitHub Actions now supports CI/CD: \"GitHub Actions is an API for cause and effect on GitHub: orchestrate any workflow, based on any event, while GitHub manages the execution\"",
+        "url": "https://blog.github.com/news-insights/product-news/github-actions-now-supports-ci-cd/"
       }
     ],
     "contributedBy": "system",
@@ -3895,17 +3694,18 @@
     "scope": "world"
   },
   {
-    "id": "git--caused-->argocd",
+    "id": "git--enabled-->argocd",
     "fromEvent": "git",
     "toEvent": "argocd",
-    "relationship": "caused",
-    "confidence": 0.88,
-    "evidence": "ArgoCD's core concept — Git is the source of truth for cluster state — directly derives from Git's design. No Git branching/merging model → no GitOps concept.",
+    "relationship": "enabled",
+    "confidence": 0.82,
+    "evidence": "Argo CD implements the GitOps pattern by using Git repositories as the source of truth for defining desired application state.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — cloud & devops"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Argo CD Documentation, Overview: \"Argo CD follows the GitOps pattern of using Git repositories as the source of truth for defining the desired application state.\"",
+        "url": "https://argo-cd.readthedocs.io/en/stable/"
       }
     ],
     "contributedBy": "system",
@@ -3913,17 +3713,18 @@
     "scope": "world"
   },
   {
-    "id": "kubernetes--caused-->argocd",
+    "id": "kubernetes--enabled-->argocd",
     "fromEvent": "kubernetes",
     "toEvent": "argocd",
-    "relationship": "caused",
-    "confidence": 0.92,
-    "evidence": "ArgoCD is a Kubernetes-native tool — it runs as controllers inside a Kubernetes cluster and manages Kubernetes resources. No Kubernetes → no ArgoCD.",
+    "relationship": "enabled",
+    "confidence": 0.82,
+    "evidence": "Argo CD is a declarative, GitOps continuous delivery tool built for deploying and managing applications on Kubernetes.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — cloud & devops"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Argo CD Documentation, Overview: \"Argo CD is a declarative, GitOps continuous delivery tool for Kubernetes.\"",
+        "url": "https://argo-cd.readthedocs.io/en/stable/"
       }
     ],
     "contributedBy": "system",
@@ -3931,17 +3732,18 @@
     "scope": "world"
   },
   {
-    "id": "kubernetes--caused-->helm",
+    "id": "kubernetes--enabled-->helm",
     "fromEvent": "kubernetes",
     "toEvent": "helm",
-    "relationship": "caused",
-    "confidence": 0.9,
-    "evidence": "Helm was created because raw Kubernetes YAML is unmanageable at scale. Helm solves Kubernetes's own packaging problem — templated, versioned, shareable YAML bundles.",
+    "relationship": "enabled",
+    "confidence": 0.82,
+    "evidence": "Helm is a package manager for Kubernetes that uses versioned, shareable Charts to define, install, and upgrade Kubernetes applications.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — cloud & devops"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Helm, Official Website: \"Helm helps you manage Kubernetes applications - Helm Charts help you define, install, and upgrade even the most complex Kubernetes application.\"",
+        "url": "https://helm.sh/"
       }
     ],
     "contributedBy": "system",
@@ -4098,17 +3900,18 @@
     "targetFacet": "capability"
   },
   {
-    "id": "linux--caused-->ebpf",
+    "id": "linux--enabled-->ebpf",
     "fromEvent": "linux",
     "toEvent": "ebpf",
-    "relationship": "caused",
-    "confidence": 0.95,
-    "evidence": "eBPF is a Linux kernel feature — it requires the Linux kernel's BPF infrastructure. No Linux → no eBPF. The \"extended\" in eBPF refers to extensions made to Linux's existing BPF.",
+    "relationship": "enabled",
+    "confidence": 0.82,
+    "evidence": "eBPF originated in the Linux kernel as an infrastructure for running sandboxed programs safely inside a privileged kernel context without changing kernel source code.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — cloud & devops"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "eBPF, What is eBPF?: \"eBPF is a revolutionary technology with origins in the Linux kernel that can run sandboxed programs in a privileged context\"",
+        "url": "https://ebpf.io/what-is-ebpf/"
       }
     ],
     "contributedBy": "system",
@@ -4188,17 +3991,18 @@
     "scope": "world"
   },
   {
-    "id": "envoy_proxy--caused-->istio",
+    "id": "envoy_proxy--enabled-->istio",
     "fromEvent": "envoy_proxy",
     "toEvent": "istio",
-    "relationship": "caused",
-    "confidence": 0.92,
-    "evidence": "Istio's data plane is entirely Envoy proxies. Envoy sidecars in each pod handle all traffic. Google, IBM, and Lyft (Envoy's creator) co-built Istio on top of Envoy.",
+    "relationship": "enabled",
+    "confidence": 0.82,
+    "evidence": "Google, IBM and Lyft built Istio on Lyft's Envoy proxy, which carries the traffic between services in the mesh.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — cloud & devops"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Istio, 24 May 2017, Introducing Istio: \"The software is built using the battle-tested […] Envoy proxy from Lyft, and gives visibility and control over traffic\"",
+        "url": "https://istio.io/latest/news/releases/0.x/announcing-0.1/"
       }
     ],
     "contributedBy": "system",
@@ -4228,13 +4032,14 @@
     "fromEvent": "microservices",
     "toEvent": "envoy_proxy",
     "relationship": "caused",
-    "confidence": 0.85,
-    "evidence": "Lyft built Envoy to manage its own microservices at scale. The \"service mesh\" pattern that Envoy enables is inseparable from microservices complexity at hundreds of services.",
+    "confidence": 0.92,
+    "evidence": "Lyft created Envoy to address networking and observability challenges encountered while migrating from a monolith to a microservices architecture.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — cloud & devops"
+        "type": "primary",
+        "reliability": 0.95,
+        "citation": "Matt Klein, 5 years of Envoy OSS: \"Lyft was having all of the typical microservice migration problems, primarily rooted in networking and observability\"",
+        "url": "https://mattklein123.dev/2021/09/14/5-years-envoy-oss/"
       }
     ],
     "contributedBy": "system",
@@ -4264,13 +4069,14 @@
     "fromEvent": "docker",
     "toEvent": "containerd",
     "relationship": "caused",
-    "confidence": 0.88,
-    "evidence": "containerd was extracted from Docker's codebase as a standalone runtime. Docker split its architecture into containerd (runtime) + Docker Engine (CLI, build). No Docker → no containerd.",
+    "confidence": 0.92,
+    "evidence": "Docker split containerd out of its engine, where it had shipped since version 1.11 in April 2016, and turned it into an independent container runtime project.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — cloud & devops"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Docker Blog, Introducing containerd: \"containerd is already deployed on millions of machines since April 2016 when it was included in Docker 1.11.\"",
+        "url": "https://www.docker.com/blog/introducing-containerd/"
       }
     ],
     "contributedBy": "system",
@@ -4304,17 +4110,18 @@
     "targetFacet": "capability"
   },
   {
-    "id": "linux--caused-->docker",
+    "id": "linux--enabled-->docker",
     "fromEvent": "linux",
     "toEvent": "docker",
-    "relationship": "caused",
-    "confidence": 0.92,
-    "evidence": "Docker uses Linux kernel features: cgroups for resource limits, namespaces for isolation, union filesystems for layers. Docker is Linux kernel features with a good UX. No Linux → no Docker.",
+    "relationship": "enabled",
+    "confidence": 0.78,
+    "evidence": "On Linux, Docker runs containers with the kernel's own isolation features, such as cgroups and namespaces.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — cloud & devops"
+        "type": "wikipedia",
+        "reliability": 0.85,
+        "citation": "Wikipedia, Docker (software): \"When running on Linux, Docker uses the resource isolation features of the Linux kernel (such as cgroups and kernel namespaces)\"",
+        "url": "https://en.wikipedia.org/wiki/Docker_(software)"
       }
     ],
     "contributedBy": "system",
@@ -4342,17 +4149,18 @@
     "targetFacet": "adoption"
   },
   {
-    "id": "golang--caused-->etcd",
+    "id": "golang--enabled-->etcd",
     "fromEvent": "golang",
     "toEvent": "etcd",
-    "relationship": "caused",
-    "confidence": 0.88,
-    "evidence": "etcd is written in Go. The Raft implementation, gRPC-based client protocol, and concurrent request handling are all Go-native patterns. Go's concurrency model fit distributed consensus perfectly.",
+    "relationship": "enabled",
+    "confidence": 0.72,
+    "evidence": "etcd is written in Go, alongside other core cloud-native infrastructure projects such as Docker, Kubernetes, and Terraform.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — cloud & devops"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "The Go Blog, Ten Years of Go: \"Every major cloud provider today uses core cloud infrastructure written in Go, such as Docker, Etcd, Istio, Kubernetes, Prometheus, and Terraform\"",
+        "url": "https://go.dev/blog/10years"
       }
     ],
     "contributedBy": "system",
@@ -4418,13 +4226,14 @@
     "fromEvent": "web",
     "toEvent": "letsencrypt",
     "relationship": "enabled",
-    "confidence": 0.88,
-    "evidence": "Let's Encrypt provides HTTPS certificates for web domains. The web's HTTP protocol is what Let's Encrypt secures. HTTPS is mandatory for HTTP/2, service workers, and secure cookies.",
+    "confidence": 0.82,
+    "evidence": "Let's Encrypt was created to provide free, automated TLS certificates so websites across the World Wide Web can enable HTTPS.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — cloud & devops"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Let's Encrypt, About: \"We give people the digital certificates […] to enable HTTPS (SSL/TLS) for websites […] to create a more secure and privacy-respecting Web.\"",
+        "url": "https://letsencrypt.org/about/"
       }
     ],
     "contributedBy": "system",
@@ -4474,12 +4283,13 @@
     "toEvent": "cloudflare_workers",
     "relationship": "caused",
     "confidence": 0.92,
-    "evidence": "Cloudflare Workers is Cloudflare's compute offering on its existing edge network. The 200+ city PoP infrastructure was already built for CDN; Workers added programmable compute to each PoP.",
+    "evidence": "Cloudflare built Cloudflare Workers on its existing edge network, enabling developers to deploy programmable JavaScript at the edge.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — cloud & devops"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "The Cloudflare Blog, Introducing Cloudflare Workers: \"You'll soon be able to deploy JavaScript to Cloudflare's edge, written against an API similar to Service Workers.\"",
+        "url": "https://blog.cloudflare.com/introducing-cloudflare-workers/"
       }
     ],
     "contributedBy": "system",
@@ -4674,12 +4484,13 @@
     "toEvent": "github_copilot",
     "relationship": "caused",
     "confidence": 0.92,
-    "evidence": "GitHub Copilot is a GitHub product — built on GitHub's corpus of public code, integrated into GitHub's IDE workflow, and sold as a GitHub subscription. No GitHub → no Copilot.",
+    "evidence": "GitHub developed GitHub Copilot in collaboration with OpenAI, powered by OpenAI Codex trained on public source code and integrated into developer editors.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — cloud & devops"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "The GitHub Blog, Introducing GitHub Copilot: \"Developed in collaboration with OpenAI, GitHub Copilot is powered by OpenAI Codex, a new AI system created by OpenAI.\"",
+        "url": "https://blog.github.com/news-insights/product-news/introducing-github-copilot-ai-pair-programmer/"
       }
     ],
     "contributedBy": "system",
@@ -4709,37 +4520,20 @@
     "fromEvent": "chatgpt",
     "toEvent": "github_copilot",
     "relationship": "accelerated",
-    "confidence": 0.75,
-    "evidence": "ChatGPT's December 2022 launch proved to the market that LLMs could code. Copilot adoption accelerated dramatically after ChatGPT — the market believed in AI coding tools for the first time.",
+    "confidence": 0.68,
+    "evidence": "GitHub Copilot launched in 2021 as code completion. In March 2023 GitHub added Copilot Chat, which it says builds on the work done with ChatGPT.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — cloud & devops"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "The GitHub Blog, 22 March 2023, GitHub Copilot X: \"GitHub Copilot Chat builds upon the work that OpenAI and Microsoft have done with ChatGPT and the new Bing.\"",
+        "url": "https://blog.github.com/news-insights/product-news/github-copilot-x-the-ai-powered-developer-experience/"
       }
     ],
     "contributedBy": "system",
     "validated": true,
     "scope": "world",
-    "targetFacet": "adoption"
-  },
-  {
-    "id": "github_copilot--enabled-->mcp_protocol",
-    "fromEvent": "github_copilot",
-    "toEvent": "mcp_protocol",
-    "relationship": "enabled",
-    "confidence": 0.65,
-    "evidence": "Copilot proved that AI coding tools could be integrated into developer workflows. MCP extends the same concept — instead of code completion, structured tool calls. Copilot established developer acceptance of AI IDE tools.",
-    "sources": [
-      {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — cloud & devops"
-      }
-    ],
-    "contributedBy": "system",
-    "validated": true,
-    "scope": "world"
+    "targetFacet": "capability"
   },
   {
     "id": "kafka--enabled-->ai",
@@ -4800,31 +4594,14 @@
     "fromEvent": "kubernetes",
     "toEvent": "ai",
     "relationship": "enabled",
-    "confidence": 0.78,
-    "evidence": "Kubernetes GPU scheduling (via NVIDIA device plugin) is the standard way to run LLM training and inference at scale. K8s orchestrates the GPU clusters that power cloud AI.",
+    "confidence": 0.7,
+    "evidence": "OpenAI scaled Kubernetes clusters to 7,500 nodes so that its machine learning research teams could run larger experiments without changing their code.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — cloud & devops"
-      }
-    ],
-    "contributedBy": "system",
-    "validated": true,
-    "scope": "world"
-  },
-  {
-    "id": "cloudflare_workers--enabled-->mcp_protocol",
-    "fromEvent": "cloudflare_workers",
-    "toEvent": "mcp_protocol",
-    "relationship": "enabled",
-    "confidence": 0.6,
-    "evidence": "Cloudflare Workers is a deployment target for MCP servers — run the MCP server at the edge, close to the agent. The edge-native runtime fits MCP's low-latency tool-call model.",
-    "sources": [
-      {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — cloud & devops"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "OpenAI, 25 January 2021, Scaling Kubernetes to 7,500 nodes: \"Scaling a single Kubernetes cluster […] allows our machine learning research teams to move faster and scale up without changing their code.\"",
+        "url": "https://openai.com/index/scaling-kubernetes-to-7500-nodes/"
       }
     ],
     "contributedBy": "system",
@@ -5106,13 +4883,14 @@
     "fromEvent": "aws",
     "toEvent": "dynamodb",
     "relationship": "caused",
-    "confidence": 0.95,
-    "evidence": "DynamoDB is an AWS-native, fully managed service. It doesn't exist outside AWS — the whole value prop is zero-infrastructure NoSQL inside the AWS ecosystem.",
+    "confidence": 0.92,
+    "evidence": "Amazon launched DynamoDB in 2012 as a fully managed AWS NoSQL database service replicated synchronously across AWS Availability Zones.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — databases"
+        "type": "primary",
+        "reliability": 0.95,
+        "citation": "All Things Distributed (Werner Vogels), Amazon DynamoDB: \"Amazon DynamoDB stores data on Solid State Drives (SSDs) and replicates it synchronously across multiple AWS Availability Zones in an AWS Region\"",
+        "url": "https://www.allthingsdistributed.com/2012/01/amazon-dynamodb.html"
       }
     ],
     "contributedBy": "system",
@@ -5595,13 +5373,14 @@
     "fromEvent": "firebase_rtdb",
     "toEvent": "firebase",
     "relationship": "caused",
-    "confidence": 0.92,
-    "evidence": "Firebase Realtime Database was Firebase's original product. Google acquired Firebase and expanded it into a full platform (Firestore, Auth, Functions, Hosting) — but the realtime DB is why Firebase existed.",
+    "confidence": 0.88,
+    "evidence": "Firebase's first product was the Realtime Database. Google bought the company in 2014, and Firebase continued as a set of backend services and app development platforms.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — databases"
+        "type": "wikipedia",
+        "reliability": 0.85,
+        "citation": "Wikipedia, Firebase: \"Firebase's first product was the Firebase Realtime Database, an API that synchronizes application data across iOS, Android, and Web devices\"",
+        "url": "https://en.wikipedia.org/wiki/Firebase"
       }
     ],
     "contributedBy": "system",
@@ -5737,17 +5516,18 @@
     "targetFacet": "adoption"
   },
   {
-    "id": "cuda--caused-->alexnet",
+    "id": "cuda--enabled-->alexnet",
     "fromEvent": "cuda",
     "toEvent": "alexnet",
-    "relationship": "caused",
-    "confidence": 0.95,
-    "evidence": "AlexNet was trained on two NVIDIA GTX 580 GPUs using CUDA. The 2012 ImageNet win was only possible because CUDA made GPU-accelerated matrix operations available to researchers. No CUDA → no AlexNet training in weeks, only in years.",
+    "relationship": "enabled",
+    "confidence": 0.82,
+    "evidence": "AlexNet was trained on two NVIDIA GPUs using CUDA and won the 2012 ImageNet competition.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — AI tooling"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "NVIDIA Blog, CUDA at 20: \"University of Toronto researchers Alex Krizhevsky, Ilya Sutskever and Geoffrey Hinton used CUDA to train AlexNet on just two NVIDIA GPUs.\"",
+        "url": "https://blogs.nvidia.com/blog/20-years-cuda/"
       }
     ],
     "contributedBy": "system",
@@ -5759,13 +5539,14 @@
     "fromEvent": "cuda",
     "toEvent": "tensorflow",
     "relationship": "enabled",
-    "confidence": 0.92,
-    "evidence": "TensorFlow uses CUDA for GPU acceleration. Every TF operation that runs on GPU invokes CUDA kernels. Without CUDA, TensorFlow runs CPU-only — orders of magnitude slower.",
+    "confidence": 0.78,
+    "evidence": "TensorFlow runs its computations on NVIDIA graphics processors through CUDA extensions.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — AI tooling"
+        "type": "wikipedia",
+        "reliability": 0.85,
+        "citation": "Wikipedia, TensorFlow: \"TensorFlow can run on multiple CPUs and GPUs (with optional CUDA and SYCL extensions for general-purpose computing on graphics processing units).\"",
+        "url": "https://en.wikipedia.org/wiki/TensorFlow"
       }
     ],
     "contributedBy": "system",
@@ -5777,13 +5558,14 @@
     "fromEvent": "cuda",
     "toEvent": "pytorch",
     "relationship": "enabled",
-    "confidence": 0.92,
-    "evidence": "PyTorch's entire GPU backend is CUDA. `tensor.cuda()` calls into CUDA kernels. No CUDA → PyTorch is a slow CPU-only library.",
+    "confidence": 0.82,
+    "evidence": "PyTorch runs tensor operations on NVIDIA graphics processors through its torch.cuda package.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — AI tooling"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "PyTorch documentation, CUDA semantics: \"torch.cuda is used to set up and run CUDA operations.\"",
+        "url": "https://docs.pytorch.org/docs/2.16/notes/cuda.html"
       }
     ],
     "contributedBy": "system",
@@ -5899,35 +5681,18 @@
     "scope": "world"
   },
   {
-    "id": "tensorflow--inspired-->pytorch",
-    "fromEvent": "tensorflow",
-    "toEvent": "pytorch",
-    "relationship": "inspired",
-    "confidence": 0.78,
-    "evidence": "PyTorch was built as a reaction to TensorFlow's \"define-and-run\" graph paradigm, which made debugging painful. PyTorch's \"define-by-run\" dynamic graphs are the anti-TensorFlow design decision.",
-    "sources": [
-      {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — AI tooling"
-      }
-    ],
-    "contributedBy": "system",
-    "validated": true,
-    "scope": "world"
-  },
-  {
     "id": "pytorch--accelerated-->tensorflow",
     "fromEvent": "pytorch",
     "toEvent": "tensorflow",
     "relationship": "accelerated",
-    "confidence": 0.78,
-    "evidence": "PyTorch's research adoption forced TensorFlow to add eager execution (TF 2.0) and JAX. Competition from PyTorch made TensorFlow significantly better for researchers.",
+    "confidence": 0.64,
+    "evidence": "TensorFlow lost ground to PyTorch among researchers, and in 2019 its team answered with TensorFlow 2.0, a new major version.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — AI tooling"
+        "type": "wikipedia",
+        "reliability": 0.85,
+        "citation": "Wikipedia, TensorFlow: \"As TensorFlow's market share […] was declining to the advantage of PyTorch […] the TensorFlow Team announced a release of a new major version\"",
+        "url": "https://en.wikipedia.org/wiki/TensorFlow"
       }
     ],
     "contributedBy": "system",
@@ -5936,73 +5701,38 @@
     "targetFacet": "evolution"
   },
   {
-    "id": "transformer--accelerated-->tensorflow",
-    "fromEvent": "transformer",
-    "toEvent": "tensorflow",
-    "relationship": "accelerated",
-    "confidence": 0.72,
-    "evidence": "The Transformer paper was implemented in TensorFlow (the dominant 2017 framework). TensorFlow's adoption accelerated the operationalization of Transformer models in production.",
-    "sources": [
-      {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — AI tooling"
-      }
-    ],
-    "contributedBy": "system",
-    "validated": true,
-    "scope": "world",
-    "targetFacet": "adoption"
-  },
-  {
     "id": "transformer--accelerated-->pytorch",
     "fromEvent": "transformer",
     "toEvent": "pytorch",
     "relationship": "accelerated",
-    "confidence": 0.88,
-    "evidence": "PyTorch became the dominant framework for Transformer research and LLM training. GPT-2, GPT-3, LLaMA, and most SOTA models were trained in PyTorch. The Transformer era is the PyTorch era.",
+    "confidence": 0.68,
+    "evidence": "PyTorch 2.0, released in March 2023, added a faster implementation of its Transformer API to make training and deploying Transformer models more affordable.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — AI tooling"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "PyTorch Blog, 15 March 2023, PyTorch 2.0 release: \"our goal is to make training and deployment of state-of-the-art Transformer models affordable across the industry\"",
+        "url": "https://pytorch.org/blog/pytorch-2-0-release/"
       }
     ],
     "contributedBy": "system",
     "validated": true,
     "scope": "world",
-    "targetFacet": "adoption"
-  },
-  {
-    "id": "bert--caused-->huggingface_hub",
-    "fromEvent": "bert",
-    "toEvent": "huggingface_hub",
-    "relationship": "caused",
-    "confidence": 0.88,
-    "evidence": "BERT's release as open weights was the founding use case for Hugging Face. The Transformers library started as \"easy BERT inference\" and expanded from there.",
-    "sources": [
-      {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — AI tooling"
-      }
-    ],
-    "contributedBy": "system",
-    "validated": true,
-    "scope": "world"
+    "targetFacet": "capability"
   },
   {
     "id": "bert--caused-->transformers_lib",
     "fromEvent": "bert",
     "toEvent": "transformers_lib",
     "relationship": "caused",
-    "confidence": 0.9,
-    "evidence": "Hugging Face's `transformers` library was built to make BERT accessible. BERT was the first Transformer model with a widely used implementation in the HF library.",
+    "confidence": 0.92,
+    "evidence": "Hugging Face's Transformers library began in 2018 as pytorch-pretrained-bert, a PyTorch reimplementation of Google's BERT, and then grew to cover other Transformer models.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — AI tooling"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "PyPI, pytorch-pretrained-bert 0.6.2: \"This repository contains op-for-op PyTorch reimplementations, pre-trained models and fine-tuning examples for: Google's BERT model\"",
+        "url": "https://pypi.org/project/pytorch-pretrained-bert/"
       }
     ],
     "contributedBy": "system",
@@ -6056,13 +5786,14 @@
     "fromEvent": "gpt3",
     "toEvent": "openai_api",
     "relationship": "caused",
-    "confidence": 0.95,
-    "evidence": "The OpenAI API was built to monetize GPT-3. The API is the commercial interface to the model. No GPT-3 → no OpenAI API as we know it.",
+    "confidence": 0.92,
+    "evidence": "OpenAI launched the OpenAI API in 2020 as a general-purpose interface to its new AI models, powered initially by models from the GPT-3 family.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — AI tooling"
+        "type": "primary",
+        "reliability": 0.95,
+        "citation": "OpenAI, OpenAI API: \"Today the API runs models with weights from the GPT-3 […] family with many speed and throughput improvements.\"",
+        "url": "https://openai.com/index/openai-api/"
       }
     ],
     "contributedBy": "system",
@@ -6092,13 +5823,20 @@
     "fromEvent": "openai_api",
     "toEvent": "chatgpt",
     "relationship": "enabled",
-    "confidence": 0.85,
-    "evidence": "ChatGPT is a product interface built on top of the same OpenAI API infrastructure. The API capability (GPT-3.5-turbo) became the ChatGPT product.",
+    "confidence": 0.75,
+    "evidence": "Prompts that customers sent to the OpenAI API were used to train InstructGPT, and ChatGPT was then trained with the same method, reinforcement learning from human feedback.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — AI tooling"
+        "type": "primary",
+        "reliability": 0.95,
+        "citation": "OpenAI, 27 January 2022, Aligning language models to follow instructions: \"On prompts submitted by our customers to the API […] our labelers provide demonstrations of the desired model behavior\"",
+        "url": "https://openai.com/index/instruction-following/"
+      },
+      {
+        "type": "primary",
+        "reliability": 0.95,
+        "citation": "OpenAI, 30 November 2022, Introducing ChatGPT: \"We trained this model using Reinforcement Learning from Human Feedback (RLHF), using the same methods as InstructGPT\"",
+        "url": "https://openai.com/index/chatgpt/"
       }
     ],
     "contributedBy": "system",
@@ -6112,24 +5850,6 @@
     "relationship": "accelerated",
     "confidence": 0.88,
     "evidence": "ChatGPT's December 2022 launch brought millions of developers to LLM application development. LangChain's GitHub stars went from ~1K to 50K in 3 months.",
-    "sources": [
-      {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — AI tooling"
-      }
-    ],
-    "contributedBy": "system",
-    "validated": true,
-    "scope": "world"
-  },
-  {
-    "id": "chatgpt--enabled-->cursor_ide",
-    "fromEvent": "chatgpt",
-    "toEvent": "cursor_ide",
-    "relationship": "enabled",
-    "confidence": 0.82,
-    "evidence": "ChatGPT demonstrated that LLMs could engage in extended coding conversations. Cursor took that conversation interface and embedded it into the code editor with codebase context.",
     "sources": [
       {
         "type": "demo-seed",
@@ -6161,17 +5881,18 @@
     "targetFacet": "adoption"
   },
   {
-    "id": "transformer--caused-->rag_pattern",
+    "id": "transformer--enabled-->rag_pattern",
     "fromEvent": "transformer",
     "toEvent": "rag_pattern",
-    "relationship": "caused",
-    "confidence": 0.9,
-    "evidence": "RAG uses Transformer embeddings for document retrieval and a Transformer LLM for generation. Without the Transformer architecture on both sides, RAG doesn't work.",
+    "relationship": "enabled",
+    "confidence": 0.82,
+    "evidence": "Meta's original RAG architecture combines a dense neural retriever with a Transformer sequence-to-sequence generator (BART).",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — AI tooling"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Meta AI Blog, Retrieval Augmented Generation: \"Retrieval Augmented Generation (RAG) architecture […] combines an information retrieval component […] with a seq2seq generator (our Bidirectional and Auto-Regressive Transformers [BART] model).\"",
+        "url": "https://ai.meta.com/blog/retrieval-augmented-generation-streamlining-the-creation-of-intelligent-natural-language-processing-models/"
       }
     ],
     "contributedBy": "system",
@@ -6216,35 +5937,18 @@
     "scope": "world"
   },
   {
-    "id": "openai_api--inspired-->stable_diffusion",
-    "fromEvent": "openai_api",
-    "toEvent": "stable_diffusion",
-    "relationship": "inspired",
-    "confidence": 0.72,
-    "evidence": "OpenAI's DALL-E (February 2021) proved text-to-image was a viable API product. Stable Diffusion (open-source) was the community's response: replicate that capability, make it accessible to everyone without an API key.",
-    "sources": [
-      {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — AI tooling"
-      }
-    ],
-    "contributedBy": "system",
-    "validated": true,
-    "scope": "world"
-  },
-  {
     "id": "dalle--inspired-->stable_diffusion",
     "fromEvent": "dalle",
     "toEvent": "stable_diffusion",
     "relationship": "inspired",
-    "confidence": 0.78,
-    "evidence": "DALL-E demonstrated the image generation capability. Stable Diffusion was Stability AI's open-source answer: same quality, runnable on your GPU, no per-image pricing.",
+    "confidence": 0.55,
+    "evidence": "Stability AI's launch post says Stable Diffusion combines latent diffusion with insights from other models, including DALL·E 2, the successor to the 2021 DALL·E.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — AI tooling"
+        "type": "primary",
+        "reliability": 0.95,
+        "citation": "Stability AI, August 2022, Stable Diffusion launch announcement: \"widely used latent diffusion model combined with insights from the conditional diffusion models by […] Dall-E 2 by Open AI\"",
+        "url": "https://stability.ai/news/stable-diffusion-announcement"
       }
     ],
     "contributedBy": "system",
@@ -6379,17 +6083,18 @@
     "targetFacet": "capability"
   },
   {
-    "id": "pytorch--caused-->vllm",
+    "id": "pytorch--enabled-->vllm",
     "fromEvent": "pytorch",
     "toEvent": "vllm",
-    "relationship": "caused",
-    "confidence": 0.9,
-    "evidence": "vLLM is built on PyTorch and CUDA. Its PagedAttention kernels are CUDA extensions, and the model loading uses PyTorch's weight format. No PyTorch → no vLLM.",
+    "relationship": "enabled",
+    "confidence": 0.82,
+    "evidence": "vLLM implements its LLM model executor on top of PyTorch and Hugging Face Transformers.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — AI tooling"
+        "type": "academic",
+        "reliability": 0.95,
+        "citation": "arXiv, Efficient Memory Management for LLM Serving with PagedAttention (vLLM paper): \"For the model executor, we implement popular LLMs such as GPT […] and LLaMA […] using PyTorch\"",
+        "url": "https://arxiv.org/html/2309.06180v1"
       }
     ],
     "contributedBy": "system",
@@ -6401,31 +6106,34 @@
     "fromEvent": "llama_meta",
     "toEvent": "vllm",
     "relationship": "accelerated",
-    "confidence": 0.82,
-    "evidence": "LLaMA's open weights created the demand for efficient open-model inference. vLLM's PagedAttention was specifically developed to serve LLaMA-class models cost-effectively.",
+    "confidence": 0.62,
+    "evidence": "vLLM's launch post says that from April 2023 it served the most popular open models in LMSYS's public chatbot demos, LLaMA among them, as their traffic outgrew the earlier backend.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — AI tooling"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "vLLM Blog, 20 June 2023, vLLM: Easy, Fast, and Cheap LLM Serving with PagedAttention: \"the most popular models such as Vicuna, Koala, and LLaMA, have all been successfully served using the FastChat-vLLM integration\"",
+        "url": "https://vllm.ai/blog/2023-06-20-vllm"
       }
     ],
     "contributedBy": "system",
     "validated": true,
-    "scope": "world"
+    "scope": "world",
+    "targetFacet": "adoption"
   },
   {
-    "id": "llama_meta--caused-->ollama",
+    "id": "llama_meta--enabled-->ollama",
     "fromEvent": "llama_meta",
     "toEvent": "ollama",
-    "relationship": "caused",
-    "confidence": 0.88,
-    "evidence": "Ollama's library of models is primarily LLaMA variants (Llama 3, Code Llama, Mistral-based). LLaMA's open weights enabled the local inference ecosystem Ollama serves.",
+    "relationship": "enabled",
+    "confidence": 0.78,
+    "evidence": "Ollama lets people download open-weight language models, such as Meta's Llama, and run them on their own computers.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — AI tooling"
+        "type": "wikipedia",
+        "reliability": 0.85,
+        "citation": "Wikipedia, Ollama: \"The project became associated with the growth of local large language model software, allowing users to download and run models such as Llama\"",
+        "url": "https://en.wikipedia.org/wiki/Ollama"
       }
     ],
     "contributedBy": "system",
@@ -6451,35 +6159,18 @@
     "scope": "world"
   },
   {
-    "id": "transformer--caused-->llama_meta",
+    "id": "transformer--enabled-->llama_meta",
     "fromEvent": "transformer",
     "toEvent": "llama_meta",
-    "relationship": "caused",
-    "confidence": 0.95,
-    "evidence": "LLaMA is a Transformer decoder LLM — same architecture as GPT. Meta's contribution was scaling the architecture efficiently and releasing the weights openly.",
-    "sources": [
-      {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — AI tooling"
-      }
-    ],
-    "contributedBy": "system",
-    "validated": true,
-    "scope": "world"
-  },
-  {
-    "id": "chatgpt--accelerated-->llama_meta",
-    "fromEvent": "chatgpt",
-    "toEvent": "llama_meta",
-    "relationship": "accelerated",
+    "relationship": "enabled",
     "confidence": 0.78,
-    "evidence": "ChatGPT's success motivated Meta to release LLaMA — to ensure the open-source community had competitive weights rather than ceding AI to closed-source providers.",
+    "evidence": "Meta's Llama models use an autoregressive, decoder-only Transformer architecture, like GPT-3.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — AI tooling"
+        "type": "wikipedia",
+        "reliability": 0.85,
+        "citation": "Wikipedia, Llama (language model): \"Like GPT-3, the Llama series of models are autoregressive decoder-only transformers\"",
+        "url": "https://en.wikipedia.org/wiki/Llama_(language_model)"
       }
     ],
     "contributedBy": "system",
@@ -6505,17 +6196,18 @@
     "scope": "world"
   },
   {
-    "id": "github_copilot--accelerated-->cursor_ide",
+    "id": "github_copilot--inspired-->cursor_ide",
     "fromEvent": "github_copilot",
     "toEvent": "cursor_ide",
-    "relationship": "accelerated",
-    "confidence": 0.82,
-    "evidence": "Copilot proved that AI completions in an IDE had real PMF. Cursor raised the ceiling: \"what if the whole editor was designed for AI, not just completions?\" Copilot's success validated the category.",
+    "relationship": "inspired",
+    "confidence": 0.68,
+    "evidence": "Cursor's founders say that trying the early beta of GitHub Copilot in 2021 was the first moment that drew them to building AI tools for programmers.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — AI tooling"
+        "type": "primary",
+        "reliability": 0.95,
+        "citation": "Michael Truell, co-founder of Cursor, in Lex Fridman Podcast #447 (transcript): \"Because of Copilot […] we had been tinkering around with tools for programmers\"",
+        "url": "https://lexfridman.com/cursor-team-transcript/"
       }
     ],
     "contributedBy": "system",
@@ -6527,31 +6219,14 @@
     "fromEvent": "openai_api",
     "toEvent": "cursor_ide",
     "relationship": "enabled",
-    "confidence": 0.88,
-    "evidence": "Cursor uses GPT-4 and Claude models via API for multi-file editing and codebase chat. The OpenAI API (and Anthropic API) is what powers Cursor's intelligence.",
+    "confidence": 0.7,
+    "evidence": "Cursor's founders say that early access to OpenAI's GPT-4 at the end of 2022 was the moment that convinced them to build a new kind of programming environment.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — AI tooling"
-      }
-    ],
-    "contributedBy": "system",
-    "validated": true,
-    "scope": "world"
-  },
-  {
-    "id": "cursor_ide--enabled-->mcp_protocol",
-    "fromEvent": "cursor_ide",
-    "toEvent": "mcp_protocol",
-    "relationship": "enabled",
-    "confidence": 0.72,
-    "evidence": "Cursor adopted MCP as one of the first IDEs. Cursor's success with tool-augmented coding validated the MCP use case — agents need structured tool access, not just LLM intelligence.",
-    "sources": [
-      {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — AI tooling"
+        "type": "primary",
+        "reliability": 0.95,
+        "citation": "Michael Truell, co-founder of Cursor, in Lex Fridman Podcast #447 (transcript): \"the next big moment where everything kind of clicked together was actually getting early access to GPT-IV\"",
+        "url": "https://lexfridman.com/cursor-team-transcript/"
       }
     ],
     "contributedBy": "system",
@@ -6617,72 +6292,20 @@
     "fromEvent": "aws",
     "toEvent": "pytorch",
     "relationship": "accelerated",
-    "confidence": 0.7,
-    "evidence": "Amazon SageMaker (2017) adopted PyTorch as its primary framework and made managed GPU training available without cluster administration. AWS's cloud scale drove PyTorch adoption beyond research labs into production.",
+    "confidence": 0.68,
+    "evidence": "In 2020 AWS and Facebook released TorchServe, a model server that lets developers put trained PyTorch models into production without writing custom code.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — AI tooling"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Julien Simon, AWS News Blog, 21 April 2020, Announcing TorchServe: \"TorchServe is a collaboration between AWS and Facebook, and it's available as part of the PyTorch open source project\"",
+        "url": "https://aws.amazon.com/blogs/aws/announcing-torchserve-an-open-source-model-server-for-pytorch/"
       }
     ],
     "contributedBy": "system",
     "validated": true,
-    "scope": "world"
-  },
-  {
-    "id": "pytorch--accelerated-->transformer",
-    "fromEvent": "pytorch",
-    "toEvent": "transformer",
-    "relationship": "accelerated",
-    "confidence": 0.82,
-    "evidence": "The Transformer architecture's research velocity was enabled by PyTorch's expressiveness for custom attention implementations. BERT, GPT-2, and every subsequent model was developed and iterated on in PyTorch.",
-    "sources": [
-      {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — AI tooling"
-      }
-    ],
-    "contributedBy": "system",
-    "validated": true,
-    "scope": "world"
-  },
-  {
-    "id": "huggingface_hub--enabled-->mcp_protocol",
-    "fromEvent": "huggingface_hub",
-    "toEvent": "mcp_protocol",
-    "relationship": "enabled",
-    "confidence": 0.6,
-    "evidence": "HuggingFace models are a primary MCP resource — agents can query model documentation, run inference via Inference API, and access model metadata. The Hub's API is MCP-composable.",
-    "sources": [
-      {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — AI tooling"
-      }
-    ],
-    "contributedBy": "system",
-    "validated": true,
-    "scope": "world"
-  },
-  {
-    "id": "rag_pattern--enabled-->mcp_protocol",
-    "fromEvent": "rag_pattern",
-    "toEvent": "mcp_protocol",
-    "relationship": "enabled",
-    "confidence": 0.72,
-    "evidence": "MCP's Resource primitive is architecturally similar to RAG retrieval — fetch structured context before generation. MCP formalizes the retrieval-then-generate pattern into a protocol standard.",
-    "sources": [
-      {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — AI tooling"
-      }
-    ],
-    "contributedBy": "system",
-    "validated": true,
-    "scope": "world"
+    "scope": "world",
+    "targetFacet": "ecosystem"
   },
   {
     "id": "langchain--inspired-->mcp_protocol",
@@ -6981,12 +6604,13 @@
     "toEvent": "gdpr",
     "relationship": "caused",
     "confidence": 0.85,
-    "evidence": "GDPR was created because the internet enabled unprecedented collection and processing of personal data at scale. The regulation exists because internet services defaulted to \"collect everything.\"",
+    "evidence": "Rapid technological developments and globalization enabled private companies and public authorities to collect and share personal data at unprecedented scale, motivating the EU to enact GDPR.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — security"
+        "type": "primary",
+        "reliability": 0.95,
+        "citation": "GDPR, Recital 6: \"Technology allows both private companies and public authorities to make use of personal data on an unprecedented scale in order to pursue their activities.\"",
+        "url": "https://gdpr-info.eu/recitals/no-6/"
       }
     ],
     "contributedBy": "system",
@@ -7086,17 +6710,18 @@
     "scope": "world"
   },
   {
-    "id": "cve_system--caused-->snyk",
+    "id": "cve_system--enabled-->snyk",
     "fromEvent": "cve_system",
     "toEvent": "snyk",
-    "relationship": "caused",
-    "confidence": 0.88,
-    "evidence": "Snyk's security database is built on CVE data. Snyk scans for CVE-listed vulnerabilities in dependencies. Without the CVE numbering system, Snyk's vulnerability tracking lacks a common identifier.",
+    "relationship": "enabled",
+    "confidence": 0.75,
+    "evidence": "The Snyk Vulnerability Database aggregates vulnerabilities from sources including CVEs from the National Vulnerability Database alongside Snyk's own security research.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — security"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Snyk User Docs, Snyk Vulnerability Database: \"Most of the vulnerabilities in the Snyk database originate from […] Monitoring other vulnerability databases, such as CVEs from NVD and many others.\"",
+        "url": "https://docs.snyk.io/scan-fix-and-prevent/scan-with-snyk/snyk-open-source/manage-vulnerabilities/snyk-vulnerability-database"
       }
     ],
     "contributedBy": "system",
@@ -7104,17 +6729,18 @@
     "scope": "world"
   },
   {
-    "id": "cve_system--caused-->dependabot",
+    "id": "cve_system--enabled-->dependabot",
     "fromEvent": "cve_system",
     "toEvent": "dependabot",
-    "relationship": "caused",
-    "confidence": 0.9,
-    "evidence": "Dependabot opens PRs when dependencies have known CVE vulnerabilities. The CVE database is Dependabot's primary signal for what is dangerous. No CVE → no meaningful Dependabot alerts.",
+    "relationship": "enabled",
+    "confidence": 0.75,
+    "evidence": "Dependabot alerts are based on the GitHub Advisory Database, which imports advisories from the National Vulnerability Database together with their CVE records.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — security"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "GitHub Docs, GitHub Advisory database: \"advisories from the National Vulnerability Database list contain a link to the CVE record\"",
+        "url": "https://docs.github.com/en/code-security/concepts/vulnerability-reporting-and-management/github-advisory-database"
       }
     ],
     "contributedBy": "system",
@@ -7140,22 +6766,24 @@
     "scope": "world"
   },
   {
-    "id": "github--caused-->dependabot",
+    "id": "github--accelerated-->dependabot",
     "fromEvent": "github",
     "toEvent": "dependabot",
-    "relationship": "caused",
-    "confidence": 0.92,
-    "evidence": "Dependabot was a startup (Dependabot.io) acquired by GitHub in 2019. GitHub built it into every repository for free. GitHub's distribution made Dependabot the default dependency scanner.",
+    "relationship": "accelerated",
+    "confidence": 0.68,
+    "evidence": "Dependabot began as an independent tool. GitHub bought it in 2019 and built it in, which brought automatic dependency updates to GitHub repositories.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — security"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "The GitHub Blog, Introducing new ways to keep your code secure (2019): \"At GitHub, […] we're excited to announce that we've acquired and integrated Dependabot into GitHub.\"",
+        "url": "https://blog.github.com/enterprise-software/secure-software-development/introducing-new-ways-to-keep-your-code-secure/"
       }
     ],
     "contributedBy": "system",
     "validated": true,
-    "scope": "world"
+    "scope": "world",
+    "targetFacet": "adoption"
   },
   {
     "id": "github--enabled-->supply_chain_security",
@@ -7358,17 +6986,18 @@
     "scope": "world"
   },
   {
-    "id": "web--caused-->owasp",
+    "id": "web--enabled-->owasp",
     "fromEvent": "web",
     "toEvent": "owasp",
-    "relationship": "caused",
-    "confidence": 0.9,
-    "evidence": "OWASP was created to address web application security. The web's openness (anyone can submit data, anyone can access endpoints) created the attack surface OWASP documents.",
+    "relationship": "enabled",
+    "confidence": 0.75,
+    "evidence": "The Web made browser-based applications widespread, and OWASP's Top 10 ranks the most critical security risks to those applications.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — security"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "OWASP Foundation, OWASP Top 10: \"The OWASP Top 10 is the reference standard for the most critical web application security risks.\"",
+        "url": "https://owasp.org/projects/top-ten"
       }
     ],
     "contributedBy": "system",
@@ -7488,13 +7117,14 @@
     "fromEvent": "iphone",
     "toEvent": "app_store",
     "relationship": "caused",
-    "confidence": 0.95,
-    "evidence": "The App Store was created alongside iPhone OS 2.0. The App Store is the distribution mechanism for iPhone apps — inseparable from the product.",
+    "confidence": 0.92,
+    "evidence": "Apple launched the App Store in July 2008 as a platform for distributing third-party applications wirelessly onto the iPhone.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — mobile"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Apple Newsroom, iPhone 3G on Sale Tomorrow (2008): \"These apps will be available on Apple's revolutionary new App Store, enabling customers to wirelessly download them directly onto their iPhones\"",
+        "url": "https://www.apple.com/newsroom/2008/07/10iPhone-3G-on-Sale-Tomorrow/"
       }
     ],
     "contributedBy": "system",
@@ -7502,17 +7132,18 @@
     "scope": "world"
   },
   {
-    "id": "iphone--accelerated-->android",
+    "id": "iphone--inspired-->android",
     "fromEvent": "iphone",
     "toEvent": "android",
-    "relationship": "accelerated",
-    "confidence": 0.82,
-    "evidence": "Android existed before iPhone launch but was originally BlackBerry-like. iPhone's touchscreen paradigm forced Android's complete UI redesign. iPhone acceleration of Android's consumer-friendliness is documented by former Google engineers.",
+    "relationship": "inspired",
+    "confidence": 0.62,
+    "evidence": "An early Android prototype looked like a BlackBerry, with no touchscreen. After Apple's iPhone arrived in 2007, the team redesigned it around touchscreens.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — mobile"
+        "type": "wikipedia",
+        "reliability": 0.85,
+        "citation": "Wikipedia, Android (operating system): \"the arrival of Apple's 2007 iPhone meant that Android 'had to go back to the drawing board'\"",
+        "url": "https://en.wikipedia.org/wiki/Android_(operating_system)"
       }
     ],
     "contributedBy": "system",
@@ -7538,17 +7169,18 @@
     "scope": "world"
   },
   {
-    "id": "linux--caused-->android",
+    "id": "linux--enabled-->android",
     "fromEvent": "linux",
     "toEvent": "android",
-    "relationship": "caused",
-    "confidence": 0.95,
-    "evidence": "Android is built on a modified Linux kernel. Linux provides the hardware abstraction layer, process management, and driver model that Android runs on. No Linux → no Android.",
+    "relationship": "enabled",
+    "confidence": 0.82,
+    "evidence": "The Android kernel is based on an upstream Linux Long Term Supported (LTS) kernel combined with Android-specific patches.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — mobile"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Android Open Source Project, Kernel overview: \"The Android kernel is based on an upstream Linux Long Term Supported (LTS) kernel.\"",
+        "url": "https://source.android.com/docs/core/architecture/kernel?hl=en"
       }
     ],
     "contributedBy": "system",
@@ -7560,13 +7192,14 @@
     "fromEvent": "android",
     "toEvent": "google_play",
     "relationship": "caused",
-    "confidence": 0.95,
-    "evidence": "Google Play is Android's app distribution platform. The Play Store was launched the same day as the first Android device (T-Mobile G1). No Android → no Google Play.",
+    "confidence": 0.92,
+    "evidence": "Google created Android Market (later rebranded as Google Play) as the content and app distribution system for Android-powered devices.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — mobile"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Android Developers Blog, Android Market (2008): \"Android Market—an open content distribution system that will help end users find, purchase, download and install various types of content on their Android-powered devices.\"",
+        "url": "https://android-developers.googleblog.com/2008/08/android-market-user-driven-content.html"
       }
     ],
     "contributedBy": "system",
@@ -7592,17 +7225,18 @@
     "scope": "world"
   },
   {
-    "id": "java--caused-->android",
+    "id": "java--enabled-->android",
     "fromEvent": "java",
     "toEvent": "android",
-    "relationship": "caused",
-    "confidence": 0.88,
-    "evidence": "Android's original development language was Java — Android apps ran on the Dalvik JVM (later ART). Google chose Java to leverage the massive Java developer community. No Java → Android would have needed a different language.",
+    "relationship": "enabled",
+    "confidence": 0.78,
+    "evidence": "Early Android versions ran applications on the Dalvik virtual machine (later replaced by ART), executing bytecode typically translated from Java bytecode.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — mobile"
+        "type": "wikipedia",
+        "reliability": 0.85,
+        "citation": "Wikipedia, Android (operating system): \"Android previously used Dalvik as a process virtual machine […] to run Dalvik 'dex-code' (Dalvik Executable), which is usually translated from the Java bytecode.\"",
+        "url": "https://en.wikipedia.org/wiki/Android_(operating_system)"
       }
     ],
     "contributedBy": "system",
@@ -7610,17 +7244,18 @@
     "scope": "world"
   },
   {
-    "id": "java--caused-->kotlin",
+    "id": "java--enabled-->kotlin",
     "fromEvent": "java",
     "toEvent": "kotlin",
-    "relationship": "caused",
-    "confidence": 0.88,
-    "evidence": "Kotlin is a JVM language — it compiles to the same bytecode as Java and interoperates with Java libraries. No Java/JVM → no Kotlin. Kotlin exists to improve Java, not replace the JVM.",
+    "relationship": "enabled",
+    "confidence": 0.82,
+    "evidence": "Kotlin targets the JVM (alongside JavaScript, Wasm, and Native) and is 100% interoperable with Java, allowing Java and Kotlin code to call each other directly.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — mobile"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Kotlin Documentation, FAQ: \"Kotlin is 100% interoperable with the Java programming language […] You can easily call Kotlin code from Java and Java code from Kotlin.\"",
+        "url": "https://kotlinlang.org/docs/faq.html"
       }
     ],
     "contributedBy": "system",
@@ -7654,17 +7289,18 @@
     "targetFacet": "ecosystem"
   },
   {
-    "id": "kotlin--caused-->jetpack_compose",
+    "id": "kotlin--enabled-->jetpack_compose",
     "fromEvent": "kotlin",
     "toEvent": "jetpack_compose",
-    "relationship": "caused",
-    "confidence": 0.95,
-    "evidence": "Jetpack Compose is written in Kotlin and requires Kotlin — composable functions use Kotlin's language features (coroutines, DSL builders, extension functions). No Kotlin → no Compose.",
+    "relationship": "enabled",
+    "confidence": 0.78,
+    "evidence": "Jetpack Compose is a Kotlin toolkit for building Android interfaces, and it relies on a Kotlin compiler plugin to turn functions into UI elements.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — mobile"
+        "type": "wikipedia",
+        "reliability": 0.85,
+        "citation": "Wikipedia, Jetpack Compose: \"Jetpack Compose uses a Kotlin compiler plugin to transform composable functions into UI elements.\"",
+        "url": "https://en.wikipedia.org/wiki/Jetpack_Compose"
       }
     ],
     "contributedBy": "system",
@@ -8110,13 +7746,14 @@
     "fromEvent": "alphago",
     "toEvent": "alphafold2",
     "relationship": "inspired",
-    "confidence": 0.6,
-    "evidence": "AlphaFold 2 came from the same DeepMind deep-learning lineage AlphaGo established, though AlphaFold 2 itself uses an attention-based (Evoformer) architecture rather than AlphaGo's tree search.",
+    "confidence": 0.68,
+    "evidence": "Google DeepMind says AlphaGo showed that AI could search spaces as vast as those in science, so the lab turned to protein folding, which led to AlphaFold 2.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.85,
-        "citation": "Causari curated baseline — cross-domain depth"
+        "type": "primary",
+        "reliability": 0.95,
+        "citation": "Google DeepMind, AlphaGo at 10: \"AlphaGo demonstrated the potential for AI […] We started by attempting to solve the protein folding problem\"",
+        "url": "https://deepmind.google/blog/10-years-of-alphago/"
       }
     ],
     "contributedBy": "system",
@@ -8128,13 +7765,14 @@
     "fromEvent": "gpt3",
     "toEvent": "github_copilot",
     "relationship": "enabled",
-    "confidence": 0.85,
+    "confidence": 0.82,
     "evidence": "GitHub Copilot was powered by OpenAI Codex, a GPT-3 descendant fine-tuned on public source code.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.85,
-        "citation": "Causari curated baseline — cross-domain depth"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "The GitHub Blog, 22 March 2023, GitHub Copilot X: \"GitHub Copilot, the world's first at-scale generative AI development tool made with OpenAI's Codex model, a descendent of GPT-3.\"",
+        "url": "https://blog.github.com/news-insights/product-news/github-copilot-x-the-ai-powered-developer-experience/"
       }
     ],
     "contributedBy": "system",
@@ -8183,13 +7821,14 @@
     "fromEvent": "sqlite",
     "toEvent": "android",
     "relationship": "enabled",
-    "confidence": 0.7,
-    "evidence": "SQLite ships as Android's built-in local datastore, making embedded SQL the default persistence layer for Android apps.",
+    "confidence": 0.82,
+    "evidence": "Android ships SQLite database APIs in its android.database.sqlite package, so apps can store structured data on the device.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.85,
-        "citation": "Causari curated baseline — cross-domain depth"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Android Developers, Save data using SQLite: \"The APIs you'll need to use a database on Android are available in the android.database.sqlite package.\"",
+        "url": "https://developer.android.com/training/data-storage/sqlite?hl=en"
       }
     ],
     "contributedBy": "system",
@@ -8201,13 +7840,14 @@
     "fromEvent": "sqlite",
     "toEvent": "iphone",
     "relationship": "enabled",
-    "confidence": 0.65,
-    "evidence": "iOS bundles SQLite as the engine beneath Core Data, making it the de facto local store for iPhone apps.",
+    "confidence": 0.82,
+    "evidence": "Many of the native applications Apple ships on iOS devices such as the iPhone use SQLite.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.85,
-        "citation": "Causari curated baseline — cross-domain depth"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "SQLite, Well-Known Users of SQLite: \"Apple uses SQLite in many (most?) of the native applications […] on iOS devices such as iPhones and iPods.\"",
+        "url": "https://www.sqlite.org/famous.html"
       }
     ],
     "contributedBy": "system",
@@ -9350,6 +8990,81 @@
         "reliability": 0.98
       }
     ],
+    "scope": "world"
+  },
+  {
+    "id": "tensorflow--enabled-->transformer",
+    "fromEvent": "tensorflow",
+    "toEvent": "transformer",
+    "relationship": "enabled",
+    "confidence": 0.82,
+    "evidence": "The Transformer's authors trained and evaluated their models with Tensor2Tensor, a library that Google built on TensorFlow.",
+    "sources": [
+      {
+        "type": "academic",
+        "reliability": 0.95,
+        "citation": "Vaswani et al., 2017, Attention Is All You Need: \"The code we used to train and evaluate our models is available at https://github.com/tensorflow/tensor2tensor\"",
+        "url": "https://arxiv.org/html/1706.03762v7"
+      },
+      {
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Łukasz Kaiser, Google Research Blog, 19 June 2017: \"Tensor2Tensor (T2T), an open-source system for training deep learning models in TensorFlow\"",
+        "url": "https://research.google/blog/accelerating-deep-learning-research-with-the-tensor2tensor-library/"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world"
+  },
+  {
+    "id": "aws--enabled-->imagenet",
+    "fromEvent": "aws",
+    "toEvent": "imagenet",
+    "relationship": "enabled",
+    "confidence": 0.75,
+    "evidence": "ImageNet's images were sorted and labelled by workers hired through Amazon Mechanical Turk, a marketplace that ran under Amazon Web Services.",
+    "sources": [
+      {
+        "type": "wikipedia",
+        "reliability": 0.85,
+        "citation": "Wikipedia, ImageNet: \"They used Amazon Mechanical Turk to help with the classification of images.\"",
+        "url": "https://en.wikipedia.org/wiki/ImageNet"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.85,
+        "citation": "Wikipedia, Amazon Mechanical Turk: \"It was operated under Amazon Web Services and owned by Amazon\"",
+        "url": "https://en.wikipedia.org/wiki/Amazon_Mechanical_Turk"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world"
+  },
+  {
+    "id": "vscode--inspired-->mcp_protocol",
+    "fromEvent": "vscode",
+    "toEvent": "mcp_protocol",
+    "relationship": "inspired",
+    "confidence": 0.68,
+    "evidence": "MCP's specification says it takes some inspiration from the Language Server Protocol, which was first developed for Visual Studio Code.",
+    "sources": [
+      {
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Model Context Protocol, specification 2025-06-18: \"MCP takes some inspiration from the Language Server Protocol, which standardizes how to add support for programming languages\"",
+        "url": "https://modelcontextprotocol.io/specification/2025-06-18"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.85,
+        "citation": "Wikipedia, Language Server Protocol: \"LSP was originally developed for Microsoft Visual Studio Code and is now an open standard.\"",
+        "url": "https://en.wikipedia.org/wiki/Language_Server_Protocol"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
     "scope": "world"
   }
 ]
