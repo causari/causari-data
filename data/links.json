@@ -6028,17 +6028,23 @@
     "scope": "world"
   },
   {
-    "id": "huggingface_hub--caused-->transformers_lib",
-    "fromEvent": "huggingface_hub",
-    "toEvent": "transformers_lib",
-    "relationship": "caused",
-    "confidence": 0.92,
-    "evidence": "The Hub is the distribution platform for the models that transformers library loads. `model = AutoModel.from_pretrained(\"bert-base-uncased\")` downloads from the Hub. Hub + Library are one ecosystem.",
+    "id": "transformers_lib--enabled-->huggingface_hub",
+    "fromEvent": "transformers_lib",
+    "toEvent": "huggingface_hub",
+    "relationship": "enabled",
+    "confidence": 0.8,
+    "evidence": "Kirupa records that the library was renamed transformers in September 2019, public model uploads opened in December 2019, and in November 2020 each model got its own Git repository, which the page calls the start of the Hub as it works today. The library therefore preceded the Hub and was a precondition for it.",
     "sources": [
       {
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — AI tooling"
+      },
+      {
+        "type": "independent-review",
+        "reliability": 0.85,
+        "citation": "Kirupa, What is Hugging Face: the library became transformers in September 2019; public model uploads opened in December 2019; each model got its own Git repository in November 2020, called the start of the Hub as known today.",
+        "url": "https://www.kirupa.com/ai_fundamentals/what_is_hugging_face.htm"
       }
     ],
     "contributedBy": "system",
