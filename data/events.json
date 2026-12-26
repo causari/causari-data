@@ -9755,13 +9755,12 @@
     "sources": [
       {
         "type": "primary",
-        "citation": "Borri, Cheremukhin, Liu and Tsyvinski, The Rise of Agents and the Labor Market (arXiv preprint): \"greater market-implied exposure to agentic AI predicts slower subsequent growth in job postings\"",
+        "citation": "arXiv abstract, Borri, Cheremukhin, Liu and Tsyvinski, The Rise of Agents and the Labor Market: \"greater market-implied exposure to agentic AI predicts slower subsequent growth in job postings\"",
         "url": "https://arxiv.org/abs/2611.27210"
       },
       {
-        "type": "academic",
-        "reliability": 0.95,
-        "citation": "Borri, Cheremukhin, Liu and Tsyvinski, The Rise of Agents and the Labor Market (v3): \"Our measure of agentic exposure is constructed using stock returns and not firms’ own use of agentic tokens.\"",
+        "type": "primary",
+        "citation": "arXiv full text (v3), Borri, Cheremukhin, Liu and Tsyvinski, The Rise of Agents and the Labor Market: \"Our measure of agentic exposure is constructed using stock returns and not firms’ own use of agentic tokens.\"",
         "url": "https://arxiv.org/html/2611.27210v3"
       }
     ],
