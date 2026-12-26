@@ -157,7 +157,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, Printing press: \"invented by the German goldsmith Johannes Gutenberg around 1440\"",
+        "citation": "Wikipedia, Printing press: \"The printing press was invented by the German goldsmith Johannes Gutenberg around 1440\"",
         "url": "https://en.wikipedia.org/wiki/Printing_press"
       }
     ]
@@ -192,7 +192,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, Renaissance: \"lasting from the 14th century to the 17th century\"",
+        "citation": "Wikipedia, Renaissance: \"It is variously defined as covering the 15th and 16th centuries\"",
         "url": "https://en.wikipedia.org/wiki/Renaissance"
       }
     ]
@@ -227,7 +227,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, Industrial Revolution: \"Beginning in Great Britain around 1760\"",
+        "citation": "Wikipedia, Industrial Revolution: \"This article is about the 1760–1840 agrarian to industrial era shift.\"",
         "url": "https://en.wikipedia.org/wiki/Industrial_Revolution"
       }
     ]
@@ -296,7 +296,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, General relativity: \"in November 1915 of what are known as the Einstein field equations\"",
+        "citation": "Wikipedia, General relativity: \"After numerous detours and false starts, his work culminated in the presentation […] in November 1915 of what are known as the Einstein field equations\"",
         "url": "https://en.wikipedia.org/wiki/General_relativity"
       }
     ]
@@ -361,7 +361,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, Nucleic acid double helix: \"first published in the journal Nature by James Watson and Francis Crick in 1953\"",
+        "citation": "Wikipedia, Nucleic acid double helix: \"The double-helix model of DNA structure was first published in the journal Nature by James Watson and Francis Crick in 1953\"",
         "url": "https://en.wikipedia.org/wiki/Nucleic_acid_double_helix"
       }
     ]
@@ -395,7 +395,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, ARPANET: \"Early packet switching network (1969–1990)\"",
+        "citation": "Wikipedia, ARPANET, infobox: \"Established 1969\"",
         "url": "https://en.wikipedia.org/wiki/ARPANET"
       }
     ]
@@ -428,7 +428,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, World Wide Web: \"First published 6 August 1991\"",
+        "citation": "Wikipedia, World Wide Web: \"The technology was released outside CERN to other research institutions starting in January 1991, and then to the whole Internet on 23 August 1991.\"",
         "url": "https://en.wikipedia.org/wiki/World_Wide_Web"
       }
     ]
@@ -497,7 +497,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, iPhone (1st generation): \"officially announced on January 9, 2007\"",
+        "citation": "Wikipedia, iPhone (1st generation): \"The original iPhone was introduced by Steve Jobs on January 9, 2007\"",
         "url": "https://en.wikipedia.org/wiki/IPhone_(1st_generation)"
       }
     ]
@@ -1291,7 +1291,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, Dartmouth workshop: \"The Dartmouth Summer Research Project on Artificial Intelligence was a 1956 summer workshop widely considered\"",
+        "citation": "Wikipedia, Dartmouth workshop: \"The Dartmouth Summer Research Project on Artificial Intelligence was a 1956 summer workshop.\"",
         "url": "https://en.wikipedia.org/wiki/Dartmouth_workshop"
       }
     ]
@@ -1427,7 +1427,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, Deep Blue (chess computer): \"before it faced Kasparov again in May 1997, when it won the six-game rematch\"",
+        "citation": "Wikipedia, Deep Blue (chess computer): \"In 1997, it underwent an upgrade, and in a six-game rematch it defeated Kasparov by winning two games and drawing three.\"",
         "url": "https://en.wikipedia.org/wiki/Deep_Blue_(chess_computer)"
       }
     ]
@@ -1495,7 +1495,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, AlexNet: \"ImageNet competition [ edit ] The version they used to enter the 2012 ImageNet competition was an ensemble of 7 AlexNets.\"",
+        "citation": "Wikipedia, AlexNet: \"The version they used to enter the 2012 ImageNet competition was an ensemble of 7 AlexNets.\"",
         "url": "https://en.wikipedia.org/wiki/AlexNet"
       }
     ]
@@ -1563,7 +1563,7 @@
       {
         "type": "paper",
         "reliability": 0.95,
-        "citation": "arXiv, BERT: Pre-training of Deep Bidirectional Transformers: \"It obtains new state-of-the-art results on eleven natural language processing tasks\"",
+        "citation": "arXiv, 11 October 2018, BERT: Pre-training of Deep Bidirectional Transformers: \"It obtains new state-of-the-art results on eleven natural language processing tasks\"",
         "url": "https://arxiv.org/abs/1810.04805"
       }
     ]
@@ -1596,7 +1596,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, GPT-2: \"full release of the 1.5-billion-parameter model on November 5, 2019.\"",
+        "citation": "Wikipedia, GPT-2: \"It was partially released in February 2019, followed by full release of the 1.5-billion-parameter model on November 5, 2019.\"",
         "url": "https://en.wikipedia.org/wiki/GPT-2"
       }
     ]
@@ -1631,7 +1631,7 @@
       {
         "type": "paper",
         "reliability": 0.95,
-        "citation": "arXiv, Language Models are Few-Shot Learners: \"an autoregressive language model with 175 billion parameters\"",
+        "citation": "arXiv, 28 May 2020, Language Models are Few-Shot Learners: \"Specifically, we train GPT-3, an autoregressive language model with 175 billion parameters, 10x more than any previous non-sparse language model\"",
         "url": "https://arxiv.org/abs/2005.14165"
       }
     ]
@@ -1665,7 +1665,7 @@
       {
         "type": "official",
         "reliability": 0.95,
-        "citation": "Google DeepMind, AlphaFold: a solution to a 50-year-old grand challenge in biology: \"a 50-year-old grand challenge in biology\"",
+        "citation": "Google DeepMind, 30 November 2020, AlphaFold: a solution to a 50-year-old grand challenge in biology: \"In a major scientific advance, the latest version of our AI system AlphaFold has been recognised as a solution to this grand challenge\"",
         "url": "https://deepmind.google/blog/alphafold-a-solution-to-a-50-year-old-grand-challenge-in-biology/"
       }
     ]
@@ -1849,7 +1849,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, Boolean algebra: \"set forth more fully in his An Investigation of the Laws of Thought (1854).\"",
+        "citation": "Wikipedia, Boolean algebra: \"Boolean algebra was introduced by George Boole […] and set forth more fully in his An Investigation of the Laws of Thought (1854).\"",
         "url": "https://en.wikipedia.org/wiki/Boolean_algebra"
       }
     ]
@@ -1950,7 +1950,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, Von Neumann architecture: \"written by John von Neumann in 1945\"",
+        "citation": "Wikipedia, Von Neumann architecture: \"In 1945, Professor J. von Neumann […] issued on behalf of a group of his co-workers, a report on the logical design of digital computers.\"",
         "url": "https://en.wikipedia.org/wiki/Von_Neumann_architecture"
       }
     ]
@@ -1984,7 +1984,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, Transistor: \"a point-contact transistor invented in 1947 by physicists John Bardeen , Walter Brattain , and William Shockley at Bell Labs\"",
+        "citation": "Wikipedia, Transistor: \"The first working device was a point-contact transistor invented in 1947 by physicists John Bardeen, Walter Brattain, and William Shockley at Bell Labs\"",
         "url": "https://en.wikipedia.org/wiki/Transistor"
       }
     ]
@@ -2019,7 +2019,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, A Mathematical Theory of Communication: \"published in Bell System Technical Journal in 1948\"",
+        "citation": "Wikipedia, A Mathematical Theory of Communication: \"A Mathematical Theory of Communication is an article by mathematician Claude Shannon published in Bell System Technical Journal in 1948.\"",
         "url": "https://en.wikipedia.org/wiki/A_Mathematical_Theory_of_Communication"
       }
     ]
@@ -2052,7 +2052,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, Fortran: \"the first FORTRAN compiler delivered in April 1957.\"",
+        "citation": "Wikipedia, Fortran: \"The first manual for FORTRAN appeared in October 1956 […] the first FORTRAN compiler delivered in April 1957.\"",
         "url": "https://en.wikipedia.org/wiki/Fortran"
       }
     ]
@@ -2085,7 +2085,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, Integrated circuit: \"the first working example of an integrated circuit on 12 September 1958\"",
+        "citation": "Wikipedia, Integrated circuit: \"Kilby recorded his initial ideas concerning the integrated circuit in July 1958\"",
         "url": "https://en.wikipedia.org/wiki/Integrated_circuit"
       }
     ]
@@ -2119,7 +2119,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, COBOL: \"COBOL's design was started in 1959 by\"",
+        "citation": "Wikipedia, COBOL: \"COBOL's design was started in 1959 by CODASYL and was partly based on the programming language FLOW-MATIC, designed by Grace Hopper.\"",
         "url": "https://en.wikipedia.org/wiki/COBOL"
       }
     ]
@@ -2153,7 +2153,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, Compatible Time-Sharing System: \"in November 1961.\"",
+        "citation": "Wikipedia, Compatible Time-Sharing System: \"CTSS was first demonstrated on MIT's modified IBM 709 in November 1961.\"",
         "url": "https://en.wikipedia.org/wiki/Compatible_Time-Sharing_System"
       }
     ]
@@ -2220,7 +2220,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, Unix: \"the development of which started in 1969\"",
+        "citation": "Wikipedia, Unix: \"Unix […] is a family of multitasking, multi-user computer operating systems that derive from the original AT&T Unix, the development of which started in 1969\"",
         "url": "https://en.wikipedia.org/wiki/Unix"
       }
     ]
@@ -2254,7 +2254,7 @@
       {
         "type": "official",
         "reliability": 0.95,
-        "citation": "IBM Research, A Relational Model of Data for Large Shared Data Banks: \"A Relational Model of Data for Large Shared Data Banks\"",
+        "citation": "IBM Research, 1 June 1970, A Relational Model of Data for Large Shared Data Banks: \"Future users of large data banks must be protected from having to know how the data is organized in the machine\"",
         "url": "https://research.ibm.com/publications/a-relational-model-of-data-for-large-shared-data-banks"
       }
     ]
@@ -2287,7 +2287,7 @@
       {
         "type": "official",
         "reliability": 0.95,
-        "citation": "Dennis M. Ritchie, Bell Labs, The Development of the C Language: \"the most creative period occurred during 1972\"",
+        "citation": "Dennis M. Ritchie, Bell Labs, The Development of the C Language: \"C came into being in the years 1969-1973 […] the most creative period occurred during 1972.\"",
         "url": "https://www.nokia.com/bell-labs/about/dennis-m-ritchie/chist.html"
       }
     ]
@@ -2320,7 +2320,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, Ethernet: \"In a 12-page memo written on May 22, 1973, Metcalfe named the concept \"The Ether Network.\"\"",
+        "citation": "Wikipedia, Ethernet: \"In a 12-page memo written on May 22, 1973, Metcalfe named the concept The Ether Network.\"",
         "url": "https://en.wikipedia.org/wiki/Ethernet"
       }
     ]
@@ -2388,7 +2388,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, IBM Personal Computer: \"Released on August 12, 1981\"",
+        "citation": "Wikipedia, IBM Personal Computer: \"Released on August 12, 1981, it was created by a team of engineers and designers at International Business Machines (IBM)\"",
         "url": "https://en.wikipedia.org/wiki/IBM_Personal_Computer"
       }
     ]
@@ -2422,7 +2422,7 @@
       {
         "type": "official",
         "reliability": 0.95,
-        "citation": "RFC Editor, RFC 801 NCP/TCP Transition Plan: \"complete switch over from the NCP to IP/TCP by 1 January 1983\"",
+        "citation": "RFC Editor, RFC 801 NCP/TCP Transition Plan: \"The goal is to make a complete switch over from the NCP to IP/TCP by 1 January 1983.\"",
         "url": "https://www.rfc-editor.org/rfc/rfc801"
       }
     ]
@@ -2457,7 +2457,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, GNU Project: \"announced by Richard Stallman on September 27, 1983\"",
+        "citation": "Wikipedia, GNU Project: \"The GNU Project […] is a free software, mass collaboration project announced by Richard Stallman on September 27, 1983.\"",
         "url": "https://en.wikipedia.org/wiki/GNU_Project"
       }
     ]
@@ -2559,7 +2559,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, Linux kernel: \"Linus Torvalds Release 0.02 (5 October 1991\"",
+        "citation": "Wikipedia, Linux kernel: \"On 5 October 1991, Torvalds announced the first official version of Linux, version 0.02.\"",
         "url": "https://en.wikipedia.org/wiki/Linux_kernel"
       }
     ]
@@ -2659,7 +2659,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, JavaScript: \"Created by Brendan Eich in 1995\"",
+        "citation": "Wikipedia, JavaScript: \"in 1995, Netscape decided to add a programming language to Navigator.\"",
         "url": "https://en.wikipedia.org/wiki/JavaScript"
       }
     ]
@@ -2727,7 +2727,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, PageRank: \"In the same year PageRank was introduced (1998), Jon Kleinberg published his work on HITS .\"",
+        "citation": "Wikipedia, PageRank: \"Rajeev Motwani and Terry Winograd co-authored with Page and Brin the first paper about the project, describing PageRank […] published in 1998.\"",
         "url": "https://en.wikipedia.org/wiki/PageRank"
       }
     ]
@@ -2862,7 +2862,7 @@
       {
         "type": "official",
         "reliability": 0.95,
-        "citation": "Amazon Web Services, Announcing Amazon Elastic Compute Cloud (Amazon EC2) - beta: \"provides resizable compute capacity in the cloud\"",
+        "citation": "Amazon Web Services, 24 August 2006, Announcing Amazon Elastic Compute Cloud (Amazon EC2) - beta: \"Amazon Elastic Compute Cloud (Amazon EC2) is a web service that provides resizable compute capacity in the cloud\"",
         "url": "https://aws.amazon.com/about-aws/whats-new/2006/08/24/announcing-amazon-elastic-compute-cloud-amazon-ec2---beta/"
       }
     ]
@@ -2896,7 +2896,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, GitHub: \"The site was launched in April 2008 by Tom Preston-Werner , Chris Wanstrath , P. J. Hyett , and Scott Chacon\"",
+        "citation": "Wikipedia, GitHub: \"The site was launched in April 2008 by Tom Preston-Werner, Chris Wanstrath, P. J. Hyett, and Scott Chacon\"",
         "url": "https://en.wikipedia.org/wiki/GitHub"
       }
     ]
@@ -2930,7 +2930,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, Stack Overflow: \"Created in 2008 by Jeff Atwood and Joel Spolsky\"",
+        "citation": "Wikipedia, Stack Overflow: \"On 15 September 2008 it was announced that the public beta version was in session\"",
         "url": "https://en.wikipedia.org/wiki/Stack_Overflow"
       }
     ]
@@ -3033,7 +3033,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, NoSQL: \"reintroduced the term NoSQL in early 2009\"",
+        "citation": "Wikipedia, NoSQL: \"Johan Oskarsson, then a developer at Last.fm, reintroduced the term NoSQL in early 2009\"",
         "url": "https://en.wikipedia.org/wiki/NoSQL"
       }
     ]
@@ -3212,7 +3212,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, Kubernetes: \"Release 0.2 [ 1 ] / 9 September 2014\"",
+        "citation": "Wikipedia, Kubernetes: \"Kubernetes was announced by Google on June 6, 2014.\"",
         "url": "https://en.wikipedia.org/wiki/Kubernetes"
       }
     ]
@@ -3314,7 +3314,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, GraphQL: \"released a draft specification and reference implementation as open source in 2015.\"",
+        "citation": "Wikipedia, GraphQL: \"Facebook started GraphQL development in 2012 and released a draft specification and reference implementation as open source in 2015.\"",
         "url": "https://en.wikipedia.org/wiki/GraphQL"
       }
     ]
@@ -3382,7 +3382,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, WebSocket: \"was finalized under Ian Fette in December 2011.\"",
+        "citation": "Wikipedia, WebSocket: \"the RFC 6455 was finalized under Ian Fette in December 2011.\"",
         "url": "https://en.wikipedia.org/wiki/WebSocket"
       }
     ]
@@ -3418,7 +3418,7 @@
       {
         "type": "official",
         "reliability": 0.95,
-        "citation": "Anthropic, Introducing the Model Context Protocol: \"Today, we're open-sourcing the Model Context Protocol (MCP)\"",
+        "citation": "Anthropic, 25 November 2024, Introducing the Model Context Protocol: \"Today, we're open-sourcing the Model Context Protocol (MCP), a new standard for connecting AI assistants to the systems where data lives\"",
         "url": "https://www.anthropic.com/news/model-context-protocol"
       }
     ]
@@ -3452,7 +3452,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, Microservices: \"(28 August 2014)\"",
+        "citation": "Wikipedia, Microservices, 28 August 2014: \"In software engineering, a microservice architecture is an architectural pattern that organizes an application into a collection of loosely coupled, fine-grained services\"",
         "url": "https://en.wikipedia.org/wiki/Microservices"
       }
     ]
@@ -3486,7 +3486,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, Sass (style sheet language): \"implementation created in 2006\"",
+        "citation": "Wikipedia, Sass (style sheet language), infobox: \"First appeared November 28, 2006\"",
         "url": "https://en.wikipedia.org/wiki/Sass_(style_sheet_language)"
       }
     ]
@@ -3520,7 +3520,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, Bootstrap (front-end framework): \"released as an open-source project on August 19, 2011\"",
+        "citation": "Wikipedia, Bootstrap (front-end framework): \"It was renamed from Twitter Blueprint to Twitter Bootstrap and released as an open-source project on August 19, 2011.\"",
         "url": "https://en.wikipedia.org/wiki/Bootstrap_(front-end_framework)"
       }
     ]
@@ -3554,7 +3554,7 @@
       {
         "type": "news",
         "reliability": 0.9,
-        "citation": "Laravel News, Tailwind CSS Launches Its First Public Release: \"Published November 1, 2017 Yesterday the first public release of Tailwind CSS was released as version 0.1.0\"",
+        "citation": "Laravel News, 1 November 2017, Tailwind CSS Launches Its First Public Release: \"Yesterday the first public release of Tailwind CSS was released as version 0.1.0\"",
         "url": "https://laravel-news.com/tailwind-css-public-release"
       }
     ]
@@ -3690,7 +3690,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, AngularJS: \"October 20, 2010\"",
+        "citation": "Wikipedia, AngularJS, infobox: \"Release October 20, 2010\"",
         "url": "https://en.wikipedia.org/wiki/AngularJS"
       }
     ]
@@ -3894,7 +3894,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, Babel (transcompiler): \"Original author Sebastian McKenzie Developer Contributors Release September 28, 2014\"",
+        "citation": "Wikipedia, Babel (transcompiler), infobox: \"Release September 28, 2014\"",
         "url": "https://en.wikipedia.org/wiki/Babel_(transcompiler)"
       }
     ]
@@ -3929,7 +3929,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, Vite: \"Original author Evan You Developer VoidZero Inc Release 20 April 2020\"",
+        "citation": "Wikipedia, Vite, infobox: \"Release 20 April 2020\"",
         "url": "https://en.wikipedia.org/wiki/Vite_(software)"
       }
     ]
@@ -4031,7 +4031,7 @@
       {
         "type": "official",
         "reliability": 0.95,
-        "citation": "Svelte, What's the deal with SvelteKit?: \"SvelteKit fully embraces the serverless paradigm, and will launch with support for all the major serverless providers\"",
+        "citation": "Svelte, 5 November 2020, What's the deal with SvelteKit?: \"SvelteKit fully embraces the serverless paradigm, and will launch with support for all the major serverless providers\"",
         "url": "https://svelte.dev/blog/whats-the-deal-with-sveltekit"
       }
     ]
@@ -4066,7 +4066,7 @@
       {
         "type": "official",
         "reliability": 0.95,
-        "citation": "Remix, Seed Funding for Remix: \"October 11, 2021 Seed Funding for Remix Michael Jackson Co-Founder Ryan Florence Co-Founder Today we are happy to announce $3M in funding for Remix\"",
+        "citation": "Remix, 11 October 2021, Seed Funding for Remix: \"Today we are happy to announce $3M in funding for Remix, the framework that helps you build better websites.\"",
         "url": "https://remix.run/blog/seed-funding-for-remix"
       }
     ]
@@ -4100,7 +4100,7 @@
       {
         "type": "official",
         "reliability": 0.95,
-        "citation": "Astro, Introducing Astro: Ship Less JavaScript: \"Astro renders your entire page to static HTML, removing all JavaScript from your final build by default.\"",
+        "citation": "Astro, 8 June 2021, Introducing Astro: Ship Less JavaScript: \"Astro renders your entire page to static HTML, removing all JavaScript from your final build by default.\"",
         "url": "https://astro.build/blog/introducing-astro/"
       }
     ]
@@ -4280,7 +4280,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, Progressive web app: \"In 2015, designer Frances Berriman and\"",
+        "citation": "Wikipedia, Progressive web app: \"In 2015, designer Frances Berriman and Google Chrome engineer Alex Russell coined the term progressive web apps\"",
         "url": "https://en.wikipedia.org/wiki/Progressive_web_app"
       }
     ]
@@ -4381,7 +4381,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, Electron (software framework): \"Release 15 July 2013\"",
+        "citation": "Wikipedia, Electron (software framework), infobox: \"Release 15 July 2013\"",
         "url": "https://en.wikipedia.org/wiki/Electron_(software_framework)"
       }
     ]
@@ -4483,7 +4483,7 @@
       {
         "type": "official",
         "reliability": 0.95,
-        "citation": "James Long, A Prettier JavaScript Formatter: \"January 10, 2017 Today I am announcing prettier , a JavaScript formatter\"",
+        "citation": "James Long, 10 January 2017, A Prettier JavaScript Formatter: \"Today I am announcing prettier, a JavaScript formatter inspired by refmt\"",
         "url": "https://archive.jlongster.com/A-Prettier-Formatter"
       }
     ]
@@ -4590,7 +4590,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, JAMstack: \"stands for JavaScript , API and Markup (generated by a static site generator ) and was coined by Mathias (Matt) Biilmann, CEO of Netlify , in 2015.\"",
+        "citation": "Wikipedia, JAMstack: \"JAM stands for JavaScript, API and Markup […] and was coined by Mathias (Matt) Biilmann, CEO of Netlify, in 2015.\"",
         "url": "https://en.wikipedia.org/wiki/JAMstack"
       }
     ]
@@ -4730,7 +4730,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, nginx: \"created by Russian developer Igor Sysoev and publicly released in 2004.\"",
+        "citation": "Wikipedia, nginx: \"The software was created by Russian developer Igor Sysoev and publicly released in 2004.\"",
         "url": "https://en.wikipedia.org/wiki/Nginx"
       }
     ]
@@ -4765,7 +4765,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, HAProxy: \"Original author Willy Tarreau Release December 16, 2001\"",
+        "citation": "Wikipedia, HAProxy, infobox: \"Release December 16, 2001\"",
         "url": "https://en.wikipedia.org/wiki/HAProxy"
       }
     ]
@@ -4835,7 +4835,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, Apache Kafka: \"Original author LinkedIn Developer Apache Software Foundation Release January 2011\"",
+        "citation": "Wikipedia, Apache Kafka: \"Kafka was originally developed at LinkedIn, and was subsequently open sourced in early 2011.\"",
         "url": "https://en.wikipedia.org/wiki/Apache_Kafka"
       }
     ]
@@ -4870,7 +4870,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, Redis: \"Release February 26, 2009\"",
+        "citation": "Wikipedia, Redis: \"The project was developed and maintained by Salvatore Sanfilippo, starting in 2009.\"",
         "url": "https://en.wikipedia.org/wiki/Redis"
       }
     ]
@@ -4905,7 +4905,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, Jenkins (software): \"was renamed in 2011 after a dispute with Oracle\"",
+        "citation": "Wikipedia, Jenkins (software): \"The Jenkins project was originally named Hudson, and was renamed in 2011 after a dispute with Oracle\"",
         "url": "https://en.wikipedia.org/wiki/Jenkins_(software)"
       }
     ]
@@ -5010,7 +5010,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, Ansible (software): \"Originally written by Michael DeHaan in 2012\"",
+        "citation": "Wikipedia, Ansible (software): \"Originally written by Michael DeHaan in 2012, and acquired by Red Hat in 2015, Ansible is designed to configure both Unix-like systems\"",
         "url": "https://en.wikipedia.org/wiki/Ansible_(software)"
       }
     ]
@@ -5081,7 +5081,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, Grafana: \"released Grafana in January 2014\"",
+        "citation": "Wikipedia, Grafana: \"Torkel Ödegaard released Grafana in January 2014 as an outgrowth of work on Graphite at Orbitz.\"",
         "url": "https://en.wikipedia.org/wiki/Grafana"
       }
     ]
@@ -5185,7 +5185,7 @@
       {
         "type": "official",
         "reliability": 0.95,
-        "citation": "Google Open Source Blog, OpenTelemetry: The Merger of OpenCensus and OpenTracing: \"OpenTracing and OpenCensus are merging to form OpenTelemetry\"",
+        "citation": "Google Open Source Blog, 21 May 2019, OpenTelemetry: The Merger of OpenCensus and OpenTracing: \"OpenTracing and OpenCensus are merging to form OpenTelemetry\"",
         "url": "https://opensource.googleblog.com/2019/05/opentelemetry-merger-of-opencensus-and.html"
       }
     ]
@@ -5257,7 +5257,7 @@
       {
         "type": "official",
         "reliability": 0.95,
-        "citation": "Istio, Istio 0.1 announcement: \"May 24, 2017 Google, IBM, and Lyft are proud to announce the first public release of Istio\"",
+        "citation": "Istio, 24 May 2017, Istio 0.1 announcement: \"Google, IBM, and Lyft are proud to announce the first public release of Istio\"",
         "url": "https://istio.io/blog/2017/0.1-announcement/"
       }
     ]
@@ -5328,7 +5328,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, Helm (package manager): \"Helm began in 2015 as\"",
+        "citation": "Wikipedia, Helm (package manager): \"Helm began in 2015 as Helm Classic, a project started at a hackathon hosted by Deis and introduced at the inaugural KubeCon.\"",
         "url": "https://en.wikipedia.org/wiki/Helm_(package_manager)"
       }
     ]
@@ -5363,7 +5363,7 @@
       {
         "type": "official",
         "reliability": 0.95,
-        "citation": "Red Hat, Red Hat and Intuit Join Forces on Argo Project: \"in January 2018\"",
+        "citation": "Red Hat, Red Hat and Intuit Join Forces on Argo Project: \"Argo CD, open sourced by Intuit in January 2018, is also an incubation-level project within the Cloud Native Computing Foundation.\"",
         "url": "https://www.redhat.com/en/about/press-releases/red-hat-and-intuit-join-forces-argo-project-extending-gitops-community-innovation-better-manage-multi-cluster-cloud-native-applications-scale"
       }
     ]
@@ -5399,7 +5399,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, etcd: \"it was first announced in June of 2013.\"",
+        "citation": "Wikipedia, etcd: \"etcd was originally developed as part of the CoreOS project, it was first announced in June of 2013.\"",
         "url": "https://en.wikipedia.org/wiki/Etcd"
       }
     ]
@@ -5434,7 +5434,7 @@
       {
         "type": "official",
         "reliability": 0.95,
-        "citation": "Docker, Introducing containerd: \"Today Docker is spinning out its core container runtime functionality into a standalone component, incorporating it into a separate project called containerd\"",
+        "citation": "Docker, 14 December 2016, Introducing containerd: \"Today Docker is spinning out its core container runtime functionality into a standalone component, incorporating it into a separate project called containerd\"",
         "url": "https://www.docker.com/blog/introducing-containerd/"
       }
     ]
@@ -5470,7 +5470,7 @@
       {
         "type": "official",
         "reliability": 0.95,
-        "citation": "Joe Duffy, Hello, Pulumi!: \"Today we launched Pulumi, a new open source cloud development platform.\"",
+        "citation": "Joe Duffy, 18 June 2018, Hello, Pulumi!: \"Today we launched Pulumi, a new open source cloud development platform.\"",
         "url": "https://joeduffyblog.com/2018/06/18/hello-pulumi/"
       }
     ]
@@ -5542,7 +5542,7 @@
       {
         "type": "news",
         "reliability": 0.9,
-        "citation": "SD Times, HashiCorp launches Vault: \"April 29, 2015 HashiCorp, a leader in the DevOps marketplace, has released Vault, a unified solution for secure key and secret management\"",
+        "citation": "SD Times, 29 April 2015, HashiCorp launches Vault: \"HashiCorp, a leader in the DevOps marketplace, has released Vault, a unified solution for secure key and secret management\"",
         "url": "https://sdtimes.com/hashicorp-launches-a-key-and-secret-manager-to-improve-and-simplify-modern-enterprise-security/"
       }
     ]
@@ -5579,7 +5579,7 @@
       {
         "type": "official",
         "reliability": 0.95,
-        "citation": "Cloudflare Blog, Happy Second Birthday CloudFlare!: \"On September 27, 2010, CloudFlare launched\"",
+        "citation": "Cloudflare Blog, Happy Second Birthday CloudFlare!: \"On September 27, 2010, CloudFlare launched and so we think of today as our birthday.\"",
         "url": "https://blog.cloudflare.com/happy-birthday-cloudflare/"
       }
     ]
@@ -5615,7 +5615,7 @@
       {
         "type": "official",
         "reliability": 0.95,
-        "citation": "Cloudflare Blog, Introducing Cloudflare Workers: \"You'll soon be able to deploy JavaScript to Cloudflare's edge\"",
+        "citation": "Cloudflare Blog, 29 September 2017, Introducing Cloudflare Workers: \"You'll soon be able to deploy JavaScript to Cloudflare's edge\"",
         "url": "https://blog.cloudflare.com/introducing-cloudflare-workers/"
       }
     ]
@@ -5755,7 +5755,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, PagerDuty: \"The company was founded 2009 in Toronto, Ontario, by\"",
+        "citation": "Wikipedia, PagerDuty: \"The company was founded 2009 in Toronto, Ontario, by University of Waterloo graduates Alex Solomon, Andrew Miklas, and Baskar Puvanathasan.\"",
         "url": "https://en.wikipedia.org/wiki/PagerDuty"
       }
     ]
@@ -5791,7 +5791,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, eBPF: \"March 2014 David S. Miller , primary maintainer of the Linux networking stack, accepted the rework of the old in-kernel BPF interpreter .\"",
+        "citation": "Wikipedia, eBPF: \"March 2014 David S. Miller, primary maintainer of the Linux networking stack, accepted the rework of the old in-kernel BPF interpreter.\"",
         "url": "https://en.wikipedia.org/wiki/EBPF"
       }
     ]
@@ -5896,7 +5896,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, MongoDB: \"Released in February 2009 by 10gen (now MongoDB Inc. ), it supports features like sharding , replication , and ACID transactions (from version 4.0).\"",
+        "citation": "Wikipedia, MongoDB: \"Released in February 2009 by 10gen (now MongoDB Inc.), it supports features like sharding, replication, and ACID transactions (from version 4.0).\"",
         "url": "https://en.wikipedia.org/wiki/MongoDB"
       }
     ]
@@ -5966,7 +5966,7 @@
       {
         "type": "official",
         "reliability": 0.95,
-        "citation": "All Things Distributed, Amazon DynamoDB: \"Today is a very exciting day as we release Amazon DynamoDB , a fast, highly reliable and cost-effective NoSQL database service\"",
+        "citation": "All Things Distributed, 18 January 2012, Amazon DynamoDB: \"Today is a very exciting day as we release Amazon DynamoDB, a fast, highly reliable and cost-effective NoSQL database service\"",
         "url": "https://www.allthingsdistributed.com/2012/01/amazon-dynamodb.html"
       }
     ]
@@ -6035,7 +6035,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, Neo4j: \"founded in 2007 in Sweden as an open source project by Emil Eifrem\"",
+        "citation": "Wikipedia, Neo4j: \"The company was founded in 2007 in Sweden as an open source project by Emil Eifrem, Johan Svensson, and Peter Neubauer\"",
         "url": "https://en.wikipedia.org/wiki/Neo4j"
       }
     ]
@@ -6218,7 +6218,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, ClickHouse: \"available as open source in 2016\"",
+        "citation": "Wikipedia, ClickHouse, infobox: \"Release June 15, 2016\"",
         "url": "https://en.wikipedia.org/wiki/ClickHouse"
       }
     ]
@@ -6321,7 +6321,7 @@
       {
         "type": "news",
         "reliability": 0.9,
-        "citation": "TechCrunch, Supabase raises $6M for its open-source Firebase alternative: \"December 15, 2020 Supabase , a YC-incubated startup that offers developers an open-source alternative to Google's Firebase\"",
+        "citation": "TechCrunch, 15 December 2020, Supabase raises $6M: \"Supabase, a YC-incubated startup that offers developers an open-source alternative to Google's Firebase\"",
         "url": "https://techcrunch.com/2020/12/15/supabase-raises-6m-for-its-open-source-firebase-alternative/"
       }
     ]
@@ -6354,7 +6354,7 @@
       {
         "type": "official",
         "reliability": 0.95,
-        "citation": "PlanetScale, About us — PlanetScale: \"PlanetScale was founded in 2018 by the co-creators and maintainers of the\"",
+        "citation": "PlanetScale, About us — PlanetScale: \"PlanetScale was founded in 2018 by the co-creators and maintainers of the Vitess open source project.\"",
         "url": "https://planetscale.com/about"
       }
     ]
@@ -6388,7 +6388,7 @@
       {
         "type": "official",
         "reliability": 0.95,
-        "citation": "Tiger Data, When Boring is Awesome: \"Building a Scalable Time-Series Database on PostgreSQL By Ajay Kulkarni April 4th, 2017\"",
+        "citation": "Tiger Data, 4 April 2017, When Boring is Awesome: \"TimescaleDB is designed to just work, not wake you up at 3am.\"",
         "url": "https://www.tigerdata.com/blog/when-boring-is-awesome-building-a-scalable-time-series-database-on-postgresql-2900ea453ee2"
       }
     ]
@@ -6492,7 +6492,7 @@
       {
         "type": "official",
         "reliability": 0.95,
-        "citation": "Neon, SELECT 'Hello, World': \"scale down to 0 when the database is not in use\"",
+        "citation": "Neon, 15 June 2022, SELECT 'Hello, World': \"We have just launched Neon to provide you with the best Postgres experience in the cloud.\"",
         "url": "https://neon.com/blog/hello-world"
       }
     ]
@@ -6527,7 +6527,7 @@
       {
         "type": "official",
         "reliability": 0.95,
-        "citation": "Prisma, Prisma 2 Preview: \"We are excited to share the Prisma 2 Preview today.\"",
+        "citation": "Prisma, 18 June 2019, Prisma 2 Preview: \"We are excited to share the Prisma 2 Preview today.\"",
         "url": "https://www.prisma.io/blog/announcing-prisma-2-zq1s745db8i5"
       }
     ]
@@ -6595,7 +6595,7 @@
       {
         "type": "official",
         "reliability": 0.95,
-        "citation": "Redgate, Redgate Flyway Community: \"In continual development since 2010\"",
+        "citation": "Redgate, Redgate Flyway Community: \"In continual development since 2010, Redgate Flyway continues to be the industry standard\"",
         "url": "https://www.red-gate.com/products/flyway/community/"
       }
     ]
@@ -6664,7 +6664,7 @@
       {
         "type": "news",
         "reliability": 0.9,
-        "citation": "FOSDEM, Introduction of OSS Weaviate: \"FOSDEM 2019 - AMENDMENT Introduction of OSS Weaviate, the Decentralised Knowledge Graph\"",
+        "citation": "FOSDEM, 2 February 2019, Introduction of OSS Weaviate: \"Weaviate is an open source decentralized knowledge graph.\"",
         "url": "https://archive.fosdem.org/2019/schedule/event/graph_weaviate_knowledge_graph/"
       }
     ]
@@ -6700,7 +6700,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, CUDA: \"Developer Nvidia Release February 16, 2007\"",
+        "citation": "Wikipedia, CUDA: \"CUDA was created in 2004 and was officially released in 2007.\"",
         "url": "https://en.wikipedia.org/wiki/CUDA"
       }
     ]
@@ -6771,7 +6771,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, Keras: \"Original author François Chollet Developer ONEIROS Release 27 March 2015\"",
+        "citation": "Wikipedia, Keras, infobox: \"Release 27 March 2015\"",
         "url": "https://en.wikipedia.org/wiki/Keras"
       }
     ]
@@ -6807,7 +6807,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, TensorFlow: \"Release November 9, 2015\"",
+        "citation": "Wikipedia, TensorFlow, infobox: \"Release November 9, 2015\"",
         "url": "https://en.wikipedia.org/wiki/TensorFlow"
       }
     ]
@@ -6922,7 +6922,7 @@
       {
         "type": "news",
         "reliability": 0.9,
-        "citation": "TechCrunch, Hugging Face raises $15 million to build the definitive natural language processing library: \"December 17, 2019 Hugging Face has raised a $15 million funding round led by Lux Capital.\"",
+        "citation": "TechCrunch, 17 December 2019, Hugging Face raises $15 million: \"Hugging Face's open-source framework Transformers has been downloaded over a million times.\"",
         "url": "https://techcrunch.com/2019/12/17/hugging-face-raises-15-million-to-build-the-definitive-natural-language-processing-library/"
       }
     ]
@@ -6958,7 +6958,7 @@
       {
         "type": "official",
         "reliability": 0.95,
-        "citation": "OpenAI, OpenAI API: \"we are launching today in a private beta rather than general availability\"",
+        "citation": "OpenAI, 11 June 2020, OpenAI API: \"we are launching today in a private beta rather than general availability\"",
         "url": "https://openai.com/index/openai-api/"
       }
     ]
@@ -6993,7 +6993,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, Stable Diffusion: \"Release August 22, 2022\"",
+        "citation": "Wikipedia, Stable Diffusion: \"Stable Diffusion is a deep learning, text-to-image model released in 2022 based on diffusion techniques.\"",
         "url": "https://en.wikipedia.org/wiki/Stable_Diffusion"
       }
     ]
@@ -7064,7 +7064,7 @@
       {
         "type": "paper",
         "reliability": 0.95,
-        "citation": "arXiv, Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks: \"Submitted on 22 May 2020\"",
+        "citation": "arXiv, 22 May 2020, Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks: \"We introduce RAG models where the parametric memory is a pre-trained seq2seq model and the non-parametric memory is a dense vector index of Wikipedia\"",
         "url": "https://arxiv.org/abs/2005.11401"
       }
     ]
@@ -7137,7 +7137,7 @@
       {
         "type": "official",
         "reliability": 0.95,
-        "citation": "Databricks Blog, Introducing MLflow: Open ML Platform: \"MLflow Tracking is an API and UI for logging parameters, code versions, metrics and output files\"",
+        "citation": "Databricks Blog, 5 June 2018, Introducing MLflow: Open ML Platform: \"MLflow Tracking is an API and UI for logging parameters, code versions, metrics and output files\"",
         "url": "https://www.databricks.com/blog/2018/06/05/introducing-mlflow-an-open-source-machine-learning-platform.html"
       }
     ]
@@ -7172,7 +7172,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, Open Neural Network Exchange: \"In September 2017 it was renamed to ONNX and announced by Facebook and\"",
+        "citation": "Wikipedia, Open Neural Network Exchange: \"In September 2017 it was renamed to ONNX and announced by Facebook and Microsoft.\"",
         "url": "https://en.wikipedia.org/wiki/ONNX"
       }
     ]
@@ -7208,7 +7208,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, Llama (language model): \"was announced on February 24, 2023, via a blog post\"",
+        "citation": "Wikipedia, Llama (language model): \"The first version of Llama […] was announced on February 24, 2023, via a blog post\"",
         "url": "https://en.wikipedia.org/wiki/Llama_(language_model)"
       }
     ]
@@ -7243,7 +7243,7 @@
       {
         "type": "paper",
         "reliability": 0.95,
-        "citation": "arXiv, Efficient Memory Management for Large Language Model Serving with PagedAttention: \"[Submitted on 12 Sep 2023] Title: Efficient Memory Management for Large Language Model Serving with PagedAttention\"",
+        "citation": "arXiv, 12 September 2023, Efficient Memory Management for Large Language Model Serving with PagedAttention: \"On top of it, we build vLLM, an LLM serving system\"",
         "url": "https://arxiv.org/abs/2309.06180"
       }
     ]
@@ -7313,7 +7313,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, Cursor (code editor): \"led by the OpenAI Startup Fund, with angels including former GitHub CEO Nat Friedman and Dropbox co-founder Arash Ferdowsi in October 2023.\"",
+        "citation": "Wikipedia, Cursor (code editor): \"The startup announced an $8 million seed round […] in October 2023.\"",
         "url": "https://en.wikipedia.org/wiki/Cursor_(code_editor)"
       }
     ]
@@ -7349,7 +7349,7 @@
       {
         "type": "paper",
         "reliability": 0.95,
-        "citation": "arXiv, Ray: A Distributed Framework for Emerging AI Applications: \"Submitted on 16 Dec 2017\"",
+        "citation": "arXiv, 16 December 2017, Ray: A Distributed Framework for Emerging AI Applications: \"In this paper, we consider these requirements and present Ray\"",
         "url": "https://arxiv.org/abs/1712.05889"
       }
     ]
@@ -7384,7 +7384,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, Whisper (speech recognition system): \"Whisper is a machine learning model for speech recognition and transcription , created by OpenAI and first released as open-source software in September 2022.\"",
+        "citation": "Wikipedia, Whisper (speech recognition system): \"Whisper is a machine learning model for speech recognition and transcription, created by OpenAI and first released as open-source software in September 2022.\"",
         "url": "https://en.wikipedia.org/wiki/Whisper_(speech_recognition_system)"
       }
     ]
@@ -7456,7 +7456,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, Transport Layer Security: \"specifications (from 1994, 1995, and 1996) developed by Netscape Communications\"",
+        "citation": "Wikipedia, Transport Layer Security: \"TLS built on the now-deprecated SSL (Secure Sockets Layer) specifications (from 1994, 1995, and 1996) developed by Netscape Communications\"",
         "url": "https://en.wikipedia.org/wiki/Transport_Layer_Security"
       }
     ]
@@ -7492,7 +7492,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, OWASP: \"first published in 2003 and updated periodically (subsequent editions appeared in 2004, 2007, 2010, 2013, 2017, 2021 and 2025)\"",
+        "citation": "Wikipedia, OWASP: \"The Top Ten, first published in 2003 and updated periodically\"",
         "url": "https://en.wikipedia.org/wiki/OWASP"
       }
     ]
@@ -7676,7 +7676,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, OpenID: \"Published in February 2014 [ 85 ] by the OpenID Foundation\"",
+        "citation": "Wikipedia, OpenID: \"Published in February 2014 […] by the OpenID Foundation, OpenID Connect (OIDC) is the third generation of OpenID technology.\"",
         "url": "https://en.wikipedia.org/wiki/OpenID"
       }
     ]
@@ -7713,7 +7713,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, General Data Protection Regulation: \"to become effective on 25 May 2018\"",
+        "citation": "Wikipedia, General Data Protection Regulation: \"The European Parliament and Council of the European Union adopted the GDPR on 14 April 2016, to become effective on 25 May 2018.\"",
         "url": "https://en.wikipedia.org/wiki/General_Data_Protection_Regulation"
       }
     ]
@@ -7861,7 +7861,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, WebAuthn: \"published as W3C Recommendations on 4 March 2019\"",
+        "citation": "Wikipedia, WebAuthn: \"The WebAuthn Level 1 standard was published as a W3C Recommendation by the Web Authentication Working Group on 4 March 2019.\"",
         "url": "https://en.wikipedia.org/wiki/WebAuthn"
       }
     ]
@@ -7937,7 +7937,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, HackerOne: \"together with Merijn Terheggen founded HackerOne in 2012.\"",
+        "citation": "Wikipedia, HackerOne: \"Rice, Abma and Prins connected, and together with Merijn Terheggen founded HackerOne in 2012.\"",
         "url": "https://en.wikipedia.org/wiki/HackerOne"
       }
     ]
@@ -7973,7 +7973,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, 2020 United States federal government data breach: \"was first publicly reported on December 13, 2020\"",
+        "citation": "Wikipedia, 2020 United States federal government data breach: \"The attack, which had gone undetected for months, was first publicly reported on December 13, 2020\"",
         "url": "https://en.wikipedia.org/wiki/2020_United_States_federal_government_data_breach"
       }
     ]
@@ -8044,7 +8044,7 @@
       {
         "type": "news",
         "reliability": 0.9,
-        "citation": "SiliconANGLE, HashiCorp's new Sentinel tool: \"SEPTEMBER 19 2017 INFRA HashiCorp's new Sentinel tool creates corporate 'policy guardrails'\"",
+        "citation": "SiliconANGLE, 19 September 2017, HashiCorp's new Sentinel tool: \"HashiCorp's new Sentinel tool creates corporate 'policy guardrails'\"",
         "url": "https://siliconangle.com/2017/09/19/hashicorps-new-sentinel-tool-creates-policy-guardrails/"
       }
     ]
@@ -8400,7 +8400,7 @@
       {
         "type": "official",
         "reliability": 0.95,
-        "citation": "Felix Krause, fastlane 1.0: \"May 5, 2015 I'm excited to announce that fastlane is now version 1.0\"",
+        "citation": "Felix Krause, 5 May 2015, fastlane 1.0: \"I'm excited to announce that fastlane is now version 1.0\"",
         "url": "https://krausefx.com/blog/fastlane-10"
       }
     ]
@@ -8435,7 +8435,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, Jetpack Compose: \"in July 2021.\"",
+        "citation": "Wikipedia, Jetpack Compose: \"the framework was made ready for production in July 2021.\"",
         "url": "https://en.wikipedia.org/wiki/Jetpack_Compose"
       }
     ]
@@ -8470,7 +8470,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, SwiftUI: \"on June 3, 2019, and was added in\"",
+        "citation": "Wikipedia, SwiftUI: \"SwiftUI was announced at the company's Worldwide Developers Conference (WWDC) on June 3, 2019, and was added in iOS 13 and macOS Catalina.\"",
         "url": "https://en.wikipedia.org/wiki/SwiftUI"
       }
     ]
@@ -8504,7 +8504,7 @@
       {
         "type": "official",
         "reliability": 0.95,
-        "citation": "Ionic, Announcing Capacitor 1.0: \"Ionic's new Native API Container that makes it easy to build web apps that run on iOS, Android, Electron\"",
+        "citation": "Ionic, 22 May 2019, Announcing Capacitor 1.0: \"Today I'm thrilled to announce the 1.0 release of Capacitor\"",
         "url": "https://ionic.io/blog/announcing-capacitor-1-0"
       }
     ]
@@ -8540,7 +8540,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, Google Play: \"October 22, 2008 ; 18 years ago ( 2008-10-22 ) (as Android Market)\"",
+        "citation": "Wikipedia, Google Play: \"Android Market was announced by Google on August 28, 2008\"",
         "url": "https://en.wikipedia.org/wiki/Google_Play"
       }
     ]
@@ -8575,7 +8575,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, Tauri: \"Original authors Daniel Thompson-Yvetot, Lucas Nogueira Release 19 June 2020\"",
+        "citation": "Wikipedia, Tauri, infobox: \"Release 19 June 2020\"",
         "url": "https://en.wikipedia.org/wiki/Tauri_(software_framework)"
       }
     ]
@@ -8919,7 +8919,7 @@
       {
         "type": "official",
         "reliability": 0.95,
-        "citation": "NASA, The Universe: \"Around 13.8 billion years ago\"",
+        "citation": "NASA, The Universe: \"Around 13.8 billion years ago, the universe expanded faster than the speed of light for a fraction of a second\"",
         "url": "https://science.nasa.gov/universe/overview/"
       }
     ]
@@ -8952,7 +8952,7 @@
       {
         "type": "official",
         "reliability": 0.95,
-        "citation": "NASA, The Universe: \"These were the first stars\"",
+        "citation": "NASA, The Universe: \"These were the first stars. They were 30 to 300 times more massive than our Sun and millions of times brighter.\"",
         "url": "https://science.nasa.gov/universe/overview/"
       }
     ]
@@ -9018,7 +9018,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, Earliest known life forms: \"at least 3.5 billion years ago and possibly as early as 4.1 billion years ago\"",
+        "citation": "Wikipedia, Earliest known life forms: \"the earliest undisputed evidence of life on Earth dates from at least 3.5 billion years ago\"",
         "url": "https://en.wikipedia.org/wiki/Earliest_known_life_forms"
       }
     ]
@@ -9051,7 +9051,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, Cambrian explosion: \"beginning approximately 538.8 million years ago\"",
+        "citation": "Wikipedia, Cambrian explosion: \"The Cambrian explosion […] is a major evolutionary radiation event of the Earth's lifeforms beginning approximately 538.8 million years ago\"",
         "url": "https://en.wikipedia.org/wiki/Cambrian_explosion"
       }
     ]
