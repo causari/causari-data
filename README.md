@@ -35,7 +35,7 @@ packs/
 {
   "id": "kubernetes",
   "title": "Kubernetes",
-  "description": "Google open-sourced its container orchestration system...",
+  "description": "Google announced Kubernetes in June 2014: open-source software that runs and manages containers...",
   "yearNum": 2014,
   "yearLabel": "2014",
   "precision": "year",

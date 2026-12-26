@@ -8,7 +8,9 @@ Version: 1.0
 |-------|------|----------|-------------|
 | `id` | string | yes | Stable kebab-case identifier (e.g. `kubernetes`, `printing`) |
 | `title` | string | yes | Short display name |
+| `title_vi` | string | no | Vietnamese version of `title`. Leave it out when the name stays the same in Vietnamese; the causari.ai map then shows `title`. |
 | `description` | string | yes | What happened and why it matters (2-4 sentences) |
+| `description_vi` | string | no | Vietnamese version of `description`, stating the same facts. When you edit one, edit the other. The causari.ai map shows it to people using Vietnamese. |
 | `yearNum` | number | yes | Numeric year. Negative = BCE. |
 | `yearLabel` | string | yes | Human-readable year (e.g. `"1440"`, `"70k BCE"`, `"2017"`) |
 | `precision` | enum | yes | One of: `millennium`, `century`, `decade`, `year`, `month`, `day` |
