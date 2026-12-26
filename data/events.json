@@ -56,8 +56,8 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, History of writing: \"Egyptian hieroglyphs both gradually evolved from proto-writing between 3400 and 3100 BC\"",
-        "url": "https://en.wikipedia.org/wiki/History_of_writing"
+        "citation": "Wikipedia, Proto-cuneiform: \"The earliest clay tablets found date from the Uruk V period, c. 3500-3350 BC\"",
+        "url": "https://en.wikipedia.org/wiki/Proto-cuneiform"
       }
     ]
   },
@@ -1291,7 +1291,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, Dartmouth workshop: \"every aspect of learning or any other feature of intelligence can in principle be so precisely described\"",
+        "citation": "Wikipedia, Dartmouth workshop: \"The Dartmouth Summer Research Project on Artificial Intelligence was a 1956 summer workshop widely considered\"",
         "url": "https://en.wikipedia.org/wiki/Dartmouth_workshop"
       }
     ]
@@ -1391,10 +1391,10 @@
         "citation": "Causari curated baseline — AI history extension"
       },
       {
-        "type": "academic",
-        "reliability": 0.99,
-        "citation": "Nature, Learning representations by back-propagating errors: \"Learning representations by back-propagating errors\"",
-        "url": "https://api.crossref.org/works/10.1038/323533a0"
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Backpropagation: \"He published the algorithm first in a 1985 paper, then in a 1986 Nature paper\"",
+        "url": "https://en.wikipedia.org/wiki/Backpropagation"
       }
     ]
   },
@@ -3176,7 +3176,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, React (software): \"React was created by Jordan Walke, while he was a software engineer at Facebook\"",
+        "citation": "Wikipedia, React (software): \"The project was officially open-sourced, marking a significant turning point in its adoption and growth, at JSConf US, in May 2013.\"",
         "url": "https://en.wikipedia.org/wiki/React_(software)"
       }
     ]
@@ -3552,10 +3552,10 @@
         "citation": "Causari curated baseline — web ecosystem"
       },
       {
-        "type": "wikipedia",
+        "type": "news",
         "reliability": 0.9,
-        "citation": "Wikipedia, Tailwind CSS: \"Original authors Adam Wathan, Jonathan Reinink, David Hemphill, and Steve Schoger\"",
-        "url": "https://en.wikipedia.org/wiki/Tailwind_CSS"
+        "citation": "Laravel News, Tailwind CSS Launches Its First Public Release: \"Published November 1, 2017 Yesterday the first public release of Tailwind CSS was released as version 0.1.0\"",
+        "url": "https://laravel-news.com/tailwind-css-public-release"
       }
     ]
   },
@@ -3656,7 +3656,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, npm: \"Over 3.1 million packages are available in the main npm registry.\"",
+        "citation": "Wikipedia, npm: \"npm (originally short for Node Package Manager) was created in 2010 by Isaac Z. Schlueter\"",
         "url": "https://en.wikipedia.org/wiki/Npm_(software)"
       }
     ]
@@ -3792,7 +3792,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, Svelte: \"created by Rich Harris\"",
+        "citation": "Wikipedia, Svelte: \"Version 1 of Svelte was written in JavaScript and was released on 29 November 2016.\"",
         "url": "https://en.wikipedia.org/wiki/Svelte"
       }
     ]
@@ -3860,8 +3860,8 @@
       {
         "type": "official",
         "reliability": 0.95,
-        "citation": "GitHub, webpack: \"A bundler for javascript and friends.\"",
-        "url": "https://github.com/webpack/webpack"
+        "citation": "GitHub ReadME, From a master's thesis to webpack: \"webpack's official release date was March 10, 2012\"",
+        "url": "https://github.com/readme/podcast/masters-thesis-to-webpack"
       }
     ]
   },
@@ -3929,7 +3929,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, Vite: \"It uses Rolldown internally for bundling.\"",
+        "citation": "Wikipedia, Vite: \"Original author Evan You Developer VoidZero Inc Release 20 April 2020\"",
         "url": "https://en.wikipedia.org/wiki/Vite_(software)"
       }
     ]
@@ -3963,8 +3963,8 @@
       {
         "type": "official",
         "reliability": 0.95,
-        "citation": "esbuild, FAQ: \"was using esbuild to transform TypeScript into JavaScript for quite a while\"",
-        "url": "https://esbuild.github.io/faq/"
+        "citation": "esbuild, Changelog 2020: \"This changelog documents all esbuild versions published in the year 2020\"",
+        "url": "https://raw.githubusercontent.com/evanw/esbuild/main/CHANGELOG-2020.md"
       }
     ]
   },
@@ -4031,8 +4031,8 @@
       {
         "type": "official",
         "reliability": 0.95,
-        "citation": "Svelte, What's new in Svelte: January 2023: \"@sveltejs/kit 1.0 is out!\"",
-        "url": "https://svelte.dev/blog/whats-new-in-svelte-january-2023"
+        "citation": "Svelte, What's the deal with SvelteKit?: \"SvelteKit fully embraces the serverless paradigm, and will launch with support for all the major serverless providers\"",
+        "url": "https://svelte.dev/blog/whats-the-deal-with-sveltekit"
       }
     ]
   },
@@ -4066,7 +4066,7 @@
       {
         "type": "official",
         "reliability": 0.95,
-        "citation": "Remix, Seed Funding for Remix: \"Progressive enhancement is a viable strategy.\"",
+        "citation": "Remix, Seed Funding for Remix: \"October 11, 2021 Seed Funding for Remix Michael Jackson Co-Founder Ryan Florence Co-Founder Today we are happy to announce $3M in funding for Remix\"",
         "url": "https://remix.run/blog/seed-funding-for-remix"
       }
     ]
@@ -4415,8 +4415,8 @@
       {
         "type": "official",
         "reliability": 0.95,
-        "citation": "Jest, Jest: \"Jest aims to work out of the box, config free\"",
-        "url": "https://jestjs.io/"
+        "citation": "Meta Engineering, Jest and the OpenJS Foundation: \"It was open-sourced in 2014 and maintained part-time by engineers at Meta until 2016\"",
+        "url": "https://engineering.fb.com/2022/05/11/open-source/jest-openjs-foundation/"
       }
     ]
   },
@@ -4483,8 +4483,8 @@
       {
         "type": "official",
         "reliability": 0.95,
-        "citation": "Prettier, prettier: \"Prettier is an opinionated code formatter\"",
-        "url": "https://github.com/prettier/prettier"
+        "citation": "James Long, A Prettier JavaScript Formatter: \"January 10, 2017 Today I am announcing prettier , a JavaScript formatter\"",
+        "url": "https://archive.jlongster.com/A-Prettier-Formatter"
       }
     ]
   },
@@ -4590,7 +4590,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, JAMstack: \"was coined by Mathias (Matt) Biilmann, CEO of\"",
+        "citation": "Wikipedia, JAMstack: \"stands for JavaScript , API and Markup (generated by a static site generator ) and was coined by Mathias (Matt) Biilmann, CEO of Netlify , in 2015.\"",
         "url": "https://en.wikipedia.org/wiki/JAMstack"
       }
     ]
@@ -4625,7 +4625,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, React Native: \"developed by Meta Platforms (formerly Facebook Inc.)\"",
+        "citation": "Wikipedia, React Native: \"In 2015, after months of development, Facebook released the first version for the React JavaScript Configuration.\"",
         "url": "https://en.wikipedia.org/wiki/React_Native"
       }
     ]
@@ -4660,8 +4660,8 @@
       {
         "type": "official",
         "reliability": 0.95,
-        "citation": "GitHub, storybook: \"Storybook is the industry standard workshop for building, documenting, and testing UI components in isolation\"",
-        "url": "https://github.com/storybookjs/storybook"
+        "citation": "Storybook, The Storybook Story: \"Storybook 1.0 was developed by a startup called Kadira and launched in April 2016.\"",
+        "url": "https://storybook.js.org/blog/the-storybook-story"
       }
     ]
   },
@@ -5112,10 +5112,10 @@
         "citation": "Causari curated baseline — cloud & devops"
       },
       {
-        "type": "official",
-        "reliability": 0.95,
-        "citation": "GitHub, getsentry/sentry: \"Developer-first error tracking and performance monitoring\"",
-        "url": "https://github.com/getsentry/sentry"
+        "type": "news",
+        "reliability": 0.9,
+        "citation": "CIO, Sentry's David Cramer on bootstrapping a unicorn: \"Sentry was started as an open source project by David Cramer in 2008 to provide monitoring services for application developers.\"",
+        "url": "https://www.cio.com/article/401704/sentrys-david-cramer-on-bootstrapping-a-unicorn.html"
       }
     ]
   },
@@ -5257,8 +5257,8 @@
       {
         "type": "official",
         "reliability": 0.95,
-        "citation": "Istio, The Istio service mesh: \"Founded by Google, IBM and Lyft in 2016\"",
-        "url": "https://istio.io/latest/about/service-mesh/"
+        "citation": "Istio, Istio 0.1 announcement: \"May 24, 2017 Google, IBM, and Lyft are proud to announce the first public release of Istio\"",
+        "url": "https://istio.io/blog/2017/0.1-announcement/"
       }
     ]
   },
@@ -5291,10 +5291,10 @@
         "citation": "Causari curated baseline — cloud & devops"
       },
       {
-        "type": "wikipedia",
-        "reliability": 0.9,
-        "citation": "Wikipedia, Envoy (software): \"Originally built at Lyft to move their architecture away from a monolith\"",
-        "url": "https://en.wikipedia.org/wiki/Envoy_(software)"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Matt Klein, Five years of Envoy: \"Envoy became open source on September 14th, 2016.\"",
+        "url": "https://mattklein123.dev/2021/09/14/5-years-envoy-oss/"
       }
     ]
   },
@@ -5434,8 +5434,8 @@
       {
         "type": "official",
         "reliability": 0.95,
-        "citation": "GitHub, containerd/containerd: \"An open and reliable container runtime\"",
-        "url": "https://github.com/containerd/containerd"
+        "citation": "Docker, Introducing containerd: \"Today Docker is spinning out its core container runtime functionality into a standalone component, incorporating it into a separate project called containerd\"",
+        "url": "https://www.docker.com/blog/introducing-containerd/"
       }
     ]
   },
@@ -5540,10 +5540,10 @@
         "citation": "Causari curated baseline — cloud & devops"
       },
       {
-        "type": "official",
-        "reliability": 0.95,
-        "citation": "GitHub, hashicorp/vault: \"A tool for secrets management, encryption as a service, and privileged access management\"",
-        "url": "https://github.com/hashicorp/vault"
+        "type": "news",
+        "reliability": 0.9,
+        "citation": "SD Times, HashiCorp launches Vault: \"April 29, 2015 HashiCorp, a leader in the DevOps marketplace, has released Vault, a unified solution for secure key and secret management\"",
+        "url": "https://sdtimes.com/hashicorp-launches-a-key-and-secret-manager-to-improve-and-simplify-modern-enterprise-security/"
       }
     ]
   },
@@ -5791,7 +5791,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, eBPF: \"is a technology that can run programs in a\"",
+        "citation": "Wikipedia, eBPF: \"March 2014 David S. Miller , primary maintainer of the Linux networking stack, accepted the rework of the old in-kernel BPF interpreter .\"",
         "url": "https://en.wikipedia.org/wiki/EBPF"
       }
     ]
@@ -5964,10 +5964,10 @@
         "citation": "Causari curated baseline — databases"
       },
       {
-        "type": "wikipedia",
-        "reliability": 0.9,
-        "citation": "Wikipedia, Amazon DynamoDB: \"It supports key-value and document data structures\"",
-        "url": "https://en.wikipedia.org/wiki/Amazon_DynamoDB"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "All Things Distributed, Amazon DynamoDB: \"Today is a very exciting day as we release Amazon DynamoDB , a fast, highly reliable and cost-effective NoSQL database service\"",
+        "url": "https://www.allthingsdistributed.com/2012/01/amazon-dynamodb.html"
       }
     ]
   },
@@ -6285,10 +6285,10 @@
         "citation": "Causari curated baseline — databases"
       },
       {
-        "type": "official",
-        "reliability": 0.95,
-        "citation": "GitHub, dbt-core: \"transform their data using the same practices that software engineers use\"",
-        "url": "https://github.com/dbt-labs/dbt-core"
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Data build tool: \"It started at RJMetrics in 2016 as a solution to add basic transformation capabilities to Stitch (acquired by Talend in 2018).\"",
+        "url": "https://en.wikipedia.org/wiki/Data_build_tool"
       }
     ]
   },
@@ -6319,10 +6319,10 @@
         "citation": "Causari curated baseline — databases"
       },
       {
-        "type": "official",
-        "reliability": 0.95,
-        "citation": "Supabase, Angels of Supabase: \"Supabase is an open source Firebase alternative.\"",
-        "url": "https://supabase.com/blog/supabase"
+        "type": "news",
+        "reliability": 0.9,
+        "citation": "TechCrunch, Supabase raises $6M for its open-source Firebase alternative: \"December 15, 2020 Supabase , a YC-incubated startup that offers developers an open-source alternative to Google's Firebase\"",
+        "url": "https://techcrunch.com/2020/12/15/supabase-raises-6m-for-its-open-source-firebase-alternative/"
       }
     ]
   },
@@ -6388,7 +6388,7 @@
       {
         "type": "official",
         "reliability": 0.95,
-        "citation": "Tiger Data, When Boring is Awesome: Building a Scalable Time-Series Database on PostgreSQL: \"automatic space/time partitioning\"",
+        "citation": "Tiger Data, When Boring is Awesome: \"Building a Scalable Time-Series Database on PostgreSQL By Ajay Kulkarni April 4th, 2017\"",
         "url": "https://www.tigerdata.com/blog/when-boring-is-awesome-building-a-scalable-time-series-database-on-postgresql-2900ea453ee2"
       }
     ]
@@ -6527,8 +6527,8 @@
       {
         "type": "official",
         "reliability": 0.95,
-        "citation": "GitHub, prisma/prisma: \"The Prisma ORM: write your application in TypeScript\"",
-        "url": "https://github.com/prisma/prisma"
+        "citation": "Prisma, Prisma 2 Preview: \"We are excited to share the Prisma 2 Preview today.\"",
+        "url": "https://www.prisma.io/blog/announcing-prisma-2-zq1s745db8i5"
       }
     ]
   },
@@ -6662,10 +6662,10 @@
         "citation": "Causari curated baseline — databases"
       },
       {
-        "type": "official",
-        "reliability": 0.95,
-        "citation": "Weaviate, The History of Weaviate: \"creating a unique open-source project, which could be used as a semantic search engine.\"",
-        "url": "https://weaviate.io/blog/history-of-weaviate"
+        "type": "news",
+        "reliability": 0.9,
+        "citation": "FOSDEM, Introduction of OSS Weaviate: \"FOSDEM 2019 - AMENDMENT Introduction of OSS Weaviate, the Decentralised Knowledge Graph\"",
+        "url": "https://archive.fosdem.org/2019/schedule/event/graph_weaviate_knowledge_graph/"
       }
     ]
   },
@@ -6920,10 +6920,10 @@
         "citation": "Causari curated baseline — AI tooling"
       },
       {
-        "type": "wikipedia",
+        "type": "news",
         "reliability": 0.9,
-        "citation": "Wikipedia, Hugging Face: \"It also develops open-source machine learning libraries, notably the Transformers library.\"",
-        "url": "https://en.wikipedia.org/wiki/Hugging_Face"
+        "citation": "TechCrunch, Hugging Face raises $15 million to build the definitive natural language processing library: \"December 17, 2019 Hugging Face has raised a $15 million funding round led by Lux Capital.\"",
+        "url": "https://techcrunch.com/2019/12/17/hugging-face-raises-15-million-to-build-the-definitive-natural-language-processing-library/"
       }
     ]
   },
@@ -7313,7 +7313,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, Cursor (code editor): \"Anysphere raises $8M from OpenAI to build an AI-powered IDE\"",
+        "citation": "Wikipedia, Cursor (code editor): \"led by the OpenAI Startup Fund, with angels including former GitHub CEO Nat Friedman and Dropbox co-founder Arash Ferdowsi in October 2023.\"",
         "url": "https://en.wikipedia.org/wiki/Cursor_(code_editor)"
       }
     ]
@@ -7384,7 +7384,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, Whisper (speech recognition system): \"The training dataset consists of 680,000 hours\"",
+        "citation": "Wikipedia, Whisper (speech recognition system): \"Whisper is a machine learning model for speech recognition and transcription , created by OpenAI and first released as open-source software in September 2022.\"",
         "url": "https://en.wikipedia.org/wiki/Whisper_(speech_recognition_system)"
       }
     ]
@@ -7492,7 +7492,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, OWASP: \"The \"Top Ten\", first published in 2003 and updated periodically\"",
+        "citation": "Wikipedia, OWASP: \"first published in 2003 and updated periodically (subsequent editions appeared in 2004, 2007, 2010, 2013, 2017, 2021 and 2025)\"",
         "url": "https://en.wikipedia.org/wiki/OWASP"
       }
     ]
@@ -7747,10 +7747,10 @@
         "citation": "Causari curated baseline — security"
       },
       {
-        "type": "wikipedia",
+        "type": "news",
         "reliability": 0.9,
-        "citation": "Wikipedia, System and organization controls: \"security, availability, processing integrity, confidentiality or privacy\"",
-        "url": "https://en.wikipedia.org/wiki/System_and_Organization_Controls"
+        "citation": "Secureframe, The History of SOC 2: \"In April 2010, the AICPA announced a new auditing standard: the Statement on Standards for Attestation Engagement (SSAE 16).\"",
+        "url": "https://secureframe.com/hub/soc-2/history"
       }
     ]
   },
@@ -7825,7 +7825,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, Snyk: \"valued the company at $8.5 billion.\"",
+        "citation": "Wikipedia, Snyk: \"Snyk was founded in 2015 by Guy Podjarny\"",
         "url": "https://en.wikipedia.org/wiki/Snyk"
       }
     ]
@@ -7937,8 +7937,8 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, Bug bounty program: \"launched its bug bounty program, for the\"",
-        "url": "https://en.wikipedia.org/wiki/Bug_bounty_program"
+        "citation": "Wikipedia, HackerOne: \"together with Merijn Terheggen founded HackerOne in 2012.\"",
+        "url": "https://en.wikipedia.org/wiki/HackerOne"
       }
     ]
   },
@@ -8042,10 +8042,10 @@
         "citation": "Causari curated baseline — security"
       },
       {
-        "type": "official",
-        "reliability": 0.95,
-        "citation": "Open Policy Agent, Open Policy Agent (OPA): \"The Open Policy Agent (OPA, pronounced \"oh-pa\") is an open source, general-purpose policy engine\"",
-        "url": "https://www.openpolicyagent.org/docs/latest/"
+        "type": "news",
+        "reliability": 0.9,
+        "citation": "SiliconANGLE, HashiCorp's new Sentinel tool: \"SEPTEMBER 19 2017 INFRA HashiCorp's new Sentinel tool creates corporate 'policy guardrails'\"",
+        "url": "https://siliconangle.com/2017/09/19/hashicorps-new-sentinel-tool-creates-policy-guardrails/"
       }
     ]
   },
@@ -8078,10 +8078,10 @@
         "citation": "Causari curated baseline — mobile"
       },
       {
-        "type": "news",
+        "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "MalaysianWireless, Counterpoint Says Android Holds 75% Global Share: \"Android increased its share from 73% in the first quarter of 2026\"",
-        "url": "https://www.malaysianwireless.com/2026/08/counterpoint-android-global-share-q2-2026/"
+        "citation": "Wikipedia, Android (operating system): \"First released in 2008, Android is the most popular operating system in the world\"",
+        "url": "https://en.wikipedia.org/wiki/Android_(operating_system)"
       }
     ]
   },
@@ -8258,10 +8258,10 @@
         "citation": "Causari curated baseline — mobile"
       },
       {
-        "type": "official",
-        "reliability": 0.95,
-        "citation": "Expo, Expo Documentation: \"Create a universal Android, iOS, and web app\"",
-        "url": "https://docs.expo.dev/"
+        "type": "news",
+        "reliability": 0.9,
+        "citation": "The Pragmatic Engineer, Cross-platform mobile development with Expo: \"The team announced it in 2015 at a React conference called React Rally.\"",
+        "url": "https://newsletter.pragmaticengineer.com/p/expo"
       }
     ]
   },
@@ -8400,8 +8400,8 @@
       {
         "type": "official",
         "reliability": 0.95,
-        "citation": "GitHub, fastlane/fastlane: \"The easiest way to automate building and releasing your iOS and Android apps\"",
-        "url": "https://github.com/fastlane/fastlane"
+        "citation": "Felix Krause, fastlane 1.0: \"May 5, 2015 I'm excited to announce that fastlane is now version 1.0\"",
+        "url": "https://krausefx.com/blog/fastlane-10"
       }
     ]
   },
@@ -8573,10 +8573,10 @@
         "citation": "Causari curated baseline — mobile"
       },
       {
-        "type": "official",
-        "reliability": 0.95,
-        "citation": "Tauri, What is Tauri?: \"a minimal Tauri app can be less than 600KB in size.\"",
-        "url": "https://v2.tauri.app/start/"
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Tauri: \"Original authors Daniel Thompson-Yvetot, Lucas Nogueira Release 19 June 2020\"",
+        "url": "https://en.wikipedia.org/wiki/Tauri_(software_framework)"
       }
     ]
   },
