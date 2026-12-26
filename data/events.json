@@ -227,7 +227,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, Industrial Revolution: \"This article is about the 1760–1840 agrarian to industrial era shift.\"",
+        "citation": "Wikipedia, Industrial Revolution: \"Beginning in Great Britain around 1760, the Industrial Revolution had spread to continental Europe and the United States by about 1840.\"",
         "url": "https://en.wikipedia.org/wiki/Industrial_Revolution"
       }
     ]
@@ -3450,10 +3450,10 @@
         "citation": "Causari curated baseline — computing history"
       },
       {
-        "type": "wikipedia",
-        "reliability": 0.9,
-        "citation": "Wikipedia, Microservices, 28 August 2014: \"In software engineering, a microservice architecture is an architectural pattern that organizes an application into a collection of loosely coupled, fine-grained services\"",
-        "url": "https://en.wikipedia.org/wiki/Microservices"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "James Lewis and Martin Fowler, 25 March 2014, Microservices: \"The term 'Microservice Architecture' has sprung up over the last few years to describe a particular way of designing software applications as suites of independently deployable services.\"",
+        "url": "https://martinfowler.com/articles/microservices.html"
       }
     ]
   },
@@ -6388,7 +6388,7 @@
       {
         "type": "official",
         "reliability": 0.95,
-        "citation": "Tiger Data, 4 April 2017, When Boring is Awesome: \"TimescaleDB is designed to just work, not wake you up at 3am.\"",
+        "citation": "Tiger Data, 4 April 2017, When Boring is Awesome: Building a Scalable Time-Series Database on PostgreSQL: \"Today we are announcing the beta release of TimescaleDB, a new open-source time-series database optimized for fast ingest and complex queries\"",
         "url": "https://www.tigerdata.com/blog/when-boring-is-awesome-building-a-scalable-time-series-database-on-postgresql-2900ea453ee2"
       }
     ]
@@ -9018,7 +9018,7 @@
       {
         "type": "wikipedia",
         "reliability": 0.9,
-        "citation": "Wikipedia, Earliest known life forms: \"the earliest undisputed evidence of life on Earth dates from at least 3.5 billion years ago\"",
+        "citation": "Wikipedia, Earliest known life forms: \"the origin of life on Earth is at least 3.5 billion years ago and possibly as early as 4.1 billion years ago\"",
         "url": "https://en.wikipedia.org/wiki/Earliest_known_life_forms"
       }
     ]
