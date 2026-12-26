@@ -159,12 +159,21 @@ function validateIntake(input) {
     assertDate(signal?.observedAt, 'signal.observedAt');
   }
 }
-function normalizeCanonicalEvent(raw, sourceIds = []) {
+function toCanonicalSource(source) {
+  const entry = {
+    type: source.tier || 'primary',
+    citation: source.publisher ? `${source.publisher} — ${source.title}` : source.title,
+  };
+  if (source.url) entry.url = source.url;
+  return entry;
+}
+function normalizeCanonicalEvent(raw, sourceIds = [], sourceById = new Map()) {
   const event = structuredClone(raw);
   const promotion = event.promotion || {};
   delete event.promotion;
   delete event.sourceIds;
 
+  const resolvedSourceIds = sourceIds.length ? sourceIds : (event.provenance?.sourceIds || []);
   event.scope = event.scope || 'world';
   event.knowledgeLayer = event.knowledgeLayer || 'evidence';
   event.globalVisibility = promotion.globalVisibility || event.globalVisibility || 'pack-only';
@@ -172,8 +181,15 @@ function normalizeCanonicalEvent(raw, sourceIds = []) {
   event.provenance = {
     ...(event.provenance || {}),
     pack: PACK_ID,
-    sourceIds: sourceIds.length ? sourceIds : (event.provenance?.sourceIds || []),
+    sourceIds: resolvedSourceIds,
   };
+  if (!Array.isArray(event.sources) || event.sources.length === 0) {
+    const resolved = resolvedSourceIds
+      .map((id) => sourceById.get(id))
+      .filter(Boolean)
+      .map(toCanonicalSource);
+    if (resolved.length) event.sources = resolved;
+  }
   return { event, promotion };
 }
 function activeSignalSnapshot(signals, checkedAt, intake, delta, previousSnapshot) {
@@ -234,14 +250,15 @@ if (previousLog) {
 }
 
 const sourceMerge = upsertById(sources, input.sources);
-const sourceIds = new Set(sourceMerge.result.map((source) => source.id));
+const sourceById = new Map(sourceMerge.result.map((source) => [source.id, source]));
+const sourceIds = new Set(sourceById.keys());
 
 const normalizedEvents = input.events.map((raw) => {
   const declaredSourceIds = Array.isArray(raw.sourceIds) ? raw.sourceIds : [];
   for (const id of declaredSourceIds) {
     if (!sourceIds.has(id)) fail('event ' + raw.id + ' references missing sourceId ' + id);
   }
-  return normalizeCanonicalEvent(raw, declaredSourceIds);
+  return normalizeCanonicalEvent(raw, declaredSourceIds, sourceById);
 });
 const eventMerge = upsertById(canonicalEvents, normalizedEvents.map((item) => item.event));
 const canonicalIds = new Set(eventMerge.result.map((event) => event.id));
