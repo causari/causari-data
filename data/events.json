@@ -58,10 +58,10 @@
   {
     "id": "alex",
     "title": "Library of Alexandria",
-    "description": "Centralized data architecture v1.0. The peak of ancient curiosity — a deliberate attempt to aggregate global knowledge in one place. Foreshadowed both the promise and fragility of centralized information systems.",
-    "yearNum": -331,
-    "yearLabel": "331 BCE",
-    "precision": "year",
+    "description": "Centralized data architecture v1.0, dated only approximately: possibly during the reign of Ptolemy II (285–246 BCE), after plans Ptolemy I may have laid. A deliberate attempt to aggregate global knowledge in one place. Foreshadowed both the promise and fragility of centralized information systems.",
+    "yearNum": -285,
+    "yearLabel": "c. 285 BCE",
+    "precision": "decade",
     "domains": [
       "humanities",
       "systems"
@@ -79,6 +79,12 @@
         "type": "demo-seed",
         "reliability": 0.95,
         "citation": "Causari demo-v2.0.html curated baseline"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Library of Alexandria: possibly established during the reign of Ptolemy II Philadelphus (285–246 BC); Ptolemy I may have laid the plans.",
+        "url": "https://en.wikipedia.org/wiki/Library_of_Alexandria"
       }
     ]
   },
@@ -199,7 +205,7 @@
   {
     "id": "darwin_ev",
     "title": "Darwinian Evolution",
-    "description": "Natural selection replaced creation theory. Reframed humanity as one species among many — a biological algorithm, not a designed peak.",
+    "description": "Darwin's 1859 book set out natural selection and common descent. Scientists were slow to give natural selection that significance; it became central to modern evolutionary theory with the modern synthesis of the 1930s and 1940s. Reframed humanity as one species among many — a biological algorithm, not a designed peak.",
     "yearNum": 1859,
     "yearLabel": "1859",
     "precision": "year",
@@ -222,6 +228,12 @@
         "type": "demo-seed",
         "reliability": 0.95,
         "citation": "Causari demo-v2.0.html curated baseline"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, On the Origin of Species: published 1859; scientists were slow to accept the significance of natural selection, which became central with the modern evolutionary synthesis of the 1930s and 1940s.",
+        "url": "https://en.wikipedia.org/wiki/On_the_Origin_of_Species"
       }
     ]
   },
@@ -1147,7 +1159,7 @@
   {
     "id": "mcculloch_pitts",
     "title": "McCulloch–Pitts Neuron",
-    "description": "First formal model of an artificial neuron — Warren McCulloch & Walter Pitts showed binary threshold logic could compute any Turing-complete function. The conceptual ancestor of every neural network that followed.",
+    "description": "First formal model of an artificial neuron — a McCulloch–Pitts network can realize logical functions, and with a tape, scanners, and write-heads is equivalent to a Turing machine. The conceptual ancestor of every neural network that followed.",
     "yearNum": 1943,
     "yearLabel": "1943",
     "precision": "year",
@@ -1169,6 +1181,12 @@
         "type": "demo-seed",
         "reliability": 0.95,
         "citation": "Causari curated baseline — AI history extension"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, A Logical Calculus of the Ideas Immanent in Nervous Activity: a neural network furnished with a tape, scanners, and write-heads is equivalent to a Turing machine.",
+        "url": "https://en.wikipedia.org/wiki/A_Logical_Calculus_of_the_Ideas_Immanent_in_Nervous_Activity"
       }
     ]
   },
@@ -1315,7 +1333,7 @@
   {
     "id": "imagenet",
     "title": "ImageNet Released",
-    "description": "Fei-Fei Li's 14M-image labeled dataset. The first time the AI community had enough data to actually train the deep nets the theory had been promising. Data became the new oil.",
+    "description": "Fei-Fei Li's ImageNet paper counted 3.2 million images in 2009 (12 subtrees, 5247 synsets). The first time the AI community had enough data to actually train the deep nets the theory had been promising. Data became the new oil.",
     "yearNum": 2009,
     "yearLabel": "2009",
     "precision": "year",
@@ -1337,6 +1355,12 @@
         "type": "demo-seed",
         "reliability": 0.95,
         "citation": "Causari curated baseline — AI history extension"
+      },
+      {
+        "type": "paper",
+        "reliability": 0.95,
+        "citation": "Deng, Dong, Socher, Li, Li, and Fei-Fei, ImageNet: A Large-Scale Hierarchical Image Database, CVPR 2009: 12 subtrees, 5247 synsets, and 3.2 million images.",
+        "url": "http://vision.stanford.edu/pdf/ImageNet_CVPR2009.pdf"
       }
     ]
   },
@@ -1511,7 +1535,7 @@
   {
     "id": "dalle",
     "title": "DALL·E",
-    "description": "OpenAI's text-to-image model. First widely-seen demonstration that diffusion-style generation could produce photorealistic novel imagery from natural language — kicked off the generative art era.",
+    "description": "OpenAI's text-to-image model. Like GPT-3, DALL·E is a transformer language model (a 12-billion-parameter version of GPT-3), not a diffusion model and not the later photorealistic DALL·E 2. It kicked off the generative art era.",
     "yearNum": 2021,
     "yearLabel": "2021",
     "precision": "year",
@@ -1533,6 +1557,12 @@
         "type": "demo-seed",
         "reliability": 0.95,
         "citation": "Causari curated baseline — AI history extension"
+      },
+      {
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "OpenAI, DALL·E: Creating images from text: like GPT-3, DALL·E is a transformer language model, a 12-billion parameter version of GPT-3.",
+        "url": "https://openai.com/index/dall-e/"
       }
     ]
   },
@@ -1671,7 +1701,7 @@
   {
     "id": "hollerith_tabulator",
     "title": "Hollerith Tabulating Machine",
-    "description": "Herman Hollerith built punch-card tabulators for the 1890 US Census. Reduced processing time from 8 years to 1. His company eventually became IBM.",
+    "description": "Herman Hollerith built punch-card tabulators for the 1890 US Census. The count was completed in six months and the full detail in two years; the 1880 census took more than eight years. His company eventually became IBM.",
     "yearNum": 1890,
     "yearLabel": "1890",
     "precision": "year",
@@ -1693,6 +1723,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — computing history"
+      },
+      {
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "IBM history, punched-card tabulator: the 1890 count finished in six months and the full detail in two years; the 1880 census took more than eight years.",
+        "url": "https://www.ibm.com/history/punched-card-tabulator"
       }
     ]
   },
@@ -1921,7 +1957,7 @@
   {
     "id": "moores_law",
     "title": "Moore's Law",
-    "description": "Gordon Moore observed that transistor count doubles roughly every two years. Not a physical law but a self-fulfilling industry roadmap that drove semiconductor investment for 50+ years.",
+    "description": "Gordon Moore's 1965 article forecast a doubling of components every 12 months. In 1975 he revised that to a doubling every two years, rather than every year. Not a physical law but a self-fulfilling industry roadmap that drove semiconductor investment for 50+ years.",
     "yearNum": 1965,
     "yearLabel": "1965",
     "precision": "year",
@@ -1943,6 +1979,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — computing history"
+      },
+      {
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Computer History Museum: the 1965 paper forecast a doubling every 12 months; in 1975 Moore revised it to a doubling every two years.",
+        "url": "https://www.computerhistory.org/storageengine/moore-s-law-prevails-for-50-years/"
       }
     ]
   },
@@ -2645,7 +2687,7 @@
   {
     "id": "oauth",
     "title": "OAuth 2.0",
-    "description": "Standardized delegated authorization for the web. \"Sign in with Google/GitHub\" — users grant limited access without sharing passwords. The identity layer of the modern web.",
+    "description": "First IETF draft of delegated authorization on 29 April 2010; standardized as RFC 6749 in October 2012. \"Sign in with Google/GitHub\" — users grant limited access without sharing passwords. The identity layer of the modern web.",
     "yearNum": 2010,
     "yearLabel": "2010",
     "precision": "year",
@@ -2668,6 +2710,18 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — computing history"
+      },
+      {
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "IETF draft-ietf-oauth-v2-00, 29 April 2010: The OAuth 2.0 Protocol, work in progress.",
+        "url": "https://datatracker.ietf.org/doc/html/draft-ietf-oauth-v2-00"
+      },
+      {
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "RFC 6749, October 2012: The OAuth 2.0 Authorization Framework.",
+        "url": "https://www.rfc-editor.org/rfc/rfc6749"
       }
     ]
   },
@@ -3607,7 +3661,7 @@
   {
     "id": "webassembly",
     "title": "WebAssembly (WASM)",
-    "description": "W3C standardized WebAssembly — a binary instruction format that runs near-native speed in browsers. Ports C/C++/Rust to the web without plugins. Enabled Figma, AutoCAD, and game engines in the browser. Also becoming the universal portable compute target (WASI).",
+    "description": "Firefox 52 shipped WebAssembly in March 2017 — a binary instruction format that runs near-native speed in browsers. W3C made the core specification a Recommendation on 5 December 2019. Ports C/C++/Rust to the web without plugins. Enabled Figma, AutoCAD, and game engines in the browser. Also becoming the universal portable compute target (WASI).",
     "yearNum": 2017,
     "yearLabel": "2017",
     "precision": "year",
@@ -3630,6 +3684,18 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — web ecosystem"
+      },
+      {
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Mozilla Hacks, 7 March 2017: Firefox 52 supports WebAssembly.",
+        "url": "https://hacks.mozilla.org/2017/03/firefox-52-introducing-web-assembly-css-grid-and-the-grid-inspector/"
+      },
+      {
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "W3C, 5 December 2019: the WebAssembly Core Specification is now an official web standard.",
+        "url": "https://www.w3.org/press-releases/2019/wasm/"
       }
     ]
   },
@@ -3664,7 +3730,7 @@
   {
     "id": "service_workers",
     "title": "Service Workers",
-    "description": "W3C standardized Service Workers — JavaScript running as a background proxy between the app and network. Offline caching, push notifications, background sync. The core primitive behind PWAs and the same concept powering edge computing runtimes (Cloudflare Workers).",
+    "description": "Service Workers had a first public working draft on 8 May 2014 and were still a Candidate Recommendation Draft on 11 December 2026, not a W3C Recommendation — JavaScript running as a background proxy between the app and network. Offline caching, push notifications, background sync. The core primitive behind PWAs and the same concept powering edge computing runtimes (Cloudflare Workers).",
     "yearNum": 2014,
     "yearLabel": "2014",
     "precision": "year",
@@ -3686,6 +3752,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — web ecosystem"
+      },
+      {
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "W3C standards history for Service Workers: First Public Working Draft on 8 May 2014; Candidate Recommendation Draft on 11 December 2026.",
+        "url": "https://www.w3.org/standards/history/service-workers/"
       }
     ]
   },
@@ -4065,7 +4137,7 @@
   {
     "id": "rabbitmq",
     "title": "RabbitMQ",
-    "description": "Pivotal released RabbitMQ — the AMQP message broker. Producer-consumer decoupling, durable queues, fanout/routing patterns. Became the standard async messaging layer for microservices before Kafka redefined event streaming.",
+    "description": "Rabbit Technologies (LShift and CohesiveFT) released RabbitMQ in 2007 — the AMQP message broker. Pivotal took the project on in May 2013. Producer-consumer decoupling, durable queues, fanout/routing patterns. Became the standard async messaging layer for microservices before Kafka redefined event streaming.",
     "yearNum": 2007,
     "yearLabel": "2007",
     "precision": "year",
@@ -4088,6 +4160,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — cloud & devops"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, RabbitMQ: developed by Rabbit Technologies, a 2007 joint venture of LShift and CohesiveFT; part of Pivotal Software in May 2013.",
+        "url": "https://en.wikipedia.org/wiki/RabbitMQ"
       }
     ]
   },
@@ -4829,7 +4907,7 @@
   {
     "id": "github_copilot",
     "title": "GitHub Copilot",
-    "description": "GitHub and OpenAI launched Copilot — AI pair programming trained on public code. Completes functions, writes tests, suggests implementations in context. First mass-market AI developer tool: 1M+ paid users in 12 months. Redefined what \"developer tooling\" means.",
+    "description": "GitHub and OpenAI launched Copilot — AI pair programming trained on public code. Completes functions, writes tests, suggests implementations in context. First mass-market AI developer tool: more than 1.2 million developers in the technical preview over 12 months. Redefined what \"developer tooling\" means.",
     "yearNum": 2021,
     "yearLabel": "2021",
     "precision": "year",
@@ -4852,6 +4930,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — cloud & devops"
+      },
+      {
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "GitHub Blog, GitHub Copilot is generally available: more than 1.2 million developers in the technical preview over the last 12 months.",
+        "url": "https://blog.github.com/news-insights/product-news/github-copilot-is-generally-available-to-all-developers/"
       }
     ]
   },
@@ -5148,7 +5232,7 @@
   {
     "id": "firebase_rtdb",
     "title": "Firebase Realtime Database",
-    "description": "Firebase launched its real-time database — JSON synced across all clients via WebSockets in milliseconds. No backend code needed for real-time features. Defined the \"serverless app\" category and proved that a database could BE the backend for mobile apps. Google acquired Firebase in 2014.",
+    "description": "Firebase was founded as its own company in 2011 and opened its real-time database to the public in April 2012 — JSON synced across all clients via WebSockets in milliseconds. No backend code needed for real-time features. Defined the \"serverless app\" category and proved that a database could BE the backend for mobile apps. Google acquired Firebase in 2014.",
     "yearNum": 2011,
     "yearLabel": "2011",
     "precision": "year",
@@ -5171,6 +5255,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — databases"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Firebase: founded as a separate company in 2011 and launched to the public in April 2012.",
+        "url": "https://en.wikipedia.org/wiki/Firebase"
       }
     ]
   },
@@ -5207,7 +5297,7 @@
   {
     "id": "snowflake",
     "title": "Snowflake Data Cloud",
-    "description": "Bob Muglia and Benoit Dageville built Snowflake — a cloud-native data warehouse that separated storage and compute. Share live data without copying. Largest software IPO ever ($3.4B in 2020). Made data sharing between organizations a first-class database feature.",
+    "description": "Benoît Dageville, Thierry Cruanes, and Marcin Żukowski founded Snowflake in 2012. Bob Muglia became CEO in June 2014 and the company left stealth that October — a cloud-native data warehouse that separated storage and compute. Share live data without copying. Largest software IPO at the time ($3.4B in 2020). Made data sharing between organizations a first-class database feature.",
     "yearNum": 2014,
     "yearLabel": "2014",
     "precision": "year",
@@ -5231,6 +5321,18 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — databases"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Snowflake Inc.: founded 23 July 2012 by Benoît Dageville, Thierry Cruanes, and Marcin Żukowski; Bob Muglia named CEO in June 2014; left stealth in October 2014; IPO raised $3.4 billion.",
+        "url": "https://en.wikipedia.org/wiki/Snowflake_Inc."
+      },
+      {
+        "type": "news",
+        "reliability": 0.9,
+        "citation": "CNBC, 16 September 2020: Snowflake opened as the largest ever software IPO at the time.",
+        "url": "https://www.cnbc.com/2020/09/16/snowflake-snow-opening-trading-on-the-nyse.html"
       }
     ]
   },
@@ -5783,7 +5885,7 @@
   {
     "id": "huggingface_hub",
     "title": "Hugging Face Model Hub",
-    "description": "Clément Delangue built the Hugging Face Hub — the \"GitHub for AI models.\" 500K+ models, 100K+ datasets, public and private. Made sharing pre-trained weights trivial: `from transformers import pipeline`. Became the distribution layer of the open-source AI ecosystem.",
+    "description": "Public model uploads on the Hugging Face Hub opened in December 2019, and in November 2020 each model got its own Git repository — the start of the Hub as it works today. 500K+ models, 100K+ datasets, public and private. Made sharing pre-trained weights trivial: `from transformers import pipeline`. Became the distribution layer of the open-source AI ecosystem.",
     "yearNum": 2018,
     "yearLabel": "2018",
     "precision": "year",
@@ -5807,6 +5909,18 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — AI tooling"
+      },
+      {
+        "type": "official",
+        "reliability": 0.9,
+        "citation": "Hugging Face, Hugging Face Hub v1: the Hub initially shared transformers checkpoints; huggingface_hub v0.0.1 shipped in late 2020. The post does not date a 2018 Hub start.",
+        "url": "https://huggingface.co/blog/huggingface-hub-v1"
+      },
+      {
+        "type": "independent-review",
+        "reliability": 0.85,
+        "citation": "Kirupa, What is Hugging Face: public model uploads in December 2019; each model its own Git repository in November 2020, called the start of the Hub as known today.",
+        "url": "https://www.kirupa.com/ai_fundamentals/what_is_hugging_face.htm"
       }
     ]
   },
@@ -5962,7 +6076,7 @@
   {
     "id": "wandb",
     "title": "Weights & Biases (W&B)",
-    "description": "Lukas Biewald built Weights & Biases — ML experiment tracking, model versioning, and collaborative visualization. Log hyperparameters, metrics, and model artifacts across training runs. Made reproducibility and collaboration in ML feel like software engineering, not alchemy.",
+    "description": "Lukas Biewald, Chris Van Pelt, and Shawn Lewis founded Weights & Biases in 2017; the experiment-tracking platform launched on 31 May 2018. Log hyperparameters, metrics, and model artifacts across training runs. Made reproducibility and collaboration in ML feel like software engineering, not alchemy.",
     "yearNum": 2018,
     "yearLabel": "2018",
     "precision": "year",
@@ -5983,6 +6097,18 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — AI tooling"
+      },
+      {
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Weights & Biases, About us: founded by Lukas Biewald, Chris Van Pelt, and Shawn Lewis in 2017.",
+        "url": "https://wandb.ai/site/company/about-us/"
+      },
+      {
+        "type": "news",
+        "reliability": 0.9,
+        "citation": "GlobeNewswire, 31 May 2018: Weights & Biases launched today with an enterprise platform to visualize and debug machine learning models.",
+        "url": "https://www.globenewswire.com/news-release/2018/05/31/1515224/0/en/veteran-ai-experts-launch-weights-biases-to-offer-state-of-the-art-developer-tools-for-machine-learning.html"
       }
     ]
   },
@@ -6372,7 +6498,7 @@
   {
     "id": "jwt",
     "title": "JWT (JSON Web Tokens)",
-    "description": "IETF standardized JWT — self-contained, digitally signed tokens for authentication. Stateless auth: the token carries claims (user ID, roles, expiry); the server verifies the signature, no database lookup needed. Became the standard bearer format for OAuth 2.0 access tokens and API authentication.",
+    "description": "First published as an Internet-Draft on 28 December 2010; IETF standardized JWT as RFC 7519 in May 2015. Self-contained, digitally signed tokens for authentication. Stateless auth: the token carries claims (user ID, roles, expiry); the server verifies the signature, no database lookup needed. Became the standard bearer format for OAuth 2.0 access tokens and API authentication.",
     "yearNum": 2010,
     "yearLabel": "2010",
     "precision": "year",
@@ -6395,6 +6521,18 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — security"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, JSON Web Token: first published 28 December 2010; latest version RFC 7519, May 2015.",
+        "url": "https://en.wikipedia.org/wiki/JSON_Web_Token"
+      },
+      {
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "RFC 7519, May 2015: JSON Web Token (JWT).",
+        "url": "https://www.rfc-editor.org/rfc/rfc7519"
       }
     ]
   },
@@ -6521,7 +6659,7 @@
   {
     "id": "dependabot",
     "title": "Dependabot (Dependency Security)",
-    "description": "GitHub launched Dependabot — automated pull requests to update vulnerable dependencies. Scans package.json, Gemfile, requirements.txt; detects CVEs; opens PRs automatically. Made dependency security a default practice, not an afterthought. Free for public repos; integrated into every GitHub repository.",
+    "description": "Dependabot started as an independent project in 2017 (core repo created 2 June 2017); GitHub acquired and integrated it on 23 May 2019 — automated pull requests to update vulnerable dependencies. Scans package.json, Gemfile, requirements.txt; detects CVEs; opens PRs automatically. Made dependency security a default practice, not an afterthought. Free for public repos; integrated into every GitHub repository.",
     "yearNum": 2017,
     "yearLabel": "2017",
     "precision": "year",
@@ -6544,6 +6682,18 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — security"
+      },
+      {
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "GitHub API for dependabot/dependabot-core: created_at 2017-06-02T12:23:31Z.",
+        "url": "https://api.github.com/repos/dependabot/dependabot-core"
+      },
+      {
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "GitHub Blog, 23 May 2019: acquired and integrated Dependabot into GitHub.",
+        "url": "https://github.blog/2019-05-23-introducing-new-ways-to-keep-your-code-secure/"
       }
     ]
   },
@@ -6609,7 +6759,7 @@
   {
     "id": "cors",
     "title": "CORS (Cross-Origin Resource Sharing)",
-    "description": "W3C standardized CORS — the browser mechanism that controls which cross-origin HTTP requests are allowed. `Access-Control-Allow-Origin` is the most-Googled HTTP header in frontend development. CORS exists to enforce the Same-Origin Policy that protects users from malicious cross-site requests.",
+    "description": "First proposed in March 2004 for VoiceXML, CORS became a W3C Recommendation only on 16 January 2014 — the browser mechanism that controls which cross-origin HTTP requests are allowed. `Access-Control-Allow-Origin` is the most-Googled HTTP header in frontend development. CORS exists to enforce the Same-Origin Policy that protects users from malicious cross-site requests.",
     "yearNum": 2004,
     "yearLabel": "2004",
     "precision": "year",
@@ -6632,6 +6782,18 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — security"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Cross-origin resource sharing: proposed in March 2004 for VoiceXML 2.1; accepted as a W3C Recommendation in January 2014.",
+        "url": "https://en.wikipedia.org/wiki/Cross-origin_resource_sharing"
+      },
+      {
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "W3C, Cross-Origin Resource Sharing, W3C Recommendation 16 January 2014.",
+        "url": "https://www.w3.org/TR/2014/REC-cors-20140116/"
       }
     ]
   },
@@ -6786,7 +6948,7 @@
   {
     "id": "app_store",
     "title": "App Store (Apple)",
-    "description": "Apple launched the App Store — the first large-scale curated mobile app marketplace. Third-party apps on iPhone; 30% commission; review process. Created the \"app economy\": $1T+ cumulative developer earnings. Established the platform-as-distribution model and sparked the debate over whether 30% is monopolistic.",
+    "description": "Apple launched the App Store — the first large-scale curated mobile app marketplace. Third-party apps on iPhone; 30% commission; review process. Created the \"app economy\": developers have earned more than $550 billion since 2008. Established the platform-as-distribution model and sparked the debate over whether 30% is monopolistic.",
     "yearNum": 2008,
     "yearLabel": "2008",
     "precision": "year",
@@ -6810,6 +6972,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — mobile"
+      },
+      {
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Apple Newsroom, 2025 marked a record-breaking year for Apple services: developers have earned more than $550 billion since 2008.",
+        "url": "https://www.apple.com/newsroom/2026/01/2025-marked-a-record-breaking-year-for-apple-services/"
       }
     ]
   },
@@ -6845,7 +7013,7 @@
   {
     "id": "kotlin",
     "title": "Kotlin",
-    "description": "JetBrains released Kotlin — a modern, concise, null-safe JVM language. Google announced Kotlin as the preferred language for Android development in 2017. Interoperable with Java: teams could migrate incrementally. Coroutines for async, data classes for models, extension functions for clean APIs. The language Java should have been.",
+    "description": "JetBrains released Kotlin — a modern, concise, null-safe JVM language. Google announced official Android support for Kotlin in 2017, and in May 2019 called Android development increasingly Kotlin-first. Interoperable with Java: teams could migrate incrementally. Coroutines for async, data classes for models, extension functions for clean APIs. The language Java should have been.",
     "yearNum": 2016,
     "yearLabel": "2016",
     "precision": "year",
@@ -6868,6 +7036,18 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — mobile"
+      },
+      {
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Android Developers Blog, 17 May 2017: officially adding support for the Kotlin programming language.",
+        "url": "https://android-developers.googleblog.com/2017/05/android-announces-support-for-kotlin.html"
+      },
+      {
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Android Developers Blog, 7 May 2019: Android development will become increasingly Kotlin-first.",
+        "url": "https://android-developers.googleblog.com/2019/05/google-io-2019-empowering-developers-to-build-experiences-on-Android-Play.html"
       }
     ]
   },
@@ -6988,7 +7168,7 @@
   {
     "id": "android_studio",
     "title": "Android Studio",
-    "description": "Google launched Android Studio (replacing Eclipse ADT) — the official Android IDE based on IntelliJ IDEA. Layout Editor, Emulator, ADB, Logcat, Profiler in one. Made Android development significantly more ergonomic. Kotlin-first since 2017, now with Compose previews and Gemini integration.",
+    "description": "Google launched Android Studio (replacing Eclipse ADT) — the official Android IDE based on IntelliJ IDEA. Layout Editor, Emulator, ADB, Logcat, Profiler in one. Made Android development significantly more ergonomic. Increasingly Kotlin-first since May 2019, now with Compose previews and Gemini integration.",
     "yearNum": 2013,
     "yearLabel": "2013",
     "precision": "year",
@@ -7011,6 +7191,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — mobile"
+      },
+      {
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Android Developers Blog, 7 May 2019: Android development will become increasingly Kotlin-first.",
+        "url": "https://android-developers.googleblog.com/2019/05/google-io-2019-empowering-developers-to-build-experiences-on-Android-Play.html"
       }
     ]
   },
