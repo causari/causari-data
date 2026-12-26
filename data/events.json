@@ -52,6 +52,12 @@
         "type": "demo-seed",
         "reliability": 0.95,
         "citation": "Causari demo-v2.0.html curated baseline"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Proto-cuneiform: \"The earliest clay tablets found date from the Uruk V period, c. 3500-3350 BC\"",
+        "url": "https://en.wikipedia.org/wiki/Proto-cuneiform"
       }
     ]
   },
@@ -113,6 +119,12 @@
         "type": "demo-seed",
         "reliability": 0.95,
         "citation": "Causari demo-v2.0.html curated baseline"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Fall of the Western Roman Empire: \"In 476, the Germanic barbarian king Odoacer deposed the last emperor of the Western Roman Empire\"",
+        "url": "https://en.wikipedia.org/wiki/Fall_of_the_Western_Roman_Empire"
       }
     ]
   },
@@ -141,6 +153,12 @@
         "type": "demo-seed",
         "reliability": 0.95,
         "citation": "Causari demo-v2.0.html curated baseline"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Printing press: \"invented by the German goldsmith Johannes Gutenberg around 1440\"",
+        "url": "https://en.wikipedia.org/wiki/Printing_press"
       }
     ]
   },
@@ -170,6 +188,12 @@
         "type": "demo-seed",
         "reliability": 0.95,
         "citation": "Causari demo-v2.0.html curated baseline"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Renaissance: \"lasting from the 14th century to the 17th century\"",
+        "url": "https://en.wikipedia.org/wiki/Renaissance"
       }
     ]
   },
@@ -199,6 +223,12 @@
         "type": "demo-seed",
         "reliability": 0.95,
         "citation": "Causari demo-v2.0.html curated baseline"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Industrial Revolution: \"Beginning in Great Britain around 1760\"",
+        "url": "https://en.wikipedia.org/wiki/Industrial_Revolution"
       }
     ]
   },
@@ -262,6 +292,12 @@
         "type": "demo-seed",
         "reliability": 0.95,
         "citation": "Causari demo-v2.0.html curated baseline"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, General relativity: \"in November 1915 of what are known as the Einstein field equations\"",
+        "url": "https://en.wikipedia.org/wiki/General_relativity"
       }
     ]
   },
@@ -321,6 +357,12 @@
         "type": "demo-seed",
         "reliability": 0.95,
         "citation": "Causari demo-v2.0.html curated baseline"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Nucleic acid double helix: \"first published in the journal Nature by James Watson and Francis Crick in 1953\"",
+        "url": "https://en.wikipedia.org/wiki/Nucleic_acid_double_helix"
       }
     ]
   },
@@ -349,6 +391,12 @@
         "type": "demo-seed",
         "reliability": 0.95,
         "citation": "Causari demo-v2.0.html curated baseline"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, ARPANET: \"Early packet switching network (1969–1990)\"",
+        "url": "https://en.wikipedia.org/wiki/ARPANET"
       }
     ]
   },
@@ -376,6 +424,12 @@
         "type": "demo-seed",
         "reliability": 0.95,
         "citation": "Causari demo-v2.0.html curated baseline"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, World Wide Web: \"First published 6 August 1991\"",
+        "url": "https://en.wikipedia.org/wiki/World_Wide_Web"
       }
     ]
   },
@@ -404,6 +458,12 @@
         "type": "demo-seed",
         "reliability": 0.95,
         "citation": "Causari demo-v2.0.html curated baseline"
+      },
+      {
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "National Human Genome Research Institute, Human Genome Project Timeline: \"Completed in April 2003, the Human Genome Project gave us the ability to read nature's complete genetic blueprint for a human.\"",
+        "url": "https://www.genome.gov/human-genome-project/timeline"
       }
     ]
   },
@@ -433,6 +493,12 @@
         "type": "demo-seed",
         "reliability": 0.95,
         "citation": "Causari demo-v2.0.html curated baseline"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, iPhone (1st generation): \"officially announced on January 9, 2007\"",
+        "url": "https://en.wikipedia.org/wiki/IPhone_(1st_generation)"
       }
     ]
   },
@@ -462,6 +528,12 @@
         "type": "demo-seed",
         "reliability": 0.95,
         "citation": "Causari demo-v2.0.html curated baseline"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, History of bitcoin: \"On 3 January 2009, the bitcoin network came into existence\"",
+        "url": "https://en.wikipedia.org/wiki/History_of_bitcoin"
       }
     ]
   },
@@ -1215,6 +1287,12 @@
         "type": "demo-seed",
         "reliability": 0.95,
         "citation": "Causari curated baseline — AI history extension"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Dartmouth workshop: \"The Dartmouth Summer Research Project on Artificial Intelligence was a 1956 summer workshop widely considered\"",
+        "url": "https://en.wikipedia.org/wiki/Dartmouth_workshop"
       }
     ]
   },
@@ -1243,6 +1321,12 @@
         "type": "demo-seed",
         "reliability": 0.95,
         "citation": "Causari curated baseline — AI history extension"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Perceptron: \"Rosenblatt described the details of the perceptron in a 1958 paper.\"",
+        "url": "https://en.wikipedia.org/wiki/Perceptron"
       }
     ]
   },
@@ -1271,6 +1355,12 @@
         "type": "demo-seed",
         "reliability": 0.95,
         "citation": "Causari curated baseline — AI history extension"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, AI winter: \"By 1974, funding for AI projects was hard to find.\"",
+        "url": "https://en.wikipedia.org/wiki/AI_winter"
       }
     ]
   },
@@ -1299,6 +1389,12 @@
         "type": "demo-seed",
         "reliability": 0.95,
         "citation": "Causari curated baseline — AI history extension"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Backpropagation: \"He published the algorithm first in a 1985 paper, then in a 1986 Nature paper\"",
+        "url": "https://en.wikipedia.org/wiki/Backpropagation"
       }
     ]
   },
@@ -1327,6 +1423,12 @@
         "type": "demo-seed",
         "reliability": 0.95,
         "citation": "Causari curated baseline — AI history extension"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Deep Blue (chess computer): \"before it faced Kasparov again in May 1997, when it won the six-game rematch\"",
+        "url": "https://en.wikipedia.org/wiki/Deep_Blue_(chess_computer)"
       }
     ]
   },
@@ -1389,6 +1491,12 @@
         "type": "demo-seed",
         "reliability": 0.95,
         "citation": "Causari curated baseline — AI history extension"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, AlexNet: \"ImageNet competition [ edit ] The version they used to enter the 2012 ImageNet competition was an ensemble of 7 AlexNets.\"",
+        "url": "https://en.wikipedia.org/wiki/AlexNet"
       }
     ]
   },
@@ -1417,6 +1525,12 @@
         "type": "demo-seed",
         "reliability": 0.95,
         "citation": "Causari curated baseline — AI history extension"
+      },
+      {
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Google DeepMind, AlphaGo: \"AlphaGo's 4-1 victory in Seoul, South Korea, in March 2016\"",
+        "url": "https://deepmind.google/research/alphago/"
       }
     ]
   },
@@ -1445,6 +1559,12 @@
         "type": "demo-seed",
         "reliability": 0.95,
         "citation": "Causari curated baseline — AI history extension"
+      },
+      {
+        "type": "paper",
+        "reliability": 0.95,
+        "citation": "arXiv, BERT: Pre-training of Deep Bidirectional Transformers: \"It obtains new state-of-the-art results on eleven natural language processing tasks\"",
+        "url": "https://arxiv.org/abs/1810.04805"
       }
     ]
   },
@@ -1472,6 +1592,12 @@
         "type": "demo-seed",
         "reliability": 0.95,
         "citation": "Causari curated baseline — AI history extension"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, GPT-2: \"full release of the 1.5-billion-parameter model on November 5, 2019.\"",
+        "url": "https://en.wikipedia.org/wiki/GPT-2"
       }
     ]
   },
@@ -1501,6 +1627,12 @@
         "type": "demo-seed",
         "reliability": 0.95,
         "citation": "Causari curated baseline — AI history extension"
+      },
+      {
+        "type": "paper",
+        "reliability": 0.95,
+        "citation": "arXiv, Language Models are Few-Shot Learners: \"an autoregressive language model with 175 billion parameters\"",
+        "url": "https://arxiv.org/abs/2005.14165"
       }
     ]
   },
@@ -1529,6 +1661,12 @@
         "type": "demo-seed",
         "reliability": 0.95,
         "citation": "Causari curated baseline — AI history extension"
+      },
+      {
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Google DeepMind, AlphaFold: a solution to a 50-year-old grand challenge in biology: \"a 50-year-old grand challenge in biology\"",
+        "url": "https://deepmind.google/blog/alphafold-a-solution-to-a-50-year-old-grand-challenge-in-biology/"
       }
     ]
   },
@@ -1639,6 +1777,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — computing history"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Analytical engine: \"It was first described in 1837 as the successor to Babbage's difference engine\"",
+        "url": "https://en.wikipedia.org/wiki/Analytical_Engine"
       }
     ]
   },
@@ -1667,6 +1811,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — computing history"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Ada Lovelace: \"The translation and notes were then published in the September 1843 edition\"",
+        "url": "https://en.wikipedia.org/wiki/Ada_Lovelace"
       }
     ]
   },
@@ -1695,6 +1845,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — computing history"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Boolean algebra: \"set forth more fully in his An Investigation of the Laws of Thought (1854).\"",
+        "url": "https://en.wikipedia.org/wiki/Boolean_algebra"
       }
     ]
   },
@@ -1756,6 +1912,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — computing history"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, ENIAC: \"ENIAC was completed in 1945 and first put to work for practical purposes on December 10, 1945.\"",
+        "url": "https://en.wikipedia.org/wiki/ENIAC"
       }
     ]
   },
@@ -1784,6 +1946,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — computing history"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Von Neumann architecture: \"written by John von Neumann in 1945\"",
+        "url": "https://en.wikipedia.org/wiki/Von_Neumann_architecture"
       }
     ]
   },
@@ -1812,6 +1980,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — computing history"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Transistor: \"a point-contact transistor invented in 1947 by physicists John Bardeen , Walter Brattain , and William Shockley at Bell Labs\"",
+        "url": "https://en.wikipedia.org/wiki/Transistor"
       }
     ]
   },
@@ -1841,6 +2015,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — computing history"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, A Mathematical Theory of Communication: \"published in Bell System Technical Journal in 1948\"",
+        "url": "https://en.wikipedia.org/wiki/A_Mathematical_Theory_of_Communication"
       }
     ]
   },
@@ -1868,6 +2048,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — computing history"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Fortran: \"the first FORTRAN compiler delivered in April 1957.\"",
+        "url": "https://en.wikipedia.org/wiki/Fortran"
       }
     ]
   },
@@ -1895,6 +2081,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — computing history"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Integrated circuit: \"the first working example of an integrated circuit on 12 September 1958\"",
+        "url": "https://en.wikipedia.org/wiki/Integrated_circuit"
       }
     ]
   },
@@ -1923,6 +2115,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — computing history"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, COBOL: \"COBOL's design was started in 1959 by\"",
+        "url": "https://en.wikipedia.org/wiki/COBOL"
       }
     ]
   },
@@ -1951,6 +2149,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — computing history"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Compatible Time-Sharing System: \"in November 1961.\"",
+        "url": "https://en.wikipedia.org/wiki/Compatible_Time-Sharing_System"
       }
     ]
   },
@@ -2012,6 +2216,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — computing history"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Unix: \"the development of which started in 1969\"",
+        "url": "https://en.wikipedia.org/wiki/Unix"
       }
     ]
   },
@@ -2040,6 +2250,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — computing history"
+      },
+      {
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "IBM Research, A Relational Model of Data for Large Shared Data Banks: \"A Relational Model of Data for Large Shared Data Banks\"",
+        "url": "https://research.ibm.com/publications/a-relational-model-of-data-for-large-shared-data-banks"
       }
     ]
   },
@@ -2067,6 +2283,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — computing history"
+      },
+      {
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Dennis M. Ritchie, Bell Labs, The Development of the C Language: \"the most creative period occurred during 1972\"",
+        "url": "https://www.nokia.com/bell-labs/about/dennis-m-ritchie/chist.html"
       }
     ]
   },
@@ -2094,6 +2316,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — computing history"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Ethernet: \"In a 12-page memo written on May 22, 1973, Metcalfe named the concept \"The Ether Network.\"\"",
+        "url": "https://en.wikipedia.org/wiki/Ethernet"
       }
     ]
   },
@@ -2122,6 +2350,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — computing history"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Xerox Alto: \"The first machines were introduced on March 1, 1973\"",
+        "url": "https://en.wikipedia.org/wiki/Xerox_Alto"
       }
     ]
   },
@@ -2150,6 +2384,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — computing history"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, IBM Personal Computer: \"Released on August 12, 1981\"",
+        "url": "https://en.wikipedia.org/wiki/IBM_Personal_Computer"
       }
     ]
   },
@@ -2178,6 +2418,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — computing history"
+      },
+      {
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "RFC Editor, RFC 801 NCP/TCP Transition Plan: \"complete switch over from the NCP to IP/TCP by 1 January 1983\"",
+        "url": "https://www.rfc-editor.org/rfc/rfc801"
       }
     ]
   },
@@ -2207,6 +2453,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — computing history"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, GNU Project: \"announced by Richard Stallman on September 27, 1983\"",
+        "url": "https://en.wikipedia.org/wiki/GNU_Project"
       }
     ]
   },
@@ -2235,6 +2487,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — computing history"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Macintosh 128K: \"Sales were strong at its initial release on January 24, 1984\"",
+        "url": "https://en.wikipedia.org/wiki/Macintosh_128K"
       }
     ]
   },
@@ -2263,6 +2521,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — computing history"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Domain Name System: \"Mockapetris instead created the Domain Name System in 1983\"",
+        "url": "https://en.wikipedia.org/wiki/Domain_Name_System"
       }
     ]
   },
@@ -2291,6 +2555,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — computing history"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Linux kernel: \"Linus Torvalds Release 0.02 (5 October 1991\"",
+        "url": "https://en.wikipedia.org/wiki/Linux_kernel"
       }
     ]
   },
@@ -2318,6 +2588,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — computing history"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, History of Python: \"Van Rossum first published the code (for Python version 0.9.1) to alt.sources in February 1991.\"",
+        "url": "https://en.wikipedia.org/wiki/History_of_Python"
       }
     ]
   },
@@ -2345,6 +2621,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — computing history"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Java (programming language): \"It was released in May 1995 as a core component of Sun's Java platform\"",
+        "url": "https://en.wikipedia.org/wiki/Java_(programming_language)"
       }
     ]
   },
@@ -2373,6 +2655,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — computing history"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, JavaScript: \"Created by Brendan Eich in 1995\"",
+        "url": "https://en.wikipedia.org/wiki/JavaScript"
       }
     ]
   },
@@ -2400,6 +2688,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — computing history"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, PostgreSQL: \"In 1996, the project was renamed to PostgreSQL to reflect its support for SQL.\"",
+        "url": "https://en.wikipedia.org/wiki/PostgreSQL"
       }
     ]
   },
@@ -2429,6 +2723,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — computing history"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, PageRank: \"In the same year PageRank was introduced (1998), Jon Kleinberg published his work on HITS .\"",
+        "url": "https://en.wikipedia.org/wiki/PageRank"
       }
     ]
   },
@@ -2456,6 +2756,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — computing history"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Representational state transfer: \"representational state transfer was introduced and defined in 2000 by computer scientist Roy Fielding in his doctoral dissertation.\"",
+        "url": "https://en.wikipedia.org/wiki/Representational_state_transfer"
       }
     ]
   },
@@ -2484,6 +2790,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — computing history"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Agile software development: \"In 2001, seventeen software developers met at a resort in Snowbird, Utah\"",
+        "url": "https://en.wikipedia.org/wiki/Agile_software_development"
       }
     ]
   },
@@ -2511,6 +2823,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — computing history"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Git: \"Torvalds started developing Git in April 2005 after the free license for BitKeeper\"",
+        "url": "https://en.wikipedia.org/wiki/Git"
       }
     ]
   },
@@ -2540,6 +2858,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — computing history"
+      },
+      {
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Amazon Web Services, Announcing Amazon Elastic Compute Cloud (Amazon EC2) - beta: \"provides resizable compute capacity in the cloud\"",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2006/08/24/announcing-amazon-elastic-compute-cloud-amazon-ec2---beta/"
       }
     ]
   },
@@ -2568,6 +2892,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — computing history"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, GitHub: \"The site was launched in April 2008 by Tom Preston-Werner , Chris Wanstrath , P. J. Hyett , and Scott Chacon\"",
+        "url": "https://en.wikipedia.org/wiki/GitHub"
       }
     ]
   },
@@ -2596,6 +2926,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — computing history"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Stack Overflow: \"Created in 2008 by Jeff Atwood and Joel Spolsky\"",
+        "url": "https://en.wikipedia.org/wiki/Stack_Overflow"
       }
     ]
   },
@@ -2624,6 +2960,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — computing history"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Node.js: \"Node.js was initially written by Ryan Dahl in 2009\"",
+        "url": "https://en.wikipedia.org/wiki/Node.js"
       }
     ]
   },
@@ -2653,6 +2995,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — computing history"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Go (programming language): \"Go was publicly announced in November 2009\"",
+        "url": "https://en.wikipedia.org/wiki/Go_(programming_language)"
       }
     ]
   },
@@ -2681,6 +3029,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — computing history"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, NoSQL: \"reintroduced the term NoSQL in early 2009\"",
+        "url": "https://en.wikipedia.org/wiki/NoSQL"
       }
     ]
   },
@@ -2750,6 +3104,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — computing history"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, TypeScript: \"TypeScript was released to the public in October 2012, with version 0.8\"",
+        "url": "https://en.wikipedia.org/wiki/TypeScript"
       }
     ]
   },
@@ -2778,6 +3138,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — computing history"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Docker (software): \"It was released as open-source in March 2013.\"",
+        "url": "https://en.wikipedia.org/wiki/Docker_(software)"
       }
     ]
   },
@@ -2806,6 +3172,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — computing history"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, React (software): \"The project was officially open-sourced, marking a significant turning point in its adoption and growth, at JSConf US, in May 2013.\"",
+        "url": "https://en.wikipedia.org/wiki/React_(software)"
       }
     ]
   },
@@ -2836,6 +3208,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — computing history"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Kubernetes: \"Release 0.2 [ 1 ] / 9 September 2014\"",
+        "url": "https://en.wikipedia.org/wiki/Kubernetes"
       }
     ]
   },
@@ -2865,6 +3243,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — computing history"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Terraform (software): \"Terraform was launched by HashiCorp in 2014.\"",
+        "url": "https://en.wikipedia.org/wiki/Terraform_(software)"
       }
     ]
   },
@@ -2893,6 +3277,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — computing history"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Rust (programming language): \"The first stable release, Rust 1.0, was published in May 2015.\"",
+        "url": "https://en.wikipedia.org/wiki/Rust_(programming_language)"
       }
     ]
   },
@@ -2920,6 +3310,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — computing history"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, GraphQL: \"released a draft specification and reference implementation as open source in 2015.\"",
+        "url": "https://en.wikipedia.org/wiki/GraphQL"
       }
     ]
   },
@@ -2948,6 +3344,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — computing history"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Visual Studio Code: \"Visual Studio Code was first announced on April 29, 2015, by Microsoft\"",
+        "url": "https://en.wikipedia.org/wiki/Visual_Studio_Code"
       }
     ]
   },
@@ -2976,6 +3378,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — computing history"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, WebSocket: \"was finalized under Ian Fette in December 2011.\"",
+        "url": "https://en.wikipedia.org/wiki/WebSocket"
       }
     ]
   },
@@ -3006,6 +3414,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — computing history"
+      },
+      {
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Anthropic, Introducing the Model Context Protocol: \"Today, we're open-sourcing the Model Context Protocol (MCP)\"",
+        "url": "https://www.anthropic.com/news/model-context-protocol"
       }
     ]
   },
@@ -3034,6 +3448,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — computing history"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Microservices: \"(28 August 2014)\"",
+        "url": "https://en.wikipedia.org/wiki/Microservices"
       }
     ]
   },
@@ -3062,6 +3482,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — web ecosystem"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Sass (style sheet language): \"implementation created in 2006\"",
+        "url": "https://en.wikipedia.org/wiki/Sass_(style_sheet_language)"
       }
     ]
   },
@@ -3090,6 +3516,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — web ecosystem"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Bootstrap (front-end framework): \"released as an open-source project on August 19, 2011\"",
+        "url": "https://en.wikipedia.org/wiki/Bootstrap_(front-end_framework)"
       }
     ]
   },
@@ -3118,6 +3550,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — web ecosystem"
+      },
+      {
+        "type": "news",
+        "reliability": 0.9,
+        "citation": "Laravel News, Tailwind CSS Launches Its First Public Release: \"Published November 1, 2017 Yesterday the first public release of Tailwind CSS was released as version 0.1.0\"",
+        "url": "https://laravel-news.com/tailwind-css-public-release"
       }
     ]
   },
@@ -3146,6 +3584,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — web ecosystem"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, jQuery: \"jQuery was originally created in January 2006 at BarCamp NYC by John Resig\"",
+        "url": "https://en.wikipedia.org/wiki/JQuery"
       }
     ]
   },
@@ -3174,6 +3618,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — web ecosystem"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Ajax (programming): \"The term Ajax was publicly used on 18 February 2005 by Jesse James Garrett\"",
+        "url": "https://en.wikipedia.org/wiki/Ajax_(programming)"
       }
     ]
   },
@@ -3202,6 +3652,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — web ecosystem"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, npm: \"npm (originally short for Node Package Manager) was created in 2010 by Isaac Z. Schlueter\"",
+        "url": "https://en.wikipedia.org/wiki/Npm_(software)"
       }
     ]
   },
@@ -3230,6 +3686,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — web ecosystem"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, AngularJS: \"October 20, 2010\"",
+        "url": "https://en.wikipedia.org/wiki/AngularJS"
       }
     ]
   },
@@ -3258,6 +3720,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — web ecosystem"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Angular (web framework): \"The final version was released on 14 September 2016.\"",
+        "url": "https://en.wikipedia.org/wiki/Angular_(web_framework)"
       }
     ]
   },
@@ -3286,6 +3754,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — web ecosystem"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Vue.js: \"Vue was first publicly announced the following February, in 2014\"",
+        "url": "https://en.wikipedia.org/wiki/Vue.js"
       }
     ]
   },
@@ -3314,6 +3788,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — web ecosystem"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Svelte: \"Version 1 of Svelte was written in JavaScript and was released on 29 November 2016.\"",
+        "url": "https://en.wikipedia.org/wiki/Svelte"
       }
     ]
   },
@@ -3342,6 +3822,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — web ecosystem"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Redux (software): \"Redux was created by Dan Abramov and Andrew Clark in 2015.\"",
+        "url": "https://en.wikipedia.org/wiki/Redux_(software)"
       }
     ]
   },
@@ -3370,6 +3856,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — web ecosystem"
+      },
+      {
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "GitHub ReadME, From a master's thesis to webpack: \"webpack's official release date was March 10, 2012\"",
+        "url": "https://github.com/readme/podcast/masters-thesis-to-webpack"
       }
     ]
   },
@@ -3398,6 +3890,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — web ecosystem"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Babel (transcompiler): \"Original author Sebastian McKenzie Developer Contributors Release September 28, 2014\"",
+        "url": "https://en.wikipedia.org/wiki/Babel_(transcompiler)"
       }
     ]
   },
@@ -3427,6 +3925,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — web ecosystem"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Vite: \"Original author Evan You Developer VoidZero Inc Release 20 April 2020\"",
+        "url": "https://en.wikipedia.org/wiki/Vite_(software)"
       }
     ]
   },
@@ -3455,6 +3959,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — web ecosystem"
+      },
+      {
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "esbuild, Changelog 2020: \"This changelog documents all esbuild versions published in the year 2020\"",
+        "url": "https://raw.githubusercontent.com/evanw/esbuild/main/CHANGELOG-2020.md"
       }
     ]
   },
@@ -3484,6 +3994,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — web ecosystem"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Next.js: \"Next.js was first released as an open-source project on GitHub on October 25, 2016.\"",
+        "url": "https://en.wikipedia.org/wiki/Next.js"
       }
     ]
   },
@@ -3511,6 +4027,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — web ecosystem"
+      },
+      {
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Svelte, What's the deal with SvelteKit?: \"SvelteKit fully embraces the serverless paradigm, and will launch with support for all the major serverless providers\"",
+        "url": "https://svelte.dev/blog/whats-the-deal-with-sveltekit"
       }
     ]
   },
@@ -3540,6 +4062,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — web ecosystem"
+      },
+      {
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Remix, Seed Funding for Remix: \"October 11, 2021 Seed Funding for Remix Michael Jackson Co-Founder Ryan Florence Co-Founder Today we are happy to announce $3M in funding for Remix\"",
+        "url": "https://remix.run/blog/seed-funding-for-remix"
       }
     ]
   },
@@ -3568,6 +4096,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — web ecosystem"
+      },
+      {
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Astro, Introducing Astro: Ship Less JavaScript: \"Astro renders your entire page to static HTML, removing all JavaScript from your final build by default.\"",
+        "url": "https://astro.build/blog/introducing-astro/"
       }
     ]
   },
@@ -3596,6 +4130,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — web ecosystem"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Deno (software): \"Deno was announced at JSConf EU 2018\"",
+        "url": "https://en.wikipedia.org/wiki/Deno_(software)"
       }
     ]
   },
@@ -3625,6 +4165,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — web ecosystem"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Bun (software): \"Bun was originally developed by Jarred Sumner, with its initial release in September 2021.\"",
+        "url": "https://en.wikipedia.org/wiki/Bun_(software)"
       }
     ]
   },
@@ -3655,6 +4201,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — web ecosystem"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, HTTP/2: \"The initial HTTP/2 specification was published as RFC 7540 on May 14, 2015.\"",
+        "url": "https://en.wikipedia.org/wiki/HTTP/2"
       }
     ]
   },
@@ -3724,6 +4276,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — web ecosystem"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Progressive web app: \"In 2015, designer Frances Berriman and\"",
+        "url": "https://en.wikipedia.org/wiki/Progressive_web_app"
       }
     ]
   },
@@ -3785,6 +4343,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — web ecosystem"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Web Components: \"In 2011, Web Components were introduced for the first time by Alex Russell at Fronteers Conference.\"",
+        "url": "https://en.wikipedia.org/wiki/Web_Components"
       }
     ]
   },
@@ -3813,6 +4377,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — web ecosystem"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Electron (software framework): \"Release 15 July 2013\"",
+        "url": "https://en.wikipedia.org/wiki/Electron_(software_framework)"
       }
     ]
   },
@@ -3841,6 +4411,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — web ecosystem"
+      },
+      {
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Meta Engineering, Jest and the OpenJS Foundation: \"It was open-sourced in 2014 and maintained part-time by engineers at Meta until 2016\"",
+        "url": "https://engineering.fb.com/2022/05/11/open-source/jest-openjs-foundation/"
       }
     ]
   },
@@ -3869,6 +4445,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — web ecosystem"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, ESLint: \"It was created by Nicholas C. Zakas in 2013.\"",
+        "url": "https://en.wikipedia.org/wiki/ESLint"
       }
     ]
   },
@@ -3897,6 +4479,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — web ecosystem"
+      },
+      {
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "James Long, A Prettier JavaScript Formatter: \"January 10, 2017 Today I am announcing prettier , a JavaScript formatter\"",
+        "url": "https://archive.jlongster.com/A-Prettier-Formatter"
       }
     ]
   },
@@ -3927,6 +4515,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — web ecosystem"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Vercel: \"Vercel was founded by Guillermo Rauch in 2015 as ZEIT\"",
+        "url": "https://en.wikipedia.org/wiki/Vercel"
       }
     ]
   },
@@ -3957,6 +4551,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — web ecosystem"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Netlify: \"The company was founded in 2014 by Danish entrepreneur Mathias Biilmann\"",
+        "url": "https://en.wikipedia.org/wiki/Netlify"
       }
     ]
   },
@@ -3986,6 +4586,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — web ecosystem"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, JAMstack: \"stands for JavaScript , API and Markup (generated by a static site generator ) and was coined by Mathias (Matt) Biilmann, CEO of Netlify , in 2015.\"",
+        "url": "https://en.wikipedia.org/wiki/JAMstack"
       }
     ]
   },
@@ -4015,6 +4621,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — web ecosystem"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, React Native: \"In 2015, after months of development, Facebook released the first version for the React JavaScript Configuration.\"",
+        "url": "https://en.wikipedia.org/wiki/React_Native"
       }
     ]
   },
@@ -4044,6 +4656,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — web ecosystem"
+      },
+      {
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Storybook, The Storybook Story: \"Storybook 1.0 was developed by a startup called Kadira and launched in April 2016.\"",
+        "url": "https://storybook.js.org/blog/the-storybook-story"
       }
     ]
   },
@@ -4073,6 +4691,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — cloud & devops"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Apache HTTP Server: \"development of Apache began in early 1995\"",
+        "url": "https://en.wikipedia.org/wiki/Apache_HTTP_Server"
       }
     ]
   },
@@ -4102,6 +4726,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — cloud & devops"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, nginx: \"created by Russian developer Igor Sysoev and publicly released in 2004.\"",
+        "url": "https://en.wikipedia.org/wiki/Nginx"
       }
     ]
   },
@@ -4131,6 +4761,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — cloud & devops"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, HAProxy: \"Original author Willy Tarreau Release December 16, 2001\"",
+        "url": "https://en.wikipedia.org/wiki/HAProxy"
       }
     ]
   },
@@ -4195,6 +4831,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — cloud & devops"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Apache Kafka: \"Original author LinkedIn Developer Apache Software Foundation Release January 2011\"",
+        "url": "https://en.wikipedia.org/wiki/Apache_Kafka"
       }
     ]
   },
@@ -4224,6 +4866,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — cloud & devops"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Redis: \"Release February 26, 2009\"",
+        "url": "https://en.wikipedia.org/wiki/Redis"
       }
     ]
   },
@@ -4253,6 +4901,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — cloud & devops"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Jenkins (software): \"was renamed in 2011 after a dispute with Oracle\"",
+        "url": "https://en.wikipedia.org/wiki/Jenkins_(software)"
       }
     ]
   },
@@ -4282,6 +4936,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — cloud & devops"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, GitLab: \"GitLab was created in 2011 by Ukrainian programmer Dmytro Zaporozhets\"",
+        "url": "https://en.wikipedia.org/wiki/GitLab"
       }
     ]
   },
@@ -4311,6 +4971,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — cloud & devops"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, GitHub: \"It was first announced in October 2018 at GitHub Universe\"",
+        "url": "https://en.wikipedia.org/wiki/GitHub"
       }
     ]
   },
@@ -4340,6 +5006,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — cloud & devops"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Ansible (software): \"Originally written by Michael DeHaan in 2012\"",
+        "url": "https://en.wikipedia.org/wiki/Ansible_(software)"
       }
     ]
   },
@@ -4370,6 +5042,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — cloud & devops"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Prometheus (software): \"Prometheus originated at SoundCloud in 2012\"",
+        "url": "https://en.wikipedia.org/wiki/Prometheus_(software)"
       }
     ]
   },
@@ -4399,6 +5077,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — cloud & devops"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Grafana: \"released Grafana in January 2014\"",
+        "url": "https://en.wikipedia.org/wiki/Grafana"
       }
     ]
   },
@@ -4426,6 +5110,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — cloud & devops"
+      },
+      {
+        "type": "news",
+        "reliability": 0.9,
+        "citation": "CIO, Sentry's David Cramer on bootstrapping a unicorn: \"Sentry was started as an open source project by David Cramer in 2008 to provide monitoring services for application developers.\"",
+        "url": "https://www.cio.com/article/401704/sentrys-david-cramer-on-bootstrapping-a-unicorn.html"
       }
     ]
   },
@@ -4455,6 +5145,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — cloud & devops"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Datadog: \"Datadog was founded in New York City in 2010\"",
+        "url": "https://en.wikipedia.org/wiki/Datadog"
       }
     ]
   },
@@ -4485,6 +5181,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — cloud & devops"
+      },
+      {
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Google Open Source Blog, OpenTelemetry: The Merger of OpenCensus and OpenTracing: \"OpenTracing and OpenCensus are merging to form OpenTelemetry\"",
+        "url": "https://opensource.googleblog.com/2019/05/opentelemetry-merger-of-opencensus-and.html"
       }
     ]
   },
@@ -4515,6 +5217,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — cloud & devops"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, gRPC: \"In March 2015, Google decided to build the next version of Stubby and make it open source\"",
+        "url": "https://en.wikipedia.org/wiki/GRPC"
       }
     ]
   },
@@ -4545,6 +5253,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — cloud & devops"
+      },
+      {
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Istio, Istio 0.1 announcement: \"May 24, 2017 Google, IBM, and Lyft are proud to announce the first public release of Istio\"",
+        "url": "https://istio.io/blog/2017/0.1-announcement/"
       }
     ]
   },
@@ -4575,6 +5289,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — cloud & devops"
+      },
+      {
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Matt Klein, Five years of Envoy: \"Envoy became open source on September 14th, 2016.\"",
+        "url": "https://mattklein123.dev/2021/09/14/5-years-envoy-oss/"
       }
     ]
   },
@@ -4604,6 +5324,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — cloud & devops"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Helm (package manager): \"Helm began in 2015 as\"",
+        "url": "https://en.wikipedia.org/wiki/Helm_(package_manager)"
       }
     ]
   },
@@ -4633,6 +5359,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — cloud & devops"
+      },
+      {
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Red Hat, Red Hat and Intuit Join Forces on Argo Project: \"in January 2018\"",
+        "url": "https://www.redhat.com/en/about/press-releases/red-hat-and-intuit-join-forces-argo-project-extending-gitops-community-innovation-better-manage-multi-cluster-cloud-native-applications-scale"
       }
     ]
   },
@@ -4663,6 +5395,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — cloud & devops"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, etcd: \"it was first announced in June of 2013.\"",
+        "url": "https://en.wikipedia.org/wiki/Etcd"
       }
     ]
   },
@@ -4692,6 +5430,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — cloud & devops"
+      },
+      {
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Docker, Introducing containerd: \"Today Docker is spinning out its core container runtime functionality into a standalone component, incorporating it into a separate project called containerd\"",
+        "url": "https://www.docker.com/blog/introducing-containerd/"
       }
     ]
   },
@@ -4722,6 +5466,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — cloud & devops"
+      },
+      {
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Joe Duffy, Hello, Pulumi!: \"Today we launched Pulumi, a new open source cloud development platform.\"",
+        "url": "https://joeduffyblog.com/2018/06/18/hello-pulumi/"
       }
     ]
   },
@@ -4752,6 +5502,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — cloud & devops"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Let's Encrypt: \"On September 14, 2015, Let's Encrypt issued its first certificate\"",
+        "url": "https://en.wikipedia.org/wiki/Let's_Encrypt"
       }
     ]
   },
@@ -4782,6 +5538,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — cloud & devops"
+      },
+      {
+        "type": "news",
+        "reliability": 0.9,
+        "citation": "SD Times, HashiCorp launches Vault: \"April 29, 2015 HashiCorp, a leader in the DevOps marketplace, has released Vault, a unified solution for secure key and secret management\"",
+        "url": "https://sdtimes.com/hashicorp-launches-a-key-and-secret-manager-to-improve-and-simplify-modern-enterprise-security/"
       }
     ]
   },
@@ -4813,6 +5575,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — cloud & devops"
+      },
+      {
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Cloudflare Blog, Happy Second Birthday CloudFlare!: \"On September 27, 2010, CloudFlare launched\"",
+        "url": "https://blog.cloudflare.com/happy-birthday-cloudflare/"
       }
     ]
   },
@@ -4843,6 +5611,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — cloud & devops"
+      },
+      {
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Cloudflare Blog, Introducing Cloudflare Workers: \"You'll soon be able to deploy JavaScript to Cloudflare's edge\"",
+        "url": "https://blog.cloudflare.com/introducing-cloudflare-workers/"
       }
     ]
   },
@@ -4872,6 +5646,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — cloud & devops"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Elasticsearch: \"He released the first version of Elasticsearch in February 2010\"",
+        "url": "https://en.wikipedia.org/wiki/Elasticsearch"
       }
     ]
   },
@@ -4901,6 +5681,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — cloud & devops"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Consul (software): \"Consul was initially released in 2014 as a service discovery platform.\"",
+        "url": "https://en.wikipedia.org/wiki/Consul_(software)"
       }
     ]
   },
@@ -4965,6 +5751,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — cloud & devops"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, PagerDuty: \"The company was founded 2009 in Toronto, Ontario, by\"",
+        "url": "https://en.wikipedia.org/wiki/PagerDuty"
       }
     ]
   },
@@ -4995,6 +5787,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — cloud & devops"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, eBPF: \"March 2014 David S. Miller , primary maintainer of the Linux networking stack, accepted the rework of the old in-kernel BPF interpreter .\"",
+        "url": "https://en.wikipedia.org/wiki/EBPF"
       }
     ]
   },
@@ -5024,6 +5822,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — databases"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, MySQL: \"The first version of MySQL appeared on 23 May 1995.\"",
+        "url": "https://en.wikipedia.org/wiki/MySQL"
       }
     ]
   },
@@ -5053,6 +5857,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — databases"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, SQLite: \"In August 2000, version 1.0 of SQLite was released\"",
+        "url": "https://en.wikipedia.org/wiki/SQLite"
       }
     ]
   },
@@ -5082,6 +5892,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — databases"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, MongoDB: \"Released in February 2009 by 10gen (now MongoDB Inc. ), it supports features like sharding , replication , and ACID transactions (from version 4.0).\"",
+        "url": "https://en.wikipedia.org/wiki/MongoDB"
       }
     ]
   },
@@ -5111,6 +5927,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — databases"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Apache Cassandra: \"Facebook released Cassandra as open-source software on Google Code in July 2008\"",
+        "url": "https://en.wikipedia.org/wiki/Apache_Cassandra"
       }
     ]
   },
@@ -5140,6 +5962,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — databases"
+      },
+      {
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "All Things Distributed, Amazon DynamoDB: \"Today is a very exciting day as we release Amazon DynamoDB , a fast, highly reliable and cost-effective NoSQL database service\"",
+        "url": "https://www.allthingsdistributed.com/2012/01/amazon-dynamodb.html"
       }
     ]
   },
@@ -5169,6 +5997,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — databases"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, InfluxDB: \"Errplane began developing InfluxDB as an open-source project in late 2013\"",
+        "url": "https://en.wikipedia.org/wiki/InfluxDB"
       }
     ]
   },
@@ -5197,6 +6031,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — databases"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Neo4j: \"founded in 2007 in Sweden as an open source project by Emil Eifrem\"",
+        "url": "https://en.wikipedia.org/wiki/Neo4j"
       }
     ]
   },
@@ -5226,6 +6066,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — databases"
+      },
+      {
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Vitess, History: \"Vitess was created in 2010 to solve the MySQL scalability challenges that the team at YouTube faced.\"",
+        "url": "https://vitess.io/docs/24.0/overview/history/"
       }
     ]
   },
@@ -5291,6 +6137,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — databases"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, BigQuery: \"BigQuery was announced in May 2010 and made generally available in November 2011\"",
+        "url": "https://en.wikipedia.org/wiki/BigQuery"
       }
     ]
   },
@@ -5362,6 +6214,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — databases"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, ClickHouse: \"available as open source in 2016\"",
+        "url": "https://en.wikipedia.org/wiki/ClickHouse"
       }
     ]
   },
@@ -5391,6 +6249,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — databases"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, CockroachDB: \"Cockroach Labs was founded in 2015\"",
+        "url": "https://en.wikipedia.org/wiki/CockroachDB"
       }
     ]
   },
@@ -5419,6 +6283,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — databases"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Data build tool: \"It started at RJMetrics in 2016 as a solution to add basic transformation capabilities to Stitch (acquired by Talend in 2018).\"",
+        "url": "https://en.wikipedia.org/wiki/Data_build_tool"
       }
     ]
   },
@@ -5447,6 +6317,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — databases"
+      },
+      {
+        "type": "news",
+        "reliability": 0.9,
+        "citation": "TechCrunch, Supabase raises $6M for its open-source Firebase alternative: \"December 15, 2020 Supabase , a YC-incubated startup that offers developers an open-source alternative to Google's Firebase\"",
+        "url": "https://techcrunch.com/2020/12/15/supabase-raises-6m-for-its-open-source-firebase-alternative/"
       }
     ]
   },
@@ -5474,6 +6350,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — databases"
+      },
+      {
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "PlanetScale, About us — PlanetScale: \"PlanetScale was founded in 2018 by the co-creators and maintainers of the\"",
+        "url": "https://planetscale.com/about"
       }
     ]
   },
@@ -5502,6 +6384,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — databases"
+      },
+      {
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Tiger Data, When Boring is Awesome: \"Building a Scalable Time-Series Database on PostgreSQL By Ajay Kulkarni April 4th, 2017\"",
+        "url": "https://www.tigerdata.com/blog/when-boring-is-awesome-building-a-scalable-time-series-database-on-postgresql-2900ea453ee2"
       }
     ]
   },
@@ -5531,6 +6419,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — databases"
+      },
+      {
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Pinecone, Company: \"Pinecone was founded in 2019 by Edo Liberty.\"",
+        "url": "https://www.pinecone.io/company/"
       }
     ]
   },
@@ -5560,6 +6454,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — databases"
+      },
+      {
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "PostgreSQL Extension Network, vector 0.2.1: Open-source vector similarity search for Postgres: \"Supports L2 distance, inner product, and cosine distance\"",
+        "url": "https://pgxn.org/dist/vector/0.2.1"
       }
     ]
   },
@@ -5588,6 +6488,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — databases"
+      },
+      {
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Neon, SELECT 'Hello, World': \"scale down to 0 when the database is not in use\"",
+        "url": "https://neon.com/blog/hello-world"
       }
     ]
   },
@@ -5617,6 +6523,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — databases"
+      },
+      {
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Prisma, Prisma 2 Preview: \"We are excited to share the Prisma 2 Preview today.\"",
+        "url": "https://www.prisma.io/blog/announcing-prisma-2-zq1s745db8i5"
       }
     ]
   },
@@ -5645,6 +6557,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — databases"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, SQLAlchemy: \"SQLAlchemy was first released in February 2006.\"",
+        "url": "https://en.wikipedia.org/wiki/SQLAlchemy"
       }
     ]
   },
@@ -5673,6 +6591,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — databases"
+      },
+      {
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Redgate, Redgate Flyway Community: \"In continual development since 2010\"",
+        "url": "https://www.red-gate.com/products/flyway/community/"
       }
     ]
   },
@@ -5701,6 +6625,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — databases"
+      },
+      {
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Drizzle Team, Drizzle ORM: \"Drizzle has exactly 0 dependencies!\"",
+        "url": "https://orm.drizzle.team/docs/overview"
       }
     ]
   },
@@ -5730,6 +6660,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — databases"
+      },
+      {
+        "type": "news",
+        "reliability": 0.9,
+        "citation": "FOSDEM, Introduction of OSS Weaviate: \"FOSDEM 2019 - AMENDMENT Introduction of OSS Weaviate, the Decentralised Knowledge Graph\"",
+        "url": "https://archive.fosdem.org/2019/schedule/event/graph_weaviate_knowledge_graph/"
       }
     ]
   },
@@ -5760,6 +6696,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — AI tooling"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, CUDA: \"Developer Nvidia Release February 16, 2007\"",
+        "url": "https://en.wikipedia.org/wiki/CUDA"
       }
     ]
   },
@@ -5789,6 +6731,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — AI tooling"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, scikit-learn: \"scikit-learn was initially developed by David Cournapeau as a Google Summer of Code project in 2007.\"",
+        "url": "https://en.wikipedia.org/wiki/Scikit-learn"
       }
     ]
   },
@@ -5819,6 +6767,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — AI tooling"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Keras: \"Original author François Chollet Developer ONEIROS Release 27 March 2015\"",
+        "url": "https://en.wikipedia.org/wiki/Keras"
       }
     ]
   },
@@ -5849,6 +6803,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — AI tooling"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, TensorFlow: \"Release November 9, 2015\"",
+        "url": "https://en.wikipedia.org/wiki/TensorFlow"
       }
     ]
   },
@@ -5879,6 +6839,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — AI tooling"
+      },
+      {
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "PyTorch, PyTorch v0.1.6 release notes: \"Our last release (v0.1.5) was on November 14th, 2016\"",
+        "url": "https://github.com/pytorch/pytorch/releases/tag/v0.1.6"
       }
     ]
   },
@@ -5952,6 +6918,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — AI tooling"
+      },
+      {
+        "type": "news",
+        "reliability": 0.9,
+        "citation": "TechCrunch, Hugging Face raises $15 million to build the definitive natural language processing library: \"December 17, 2019 Hugging Face has raised a $15 million funding round led by Lux Capital.\"",
+        "url": "https://techcrunch.com/2019/12/17/hugging-face-raises-15-million-to-build-the-definitive-natural-language-processing-library/"
       }
     ]
   },
@@ -5982,6 +6954,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — AI tooling"
+      },
+      {
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "OpenAI, OpenAI API: \"we are launching today in a private beta rather than general availability\"",
+        "url": "https://openai.com/index/openai-api/"
       }
     ]
   },
@@ -6011,6 +6989,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — AI tooling"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Stable Diffusion: \"Release August 22, 2022\"",
+        "url": "https://en.wikipedia.org/wiki/Stable_Diffusion"
       }
     ]
   },
@@ -6040,6 +7024,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — AI tooling"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, LangChain: \"LangChain was launched in October 2022 as an open source project by Harrison Chase\"",
+        "url": "https://en.wikipedia.org/wiki/LangChain"
       }
     ]
   },
@@ -6070,6 +7060,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — AI tooling"
+      },
+      {
+        "type": "paper",
+        "reliability": 0.95,
+        "citation": "arXiv, Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks: \"Submitted on 22 May 2020\"",
+        "url": "https://arxiv.org/abs/2005.11401"
       }
     ]
   },
@@ -6137,6 +7133,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — AI tooling"
+      },
+      {
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Databricks Blog, Introducing MLflow: Open ML Platform: \"MLflow Tracking is an API and UI for logging parameters, code versions, metrics and output files\"",
+        "url": "https://www.databricks.com/blog/2018/06/05/introducing-mlflow-an-open-source-machine-learning-platform.html"
       }
     ]
   },
@@ -6166,6 +7168,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — AI tooling"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Open Neural Network Exchange: \"In September 2017 it was renamed to ONNX and announced by Facebook and\"",
+        "url": "https://en.wikipedia.org/wiki/ONNX"
       }
     ]
   },
@@ -6196,6 +7204,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — AI tooling"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Llama (language model): \"was announced on February 24, 2023, via a blog post\"",
+        "url": "https://en.wikipedia.org/wiki/Llama_(language_model)"
       }
     ]
   },
@@ -6225,6 +7239,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — AI tooling"
+      },
+      {
+        "type": "paper",
+        "reliability": 0.95,
+        "citation": "arXiv, Efficient Memory Management for Large Language Model Serving with PagedAttention: \"[Submitted on 12 Sep 2023] Title: Efficient Memory Management for Large Language Model Serving with PagedAttention\"",
+        "url": "https://arxiv.org/abs/2309.06180"
       }
     ]
   },
@@ -6254,6 +7274,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — AI tooling"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Ollama: \"Ollama was first released in July 8, 2023\"",
+        "url": "https://en.wikipedia.org/wiki/Ollama"
       }
     ]
   },
@@ -6283,6 +7309,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — AI tooling"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Cursor (code editor): \"led by the OpenAI Startup Fund, with angels including former GitHub CEO Nat Friedman and Dropbox co-founder Arash Ferdowsi in October 2023.\"",
+        "url": "https://en.wikipedia.org/wiki/Cursor_(code_editor)"
       }
     ]
   },
@@ -6313,6 +7345,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — AI tooling"
+      },
+      {
+        "type": "paper",
+        "reliability": 0.95,
+        "citation": "arXiv, Ray: A Distributed Framework for Emerging AI Applications: \"Submitted on 16 Dec 2017\"",
+        "url": "https://arxiv.org/abs/1712.05889"
       }
     ]
   },
@@ -6342,6 +7380,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — AI tooling"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Whisper (speech recognition system): \"Whisper is a machine learning model for speech recognition and transcription , created by OpenAI and first released as open-source software in September 2022.\"",
+        "url": "https://en.wikipedia.org/wiki/Whisper_(speech_recognition_system)"
       }
     ]
   },
@@ -6372,6 +7416,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — security"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Pretty Good Privacy: \"Phil Zimmermann developed PGP in 1991.\"",
+        "url": "https://en.wikipedia.org/wiki/Pretty_Good_Privacy"
       }
     ]
   },
@@ -6402,6 +7452,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — security"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Transport Layer Security: \"specifications (from 1994, 1995, and 1996) developed by Netscape Communications\"",
+        "url": "https://en.wikipedia.org/wiki/Transport_Layer_Security"
       }
     ]
   },
@@ -6432,6 +7488,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — security"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, OWASP: \"first published in 2003 and updated periodically (subsequent editions appeared in 2004, 2007, 2010, 2013, 2017, 2021 and 2025)\"",
+        "url": "https://en.wikipedia.org/wiki/OWASP"
       }
     ]
   },
@@ -6462,6 +7524,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — security"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Common Vulnerabilities and Exposures: \"The system was officially launched for the public in September 1999\"",
+        "url": "https://en.wikipedia.org/wiki/Common_Vulnerabilities_and_Exposures"
       }
     ]
   },
@@ -6492,6 +7560,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — security"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, SAML: \"SAML 1.0 was adopted as an OASIS Standard in November 2002\"",
+        "url": "https://en.wikipedia.org/wiki/SAML"
       }
     ]
   },
@@ -6563,6 +7637,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — security"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Zero trust security model: \"In 2010, the term Zero Trust model was used by analyst John Kindervag of Forrester Research\"",
+        "url": "https://en.wikipedia.org/wiki/Zero_trust_security_model"
       }
     ]
   },
@@ -6592,6 +7672,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — security"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, OpenID: \"Published in February 2014 [ 85 ] by the OpenID Foundation\"",
+        "url": "https://en.wikipedia.org/wiki/OpenID"
       }
     ]
   },
@@ -6623,6 +7709,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — security"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, General Data Protection Regulation: \"to become effective on 25 May 2018\"",
+        "url": "https://en.wikipedia.org/wiki/General_Data_Protection_Regulation"
       }
     ]
   },
@@ -6653,6 +7745,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — security"
+      },
+      {
+        "type": "news",
+        "reliability": 0.9,
+        "citation": "Secureframe, The History of SOC 2: \"In April 2010, the AICPA announced a new auditing standard: the Statement on Standards for Attestation Engagement (SSAE 16).\"",
+        "url": "https://secureframe.com/hub/soc-2/history"
       }
     ]
   },
@@ -6723,6 +7821,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — security"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Snyk: \"Snyk was founded in 2015 by Guy Podjarny\"",
+        "url": "https://en.wikipedia.org/wiki/Snyk"
       }
     ]
   },
@@ -6753,6 +7857,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — security"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, WebAuthn: \"published as W3C Recommendations on 4 March 2019\"",
+        "url": "https://en.wikipedia.org/wiki/WebAuthn"
       }
     ]
   },
@@ -6823,6 +7933,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — security"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, HackerOne: \"together with Merijn Terheggen founded HackerOne in 2012.\"",
+        "url": "https://en.wikipedia.org/wiki/HackerOne"
       }
     ]
   },
@@ -6853,6 +7969,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — security"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, 2020 United States federal government data breach: \"was first publicly reported on December 13, 2020\"",
+        "url": "https://en.wikipedia.org/wiki/2020_United_States_federal_government_data_breach"
       }
     ]
   },
@@ -6883,6 +8005,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — security"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Okta, Inc.: \"Okta was co-founded in 2009 as SaaSure Inc. by Todd McKinnon\"",
+        "url": "https://en.wikipedia.org/wiki/Okta,_Inc."
       }
     ]
   },
@@ -6912,6 +8040,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — security"
+      },
+      {
+        "type": "news",
+        "reliability": 0.9,
+        "citation": "SiliconANGLE, HashiCorp's new Sentinel tool: \"SEPTEMBER 19 2017 INFRA HashiCorp's new Sentinel tool creates corporate 'policy guardrails'\"",
+        "url": "https://siliconangle.com/2017/09/19/hashicorps-new-sentinel-tool-creates-policy-guardrails/"
       }
     ]
   },
@@ -6942,6 +8076,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — mobile"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Android (operating system): \"First released in 2008, Android is the most popular operating system in the world\"",
+        "url": "https://en.wikipedia.org/wiki/Android_(operating_system)"
       }
     ]
   },
@@ -7007,6 +8147,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — mobile"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Swift (programming language): \"Swift was first released in June 2014\"",
+        "url": "https://en.wikipedia.org/wiki/Swift_(programming_language)"
       }
     ]
   },
@@ -7077,6 +8223,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — mobile"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Flutter (software): \"On December 4, 2018, Flutter 1.0 was released at the Flutter conference in London.\"",
+        "url": "https://en.wikipedia.org/wiki/Flutter_(software)"
       }
     ]
   },
@@ -7104,6 +8256,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — mobile"
+      },
+      {
+        "type": "news",
+        "reliability": 0.9,
+        "citation": "The Pragmatic Engineer, Cross-platform mobile development with Expo: \"The team announced it in 2015 at a React conference called React Rally.\"",
+        "url": "https://newsletter.pragmaticengineer.com/p/expo"
       }
     ]
   },
@@ -7133,6 +8291,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — mobile"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Firebase: \"In 2014, Firebase was bought by Google\"",
+        "url": "https://en.wikipedia.org/wiki/Firebase"
       }
     ]
   },
@@ -7162,6 +8326,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — mobile"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Xcode: \"It was initially released in late 2003\"",
+        "url": "https://en.wikipedia.org/wiki/Xcode"
       }
     ]
   },
@@ -7226,6 +8396,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — mobile"
+      },
+      {
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Felix Krause, fastlane 1.0: \"May 5, 2015 I'm excited to announce that fastlane is now version 1.0\"",
+        "url": "https://krausefx.com/blog/fastlane-10"
       }
     ]
   },
@@ -7255,6 +8431,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — mobile"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Jetpack Compose: \"in July 2021.\"",
+        "url": "https://en.wikipedia.org/wiki/Jetpack_Compose"
       }
     ]
   },
@@ -7284,6 +8466,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — mobile"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, SwiftUI: \"on June 3, 2019, and was added in\"",
+        "url": "https://en.wikipedia.org/wiki/SwiftUI"
       }
     ]
   },
@@ -7312,6 +8500,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — mobile"
+      },
+      {
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Ionic, Announcing Capacitor 1.0: \"Ionic's new Native API Container that makes it easy to build web apps that run on iOS, Android, Electron\"",
+        "url": "https://ionic.io/blog/announcing-capacitor-1-0"
       }
     ]
   },
@@ -7342,6 +8536,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — mobile"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Google Play: \"October 22, 2008 ; 18 years ago ( 2008-10-22 ) (as Android Market)\"",
+        "url": "https://en.wikipedia.org/wiki/Google_Play"
       }
     ]
   },
@@ -7371,6 +8571,12 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — mobile"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Tauri: \"Original authors Daniel Thompson-Yvetot, Lucas Nogueira Release 19 June 2020\"",
+        "url": "https://en.wikipedia.org/wiki/Tauri_(software_framework)"
       }
     ]
   },
@@ -7709,6 +8915,12 @@
         "type": "curated-baseline",
         "reliability": 0.95,
         "citation": "Causari cosmic baseline; standard cosmology"
+      },
+      {
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "NASA, The Universe: \"Around 13.8 billion years ago\"",
+        "url": "https://science.nasa.gov/universe/overview/"
       }
     ]
   },
@@ -7736,6 +8948,12 @@
         "type": "curated-baseline",
         "reliability": 0.9,
         "citation": "Causari cosmic baseline; standard cosmology"
+      },
+      {
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "NASA, The Universe: \"These were the first stars\"",
+        "url": "https://science.nasa.gov/universe/overview/"
       }
     ]
   },
@@ -7763,6 +8981,12 @@
         "type": "curated-baseline",
         "reliability": 0.95,
         "citation": "Causari cosmic baseline; standard planetary science"
+      },
+      {
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "NASA, Solar System Facts: \"Our solar system formed about 4.6 billion years ago\"",
+        "url": "https://science.nasa.gov/solar-system/solar-system-facts/"
       }
     ]
   },
@@ -7790,6 +9014,12 @@
         "type": "curated-baseline",
         "reliability": 0.85,
         "citation": "Causari cosmic baseline; early-life dating remains approximate"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Earliest known life forms: \"at least 3.5 billion years ago and possibly as early as 4.1 billion years ago\"",
+        "url": "https://en.wikipedia.org/wiki/Earliest_known_life_forms"
       }
     ]
   },
@@ -7817,6 +9047,12 @@
         "type": "curated-baseline",
         "reliability": 0.95,
         "citation": "Causari cosmic baseline; paleontology consensus"
+      },
+      {
+        "type": "wikipedia",
+        "reliability": 0.9,
+        "citation": "Wikipedia, Cambrian explosion: \"beginning approximately 538.8 million years ago\"",
+        "url": "https://en.wikipedia.org/wiki/Cambrian_explosion"
       }
     ]
   },
