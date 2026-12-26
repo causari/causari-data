@@ -2,7 +2,7 @@
 
 > Open causal knowledge graph for AI agents and humans.
 
-**280+ canonical events**, **470+ causal links** with evidence and confidence scores, plus topic packs for faster-moving domains.
+**280+ canonical events**, **390+ causal links** with evidence and confidence scores, plus topic packs for faster-moving domains.
 
 This dataset powers [@causari/mcp-server](https://github.com/causari/mcp-server), a Model Context Protocol server that gives Claude Code, Cursor, and any MCP-compatible agent structured causal knowledge.
 
@@ -78,7 +78,7 @@ packs/
   "id": "pattern--abstraction-layer-migration",
   "pattern": "Abstraction Layer Migration",
   "description": "Computing advances by adding abstraction layers that hide complexity...",
-  "instances": ["fortran--enabled-->c_language", "..."],
+  "instances": ["fortran--inspired-->c_language", "..."],
   "predictiveValue": 0.82,
   "domains": ["technology"]
 }
@@ -88,12 +88,13 @@ See [SCHEMA.md](SCHEMA.md) for full field definitions.
 
 ## Coverage
 
-| Vertical | Events | Links | Patterns |
-|----------|--------|-------|----------|
-| Computing & Software Engineering | 50 | 81 | 3 |
-| AI / Machine Learning | 15 | 15 | — |
-| Civilizational history | 35 | 36 | 5 |
-| **Total** | **100** | **132** | **8** |
+| What | Count |
+|------|------:|
+| Canonical events | 286 |
+| Causal links | 391 |
+| Causal links with a source page (`url`) | 380 |
+| Patterns | 8 |
+| Archived links in `data/quality/rejected-links.json` | 342 |
 
 ## Event packs
 
@@ -127,7 +128,7 @@ See [docs/CANONICAL-EVENTS.md](docs/CANONICAL-EVENTS.md) for the canonical-event
 | `enabled` | A made B possible | TCP/IP → World Wide Web |
 | `accelerated` | A sped up B | Printing press → Renaissance |
 | `inspired` | A was conceptual seed for B | Unix → Linux |
-| `delayed` | A slowed B | AI Winter → neural net research |
+| `delayed` | A slowed B | (no canonical link uses it yet) |
 | `prevented` | A blocked B | (rare, used for counterfactuals) |
 
 ## Human explorer

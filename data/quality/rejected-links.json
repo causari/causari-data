@@ -3635,5 +3635,4119 @@
     "rejectionType": "relationship-overstatement",
     "reason": "Legacy \"caused\" overstated the link: the source shows an enabling dependency, not a direct cause. Replaced by rust_1_0--enabled-->tauri.",
     "replacedBy": "rust_1_0--enabled-->tauri"
+  },
+  {
+    "id": "lovelace_algorithm--inspired-->turing_m",
+    "fromEvent": "lovelace_algorithm",
+    "toEvent": "turing_m",
+    "relationship": "inspired",
+    "confidence": 0.6,
+    "evidence": "Lovelace articulated that machines could manipulate symbols beyond numbers — the philosophical seed Turing formalized 93 years later.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — computing"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "wrong-target",
+    "reason": "Turing's 1936 paper does not mention Lovelace. He discussed her views in a different paper, in 1950, where he argued against one of them."
+  },
+  {
+    "id": "boolean_algebra--enabled-->shannon_info_theory",
+    "fromEvent": "boolean_algebra",
+    "toEvent": "shannon_info_theory",
+    "relationship": "enabled",
+    "confidence": 0.8,
+    "evidence": "Shannon's 1937 master's thesis proved Boolean algebra maps to switching circuits. His 1948 information theory built on this foundation.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — computing"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "wrong-target",
+    "reason": "Shannon used Boolean algebra in his 1937 thesis on switching circuits. His 1948 paper on information theory does not mention it."
+  },
+  {
+    "id": "boolean_algebra--enabled-->eniac",
+    "fromEvent": "boolean_algebra",
+    "toEvent": "eniac",
+    "relationship": "enabled",
+    "confidence": 0.8,
+    "evidence": "ENIAC's logic circuits were direct implementations of Boolean operations in electronic hardware.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — computing"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "The Computer History Museum and University of Pennsylvania pages on ENIAC do not mention Boolean algebra as something its builders used."
+  },
+  {
+    "id": "eniac--enabled-->von_neumann_arch",
+    "fromEvent": "eniac",
+    "toEvent": "von_neumann_arch",
+    "relationship": "enabled",
+    "confidence": 0.8,
+    "evidence": "Von Neumann observed ENIAC's limitations (hard-wired programs) and proposed the stored-program concept in his \"First Draft\" report based on the ENIAC project.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — computing"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"enabled\" did not match the source, which describes a conceptual influence. Replaced by eniac--inspired-->von_neumann_arch.",
+    "replacedBy": "eniac--inspired-->von_neumann_arch"
+  },
+  {
+    "id": "von_neumann_arch--enabled-->fortran",
+    "fromEvent": "von_neumann_arch",
+    "toEvent": "fortran",
+    "relationship": "enabled",
+    "confidence": 0.8,
+    "evidence": "Stored-program computers made high-level languages possible — instructions could be compiled into memory rather than hard-wired.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — computing"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"enabled\" did not match the source, which describes a conceptual influence. Replaced by von_neumann_arch--inspired-->fortran.",
+    "replacedBy": "von_neumann_arch--inspired-->fortran"
+  },
+  {
+    "id": "moores_law--enabled-->ibm_pc",
+    "fromEvent": "moores_law",
+    "toEvent": "ibm_pc",
+    "relationship": "enabled",
+    "confidence": 0.8,
+    "evidence": "Exponential cost reduction in chips made personal computers economically viable for consumers and small businesses.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — computing"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Intel, Computer History Museum and IBM pages do not say Moore's Law led to the IBM PC. IBM credits ready-made parts, including Intel's 8088 chip."
+  },
+  {
+    "id": "fortran--enabled-->cobol",
+    "fromEvent": "fortran",
+    "toEvent": "cobol",
+    "relationship": "enabled",
+    "confidence": 0.8,
+    "evidence": "FORTRAN proved that high-level compiled languages were practical. COBOL applied the same approach to business data processing 2 years later.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — computing"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "wrong-target",
+    "reason": "People who built the first COBOL compilers describe a separate line of work on business languages led by Grace Hopper, alongside FORTRAN. IBM's FORTRAN history does not mention COBOL."
+  },
+  {
+    "id": "fortran--enabled-->c_language",
+    "fromEvent": "fortran",
+    "toEvent": "c_language",
+    "relationship": "enabled",
+    "confidence": 0.8,
+    "evidence": "FORTRAN established the compiled-language paradigm. C evolved through BCPL → B → C, each building on the concept that compilers could be efficient.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — computing"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"enabled\" did not match the source, which describes a conceptual influence. Replaced by fortran--inspired-->c_language.",
+    "replacedBy": "fortran--inspired-->c_language"
+  },
+  {
+    "id": "c_language--enabled-->java",
+    "fromEvent": "c_language",
+    "toEvent": "java",
+    "relationship": "enabled",
+    "confidence": 0.8,
+    "evidence": "Java's syntax is directly derived from C/C++. Gosling designed Java to be familiar to C programmers while adding memory safety.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — computing"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"enabled\" did not match the source, which describes a conceptual influence. Replaced by c_language--inspired-->java.",
+    "replacedBy": "c_language--inspired-->java"
+  },
+  {
+    "id": "c_language--enabled-->javascript",
+    "fromEvent": "c_language",
+    "toEvent": "javascript",
+    "relationship": "enabled",
+    "confidence": 0.8,
+    "evidence": "JavaScript borrowed C-family syntax (braces, semicolons, operators) to feel familiar to web developers already trained on C/C++/Java.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — computing"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"enabled\" did not match the source, which describes a conceptual influence. Replaced by c_language--inspired-->javascript.",
+    "replacedBy": "c_language--inspired-->javascript"
+  },
+  {
+    "id": "c_language--enabled-->rust_1_0",
+    "fromEvent": "c_language",
+    "toEvent": "rust_1_0",
+    "relationship": "enabled",
+    "confidence": 0.8,
+    "evidence": "Rust targets the same systems-programming niche as C/C++. Its borrow checker solves the memory safety problems that decades of C code demonstrated.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — computing"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"enabled\" did not match the source, which describes a conceptual influence. Replaced by c_language--inspired-->rust_1_0.",
+    "replacedBy": "c_language--inspired-->rust_1_0"
+  },
+  {
+    "id": "java--enabled-->postgresql",
+    "fromEvent": "java",
+    "toEvent": "postgresql",
+    "relationship": "enabled",
+    "confidence": 0.5,
+    "evidence": "While PostgreSQL predates Java, the JDBC driver and enterprise Java ecosystem drove PostgreSQL adoption in production systems.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — computing"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "non-causal-complementarity",
+    "reason": "The JDBC driver lets Java programs use PostgreSQL, as other drivers do for other languages. The source does not show Java enabling PostgreSQL."
+  },
+  {
+    "id": "linux--enabled-->golang",
+    "fromEvent": "linux",
+    "toEvent": "golang",
+    "relationship": "enabled",
+    "confidence": 0.6,
+    "evidence": "Go was designed at Google for Linux server infrastructure. Its concurrency model targets the Linux process/thread model.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — computing"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "non-causal-complementarity",
+    "reason": "Go runs on many operating systems. Linux-specific behavior in its release notes does not show Linux enabling the language."
+  },
+  {
+    "id": "ethernet--enabled-->tcp_ip_standard",
+    "fromEvent": "ethernet",
+    "toEvent": "tcp_ip_standard",
+    "relationship": "enabled",
+    "confidence": 0.8,
+    "evidence": "Ethernet provided the physical layer for local networks. TCP/IP provided the protocol layer that unified local networks into the internet.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — computing"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"enabled\" did not match the source, which describes a conceptual influence. Replaced by ethernet--inspired-->tcp_ip_standard.",
+    "replacedBy": "ethernet--inspired-->tcp_ip_standard"
+  },
+  {
+    "id": "vscode--accelerated-->typescript",
+    "fromEvent": "vscode",
+    "toEvent": "typescript",
+    "relationship": "accelerated",
+    "confidence": 0.7,
+    "evidence": "VS Code is written in TypeScript and provides best-in-class TypeScript support. Each drives adoption of the other.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — computing"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "targetFacet": "adoption",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"accelerated\" did not match the source, which shows something built on the earlier work rather than sped up by it. Replaced by vscode--enabled-->typescript.",
+    "replacedBy": "vscode--enabled-->typescript"
+  },
+  {
+    "id": "github--accelerated-->linux",
+    "fromEvent": "github",
+    "toEvent": "linux",
+    "relationship": "accelerated",
+    "confidence": 0.7,
+    "evidence": "GitHub made open-source contributions trivially easy — fork, branch, PR. Thousands of Linux ecosystem projects flourished on GitHub, accelerating the kernel's surrounding toolchain adoption.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — computing"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "targetFacet": "ecosystem",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Linux kernel development operates through email patches and mailing lists rather than GitHub pull requests, without primary-source evidence that GitHub accelerated the Linux kernel ecosystem."
+  },
+  {
+    "id": "kubernetes--accelerated-->terraform",
+    "fromEvent": "kubernetes",
+    "toEvent": "terraform",
+    "relationship": "accelerated",
+    "confidence": 0.65,
+    "evidence": "K8s popularized declarative infrastructure. Terraform extended the same principle to cloud resources beyond containers.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — computing"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "non-causal-complementarity",
+    "reason": "Kubernetes is one of many platforms that Terraform can manage through a provider."
+  },
+  {
+    "id": "relational_db--enabled-->nosql_movement",
+    "fromEvent": "relational_db",
+    "toEvent": "nosql_movement",
+    "relationship": "enabled",
+    "confidence": 0.8,
+    "evidence": "NoSQL was a reaction to relational DB limitations at web scale. You need the relational model to exist before you can consciously reject it for specific use cases.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — computing"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"enabled\" did not match the source, which describes a conceptual influence. Replaced by relational_db--inspired-->nosql_movement.",
+    "replacedBy": "relational_db--inspired-->nosql_movement"
+  },
+  {
+    "id": "rest_api--enabled-->graphql",
+    "fromEvent": "rest_api",
+    "toEvent": "graphql",
+    "relationship": "enabled",
+    "confidence": 0.8,
+    "evidence": "GraphQL was created at Facebook to solve REST over-fetching/under-fetching. REST had to exist and show its limitations before GraphQL made sense.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — computing"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"enabled\" did not match the source, which describes a conceptual influence. Replaced by rest_api--inspired-->graphql.",
+    "replacedBy": "rest_api--inspired-->graphql"
+  },
+  {
+    "id": "rest_api--enabled-->oauth",
+    "fromEvent": "rest_api",
+    "toEvent": "oauth",
+    "relationship": "enabled",
+    "confidence": 0.8,
+    "evidence": "OAuth delegates authorization for REST APIs. The protocol assumes HTTP/REST-style resource access patterns.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — computing"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "wrong-target",
+    "reason": "The OAuth standards and the project's own history never mention REST. They say OAuth is designed for HTTP, the protocol of the web."
+  },
+  {
+    "id": "shannon_info_theory--enabled-->internet",
+    "fromEvent": "shannon_info_theory",
+    "toEvent": "internet",
+    "relationship": "enabled",
+    "confidence": 0.8,
+    "evidence": "Shannon's theory defined the theoretical limits of data transmission. TCP/IP and every network protocol operate within Shannon capacity bounds.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — computing"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "wrong-target",
+    "reason": "The Internet Society's history does not mention Shannon. Leonard Kleinrock credits Shannon as a teacher who inspired him, not the 1948 information theory."
+  },
+  {
+    "id": "ibm_pc--accelerated-->macintosh",
+    "fromEvent": "ibm_pc",
+    "toEvent": "macintosh",
+    "relationship": "accelerated",
+    "confidence": 0.65,
+    "evidence": "IBM PC's success proved the personal computer market. Apple positioned the Macintosh as the premium alternative.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — computing"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Apple presented the Macintosh as a rival to the IBM PC. The source does not show the IBM PC shaping it or speeding it up."
+  },
+  {
+    "id": "google_pagerank--enabled-->aws",
+    "fromEvent": "google_pagerank",
+    "toEvent": "aws",
+    "relationship": "enabled",
+    "confidence": 0.6,
+    "evidence": "Google proved that commodity hardware at scale could be more powerful than expensive servers. AWS applied the same economics to infrastructure-as-a-service.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — computing"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "wrong-target",
+    "reason": "Amazon's own accounts of how AWS began do not credit Google. They say Amazon had found it hard and costly to run its own computer systems."
+  },
+  {
+    "id": "reactjs--accelerated-->graphql",
+    "fromEvent": "reactjs",
+    "toEvent": "graphql",
+    "relationship": "accelerated",
+    "confidence": 0.6,
+    "evidence": "Facebook developed both React and GraphQL. React's component model pairs well with GraphQL's declarative data fetching (Relay).",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — computing"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"accelerated\" did not match the source, which shows something built on the earlier work rather than sped up by it. Replaced by reactjs--enabled-->graphql.",
+    "replacedBy": "reactjs--enabled-->graphql"
+  },
+  {
+    "id": "moores_law--enabled-->transformer",
+    "fromEvent": "moores_law",
+    "toEvent": "transformer",
+    "relationship": "enabled",
+    "confidence": 0.8,
+    "evidence": "Transformer training requires massive GPU compute. 50+ years of Moore's Law created the hardware base that makes attention-at-scale feasible.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — computing"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "The Transformer paper and Google's announcement do not mention Moore's Law. The paper only says the model was trained on eight graphics chips."
+  },
+  {
+    "id": "moores_law--enabled-->iphone",
+    "fromEvent": "moores_law",
+    "toEvent": "iphone",
+    "relationship": "enabled",
+    "confidence": 0.8,
+    "evidence": "A smartphone is only possible when chips are small, powerful, and cheap enough to fit in a pocket. Moore's Law made that happen.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — computing"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Intel and Computer History Museum pages describe Moore's Law as a prediction about chips. They do not say it led to the iPhone."
+  },
+  {
+    "id": "gnu_project--enabled-->agile_manifesto",
+    "fromEvent": "gnu_project",
+    "toEvent": "agile_manifesto",
+    "relationship": "enabled",
+    "confidence": 0.5,
+    "evidence": "Free software culture established that developers could organize around shared values, not just employers. Agile Manifesto was written by independent consultants, not corporate mandates.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — computing"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "The Agile Manifesto's own history traces it to people behind methods such as Extreme Programming and Scrum. It does not mention GNU or free software."
+  },
+  {
+    "id": "git--enabled-->microservices",
+    "fromEvent": "git",
+    "toEvent": "microservices",
+    "relationship": "enabled",
+    "confidence": 0.55,
+    "evidence": "Microservices require independent repos or monorepo strategies with good branching. Git's cheap branching made polyrepo microservices manageable.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — computing"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "The source links Git to sharing code inside companies. It does not link Git to the spread of microservices."
+  },
+  {
+    "id": "stackoverflow--enabled-->vscode",
+    "fromEvent": "stackoverflow",
+    "toEvent": "vscode",
+    "relationship": "enabled",
+    "confidence": 0.4,
+    "evidence": "VS Code's extension ecosystem mirrors SO's community model — developers sharing tools and knowledge freely. Marketplace adoption echoes SO's reputation system.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — computing"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "non-causal-complementarity",
+    "reason": "VS Code's pages mention Stack Overflow only as a place to ask questions. They do not say it shaped the editor or its add-ons."
+  },
+  {
+    "id": "typescript--accelerated-->reactjs",
+    "fromEvent": "typescript",
+    "toEvent": "reactjs",
+    "relationship": "accelerated",
+    "confidence": 0.7,
+    "evidence": "TypeScript + React became the dominant frontend stack. Type-safe props, hooks, and component APIs caught bugs earlier and improved DX.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — computing"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "non-causal-complementarity",
+    "reason": "React and TypeScript documentation explain how to use the two tools together, without primary-source evidence that TypeScript accelerated React's adoption."
+  },
+  {
+    "id": "kubernetes--accelerated-->microservices",
+    "fromEvent": "kubernetes",
+    "toEvent": "microservices",
+    "relationship": "accelerated",
+    "confidence": 0.8,
+    "evidence": "K8s made microservices operationally viable. Service discovery, load balancing, rolling deploys — K8s automates the hard parts of running many small services.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — computing"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "The benefit quoted, smaller independent parts, is listed for containers in general and not for Kubernetes."
+  },
+  {
+    "id": "websockets--accelerated-->nodejs",
+    "fromEvent": "websockets",
+    "toEvent": "nodejs",
+    "relationship": "accelerated",
+    "confidence": 0.65,
+    "evidence": "Node.js's event-driven architecture handles thousands of WebSocket connections efficiently. Real-time web apps (chat, collab editing) drove Node adoption.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — computing"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "targetFacet": "adoption",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"accelerated\" did not match the source, which shows something built on the earlier work rather than sped up by it. Replaced by websockets--enabled-->nodejs.",
+    "replacedBy": "websockets--enabled-->nodejs"
+  },
+  {
+    "id": "sass--inspired-->tailwind",
+    "fromEvent": "sass",
+    "toEvent": "tailwind",
+    "relationship": "inspired",
+    "confidence": 0.55,
+    "evidence": "Sass revealed that developers needed abstraction over raw CSS. Tailwind answered differently — instead of abstraction via syntax, abstract via utility classes.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — web ecosystem"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Adam Wathan says Bootstrap's switch to Sass was the reason to write a separate set of styles in Less. Wathan credits Bootstrap as a design influence and does not describe borrowing Tailwind's design from Sass."
+  },
+  {
+    "id": "ajax--enabled-->reactjs",
+    "fromEvent": "ajax",
+    "toEvent": "reactjs",
+    "relationship": "enabled",
+    "confidence": 0.65,
+    "evidence": "Ajax proved that partial page updates (not full reloads) were the right UX model. React's component model and virtual DOM are the architectural evolution of that insight.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — web ecosystem"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "non-causal-complementarity",
+    "reason": "React's launch-era posts and its team's own history do not mention Ajax. The React FAQ only says any Ajax library can be used alongside it."
+  },
+  {
+    "id": "jquery--accelerated-->npm",
+    "fromEvent": "jquery",
+    "toEvent": "npm",
+    "relationship": "accelerated",
+    "confidence": 0.6,
+    "evidence": "jQuery plugins were the first widely-shared JS packages. The pattern of \"find a plugin, add a script tag\" created demand for a proper dependency manager.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — web ecosystem"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"accelerated\" did not match the source, which shows something built on the earlier work rather than sped up by it. Replaced by jquery--enabled-->npm.",
+    "replacedBy": "jquery--enabled-->npm"
+  },
+  {
+    "id": "npm--enabled-->webpack",
+    "fromEvent": "npm",
+    "toEvent": "webpack",
+    "relationship": "enabled",
+    "confidence": 0.9,
+    "evidence": "Webpack solves the browser packaging problem that npm's module graph created. You can't load 1000 node_modules files in a browser — webpack bundles them into assets.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — web ecosystem"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "non-causal-complementarity",
+    "reason": "webpack's documentation counts the CommonJS modules already on npm as an advantage of that format. It does not show webpack depending on npm."
+  },
+  {
+    "id": "npm--enabled-->babel",
+    "fromEvent": "npm",
+    "toEvent": "babel",
+    "relationship": "enabled",
+    "confidence": 0.85,
+    "evidence": "Babel is distributed through npm and integrates into npm-based build pipelines. The JS tooling ecosystem exists on top of npm.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — web ecosystem"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "non-causal-complementarity",
+    "reason": "Babel loads plugins from installed packages or local files. The source does not show that it needs npm."
+  },
+  {
+    "id": "npm--enabled-->jest",
+    "fromEvent": "npm",
+    "toEvent": "jest",
+    "relationship": "enabled",
+    "confidence": 0.85,
+    "evidence": "Jest is installed via npm, configured in package.json, and runs as an npm script. The JS testing ecosystem is npm-native.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — web ecosystem"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "non-causal-complementarity",
+    "reason": "Jest presets can be local files as well as npm modules. The source does not show Jest building on npm."
+  },
+  {
+    "id": "webpack--accelerated-->babel",
+    "fromEvent": "webpack",
+    "toEvent": "babel",
+    "relationship": "accelerated",
+    "confidence": 0.8,
+    "evidence": "Babel integrates into Webpack via babel-loader. Webpack's dominance made Babel the de facto JS compiler — \"webpack + babel\" was the standard SPA setup 2015-2020.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — web ecosystem"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "non-causal-complementarity",
+    "reason": "babel-loader connects Babel to webpack, but the source shows neither project depending on the other."
+  },
+  {
+    "id": "angularjs--inspired-->reactjs",
+    "fromEvent": "angularjs",
+    "toEvent": "reactjs",
+    "relationship": "inspired",
+    "confidence": 0.75,
+    "evidence": "React was built at Facebook as a reaction to AngularJS. Facebook tried Angular, found two-way binding caused too many bugs at scale, and built one-way data flow + virtual DOM as the alternative.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — web ecosystem"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "React's 2013 'Why did we build React?' post only cites AngularJS as one passing example of existing DOM-updating frameworks, without supporting the claim that Facebook built React as a reaction to AngularJS."
+  },
+  {
+    "id": "vuejs--inspired-->sveltekit",
+    "fromEvent": "vuejs",
+    "toEvent": "sveltekit",
+    "relationship": "inspired",
+    "confidence": 0.55,
+    "evidence": "SvelteKit's design (file-based routing, adapter pattern) was influenced by Nuxt.js (Vue's meta-framework), which preceded SvelteKit.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — web ecosystem"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "wrong-target",
+    "reason": "The posts introducing SvelteKit and Sapper, the tool it replaced, credit Next.js for the idea of file-based pages. They do not credit Vue or Nuxt."
+  },
+  {
+    "id": "reactjs--enabled-->astro",
+    "fromEvent": "reactjs",
+    "toEvent": "astro",
+    "relationship": "enabled",
+    "confidence": 0.75,
+    "evidence": "Astro was built to work with React (and Vue, Svelte) components as islands. The component model React popularized is what Astro's island architecture imports selectively.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — web ecosystem"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Astro supports multiple optional UI frameworks—including Svelte, Vue, Preact, web components, or plain HTML and JavaScript—so React is a supported integration rather than something that enabled Astro."
+  },
+  {
+    "id": "deno--inspired-->bun",
+    "fromEvent": "deno",
+    "toEvent": "bun",
+    "relationship": "inspired",
+    "confidence": 0.65,
+    "evidence": "Bun saw Deno's TypeScript-first, no-node_modules approach and pushed further on performance. Bun uses Zig instead of Rust/V8 to extract maximum speed.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — web ecosystem"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Bun's 1.0 announcement, README, and docs focus on Node.js compatibility and do not mention Deno, and Bun uses node_modules rather than Deno's no-node_modules model."
+  },
+  {
+    "id": "http2--enabled-->pwa",
+    "fromEvent": "http2",
+    "toEvent": "pwa",
+    "relationship": "enabled",
+    "confidence": 0.65,
+    "evidence": "HTTP/2 server push and multiplexing make PWA asset loading efficient. PWA performance targets require HTTP/2 to be achievable.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — web ecosystem"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "non-causal-complementarity",
+    "reason": "Polymer's tools prepared builds for both HTTP/1 and HTTP/2. Progressive web apps do not depend on HTTP/2."
+  },
+  {
+    "id": "web_components--inspired-->reactjs",
+    "fromEvent": "web_components",
+    "toEvent": "reactjs",
+    "relationship": "inspired",
+    "confidence": 0.55,
+    "evidence": "React's component model was in part inspired by the Web Components specification being developed around the same time. Both solved the same problem — React won the DX battle.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — web ecosystem"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"inspired\" did not match the source, which shows something built on the earlier work rather than sped up by it. Replaced by web_components--enabled-->reactjs.",
+    "replacedBy": "web_components--enabled-->reactjs"
+  },
+  {
+    "id": "vscode--accelerated-->prettier",
+    "fromEvent": "vscode",
+    "toEvent": "prettier",
+    "relationship": "accelerated",
+    "confidence": 0.82,
+    "evidence": "VS Code's \"format on save\" feature + Prettier integration (prettier-vscode extension, 38M downloads) made Prettier adoption mainstream. Without VS Code, Prettier would have stayed a CLI tool.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — web ecosystem"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "non-causal-complementarity",
+    "reason": "VS Code can format files on save using compatible extensions. The cited material does not show that this feature drove Prettier adoption."
+  },
+  {
+    "id": "vscode--accelerated-->eslint",
+    "fromEvent": "vscode",
+    "toEvent": "eslint",
+    "relationship": "accelerated",
+    "confidence": 0.78,
+    "evidence": "VS Code's ESLint extension surfaces lint errors inline as you type. Real-time feedback transformed ESLint from a CI gate to an interactive coding assistant.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — web ecosystem"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "targetFacet": "adoption",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "non-causal-complementarity",
+    "reason": "Official ESLint and VS Code documentation only describe a community editor integration alongside many other editors, without evidence that VS Code accelerated ESLint adoption."
+  },
+  {
+    "id": "reactjs--accelerated-->jest",
+    "fromEvent": "reactjs",
+    "toEvent": "jest",
+    "relationship": "accelerated",
+    "confidence": 0.8,
+    "evidence": "Facebook built Jest specifically for testing React components. The React ecosystem drove Jest adoption — React devs needed to test components, and Jest was the answer.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — web ecosystem"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"accelerated\" did not match the source, which shows something built on the earlier work rather than sped up by it. Replaced by reactjs--enabled-->jest.",
+    "replacedBy": "reactjs--enabled-->jest"
+  },
+  {
+    "id": "eslint--enabled-->prettier",
+    "fromEvent": "eslint",
+    "toEvent": "prettier",
+    "relationship": "enabled",
+    "confidence": 0.72,
+    "evidence": "Prettier and ESLint were designed to coexist via eslint-config-prettier (disables formatting rules). ESLint handles code quality; Prettier handles formatting. The ecosystem defined both roles.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — web ecosystem"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Prettier's launch post names refmt as its inspiration. It mentions ESLint only to show what existing tools could not fix."
+  },
+  {
+    "id": "jamstack--accelerated-->nextjs",
+    "fromEvent": "jamstack",
+    "toEvent": "nextjs",
+    "relationship": "accelerated",
+    "confidence": 0.72,
+    "evidence": "Next.js's static generation mode (getStaticProps) is JAMstack-compatible. The JAMstack ecosystem created demand for React frameworks that could pre-render pages, which Next.js served.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — web ecosystem"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Neither Next.js's launch post nor the Next.js 9.3 static-generation announcement attributes Next.js's development or growth to Jamstack."
+  },
+  {
+    "id": "github--enabled-->netlify",
+    "fromEvent": "github",
+    "toEvent": "netlify",
+    "relationship": "enabled",
+    "confidence": 0.88,
+    "evidence": "Netlify's core UX is \"connect a GitHub repo, get a deployment.\" Without GitHub's API and webhook infrastructure, Netlify's git-based workflow doesn't exist.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — web ecosystem"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "non-causal-complementarity",
+    "reason": "Netlify works with several code hosts. The source is a guide that uses GitHub as its example."
+  },
+  {
+    "id": "github--enabled-->vercel",
+    "fromEvent": "github",
+    "toEvent": "vercel",
+    "relationship": "enabled",
+    "confidence": 0.88,
+    "evidence": "Vercel's git-based deployment (preview per PR, production on merge) requires GitHub integration. The GitHub PR + preview deployment pattern is Vercel's core product.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — web ecosystem"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "non-causal-complementarity",
+    "reason": "Vercel works with several code hosts. The source describes one integration, not GitHub enabling Vercel."
+  },
+  {
+    "id": "netlify--accelerated-->vercel",
+    "fromEvent": "netlify",
+    "toEvent": "vercel",
+    "relationship": "accelerated",
+    "confidence": 0.75,
+    "evidence": "Vercel (launched 2015) was directly inspired by and competed with Netlify. Netlify proved the git-based frontend deployment market; Vercel captured it with a Next.js angle.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — web ecosystem"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Vercel's official origin post (ZEIT is now Vercel) and company documentation trace its growth to its 'now' deployment tool and Next.js without crediting Netlify as an inspiration or accelerator."
+  },
+  {
+    "id": "reactjs--enabled-->vercel",
+    "fromEvent": "reactjs",
+    "toEvent": "vercel",
+    "relationship": "enabled",
+    "confidence": 0.72,
+    "evidence": "Vercel's success is tied to React's dominance. A major reason to use Vercel is the optimized Next.js hosting. React → Next.js → Vercel is the adoption funnel.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — web ecosystem"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"enabled\" did not match the source, which describes a conceptual influence. Replaced by reactjs--inspired-->vercel.",
+    "replacedBy": "reactjs--inspired-->vercel"
+  },
+  {
+    "id": "react_native--inspired-->svelte",
+    "fromEvent": "react_native",
+    "toEvent": "svelte",
+    "relationship": "inspired",
+    "confidence": 0.4,
+    "evidence": "Svelte's framework-as-compiler insight was partly inspired by native mobile compilers — compile to efficient native output rather than shipping a virtual DOM runtime.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — web ecosystem"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "wrong-target",
+    "reason": "Svelte's launch post says it was made because websites were sending too much code to users. None of its key posts mention React Native."
+  },
+  {
+    "id": "pwa--enabled-->react_native",
+    "fromEvent": "pwa",
+    "toEvent": "react_native",
+    "relationship": "enabled",
+    "confidence": 0.55,
+    "evidence": "PWA and React Native solve adjacent problems (web vs native mobile). PWA's limitations (no deep hardware access) justified React Native's native bridge approach.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — web ecosystem"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "wrong-target",
+    "reason": "React Native was announced in March 2015, before the term progressive web app was introduced in June 2015. Its announcement does not mention such apps."
+  },
+  {
+    "id": "storybook--accelerated-->tailwind",
+    "fromEvent": "storybook",
+    "toEvent": "tailwind",
+    "relationship": "accelerated",
+    "confidence": 0.62,
+    "evidence": "Storybook + Tailwind became the standard design system stack. Component isolation (Storybook) pairs naturally with utility-class styling (Tailwind) — both enforce reuse and consistency.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — web ecosystem"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "non-causal-complementarity",
+    "reason": "Storybook's guide only shows how to use the two tools together. Tailwind's creator does not mention Storybook when telling how Tailwind came about and grew."
+  },
+  {
+    "id": "rabbitmq--enabled-->kafka",
+    "fromEvent": "rabbitmq",
+    "toEvent": "kafka",
+    "relationship": "enabled",
+    "confidence": 0.6,
+    "evidence": "RabbitMQ demonstrated the market for async messaging. LinkedIn built Kafka to handle message volumes RabbitMQ couldn't sustain — Kafka is an event log, not a message queue, but the demand was proven by RabbitMQ adoption.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — cloud & devops"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "wrong-target",
+    "reason": "Kafka's creators say LinkedIn tried ActiveMQ and found it hard to manage. RabbitMQ appears in the Kafka paper only as a speed comparison."
+  },
+  {
+    "id": "kafka--enabled-->microservices",
+    "fromEvent": "kafka",
+    "toEvent": "microservices",
+    "relationship": "enabled",
+    "confidence": 0.82,
+    "evidence": "Kafka's event streaming model enabled the event-driven microservices pattern. Services publish events to Kafka topics; other services consume them asynchronously — decoupling that microservices require.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — cloud & devops"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "The source describes projects that use Kafka for events between services. It does not show Kafka enabling the microservices approach."
+  },
+  {
+    "id": "kafka--enabled-->elasticsearch",
+    "fromEvent": "kafka",
+    "toEvent": "elasticsearch",
+    "relationship": "enabled",
+    "confidence": 0.75,
+    "evidence": "Kafka → Elasticsearch is a canonical data pipeline: Kafka captures events in real-time; Logstash (or Kafka Connect) streams them to Elasticsearch for indexing and search.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — cloud & devops"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "targetFacet": "capability",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "non-causal-complementarity",
+    "reason": "Apache Kafka and Elasticsearch are independent systems commonly paired via Logstash or Kafka Connect plugins, representing pipeline complementarity rather than Kafka enabling Elasticsearch."
+  },
+  {
+    "id": "redis--enabled-->kafka",
+    "fromEvent": "redis",
+    "toEvent": "kafka",
+    "relationship": "enabled",
+    "confidence": 0.55,
+    "evidence": "Redis Streams (added 2018) was influenced by Kafka's log model. Redis provides sub-millisecond Kafka-lite streaming for use cases where Kafka's operational overhead is too high.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — cloud & devops"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "direction-mismatch",
+    "reason": "The influence runs the other way. Redis's creator says he read about Kafka and borrowed one of its ideas for Redis Streams."
+  },
+  {
+    "id": "nosql_movement--enabled-->redis",
+    "fromEvent": "nosql_movement",
+    "toEvent": "redis",
+    "relationship": "enabled",
+    "confidence": 0.72,
+    "evidence": "The NoSQL movement created space for specialized stores like Redis. Once the industry accepted that non-relational was valid for some problems, in-memory KV, document stores, and time-series DB all emerged.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — cloud & devops"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Classifying Redis as a NoSQL database does not show the June 2009 NoSQL movement enabled Redis, which launched earlier in 2009."
+  },
+  {
+    "id": "agile_manifesto--enabled-->jenkins",
+    "fromEvent": "agile_manifesto",
+    "toEvent": "jenkins",
+    "relationship": "enabled",
+    "confidence": 0.78,
+    "evidence": "Agile's continuous integration principle required automation. Jenkins (then Hudson) automated the build → test → report cycle that CI demands. The tool existed to operationalize the manifesto's principles.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — cloud & devops"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "The Agile Manifesto principles do not include a continuous integration principle, and Kohsuke Kawaguchi created Hudson (later Jenkins) in 2004 at Sun Microsystems to prevent breaking his team's build."
+  },
+  {
+    "id": "git--enabled-->jenkins",
+    "fromEvent": "git",
+    "toEvent": "jenkins",
+    "relationship": "enabled",
+    "confidence": 0.82,
+    "evidence": "Jenkins triggered builds on git push via webhooks. Git's branching model (feature branches, pull requests) drove the need for per-branch CI that Jenkins provided.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — cloud & devops"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "non-causal-complementarity",
+    "reason": "Jenkins works with several version control systems through plugins. The Git plugin's page shows the pairing, not that Git enabled Jenkins."
+  },
+  {
+    "id": "jenkins--inspired-->gitlab",
+    "fromEvent": "jenkins",
+    "toEvent": "gitlab",
+    "relationship": "inspired",
+    "confidence": 0.75,
+    "evidence": "GitLab saw Jenkins as infrastructure separate from source control and embedded CI directly into the git platform. \"GitLab CI is Jenkins minus the separate server\" was the original pitch.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — cloud & devops"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "GitLab's official company history states GitLab began in October 2011 as a Git repository manager inspired by GitWeb and other Git tools, without attributing GitLab to Jenkins."
+  },
+  {
+    "id": "gitlab--accelerated-->github_actions",
+    "fromEvent": "gitlab",
+    "toEvent": "github_actions",
+    "relationship": "accelerated",
+    "confidence": 0.78,
+    "evidence": "GitLab's integrated CI/CD proved the market for \"git hosting + CI in one platform.\" GitHub watched GitLab gain enterprise customers and built Actions to compete.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — cloud & devops"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "GitHub's official launch and CI/CD expansion announcements cite developer feedback on the Actions beta rather than competition with GitLab as the reason for building GitHub Actions."
+  },
+  {
+    "id": "jenkins--inspired-->github_actions",
+    "fromEvent": "jenkins",
+    "toEvent": "github_actions",
+    "relationship": "inspired",
+    "confidence": 0.65,
+    "evidence": "Actions was designed to feel like Jenkins Pipelines but with zero infrastructure management. Every GitHub Actions concept (step, job, artifact) has a Jenkins parallel — simplified.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — cloud & devops"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "GitHub's Actions launch and CI/CD announcements do not mention Jenkins, and GitHub Docs list Jenkins only as one of several CI tools users can migrate from."
+  },
+  {
+    "id": "github_actions--enabled-->argocd",
+    "fromEvent": "github_actions",
+    "toEvent": "argocd",
+    "relationship": "enabled",
+    "confidence": 0.75,
+    "evidence": "A common GitOps pattern: GitHub Actions pushes image builds to a registry; ArgoCD deploys them to Kubernetes when the manifest changes in Git. Actions handles CI; ArgoCD handles CD.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — cloud & devops"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "non-causal-complementarity",
+    "reason": "Argo CD is a CI-agnostic GitOps continuous delivery tool for Kubernetes; pairing it with GitHub Actions is a common complementary pipeline rather than a technical dependency."
+  },
+  {
+    "id": "prometheus--accelerated-->datadog",
+    "fromEvent": "prometheus",
+    "toEvent": "datadog",
+    "relationship": "accelerated",
+    "confidence": 0.65,
+    "evidence": "Prometheus established the pull-based metrics model and PromQL query standard. Datadog adopted Prometheus exposition format to ingest Prometheus metrics into its SaaS platform.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — cloud & devops"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "targetFacet": "evolution",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"accelerated\" did not match the source, which shows something built on the earlier work rather than sped up by it. Replaced by prometheus--enabled-->datadog.",
+    "replacedBy": "prometheus--enabled-->datadog"
+  },
+  {
+    "id": "prometheus--enabled-->opentelemetry",
+    "fromEvent": "prometheus",
+    "toEvent": "opentelemetry",
+    "relationship": "enabled",
+    "confidence": 0.78,
+    "evidence": "OpenTelemetry's metrics specification was designed to be compatible with Prometheus. The Prometheus exposition format is one of OTel's supported output formats, ensuring continuity.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — cloud & devops"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"enabled\" did not match the source, which describes a conceptual influence. Replaced by prometheus--inspired-->opentelemetry.",
+    "replacedBy": "prometheus--inspired-->opentelemetry"
+  },
+  {
+    "id": "docker--accelerated-->sentry",
+    "fromEvent": "docker",
+    "toEvent": "sentry",
+    "relationship": "accelerated",
+    "confidence": 0.6,
+    "evidence": "Docker made Sentry deployable on any stack in seconds (docker run sentry). Self-hosting Sentry's error tracking went from complex setup to a single container.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — cloud & devops"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "targetFacet": "adoption",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"accelerated\" did not match the source, which shows something built on the earlier work rather than sped up by it. Replaced by docker--enabled-->sentry.",
+    "replacedBy": "docker--enabled-->sentry"
+  },
+  {
+    "id": "ebpf--accelerated-->kubernetes",
+    "fromEvent": "ebpf",
+    "toEvent": "kubernetes",
+    "relationship": "accelerated",
+    "confidence": 0.72,
+    "evidence": "Cilium (eBPF-based Kubernetes networking) replaced iptables with eBPF programs. Kubernetes clusters using Cilium get 40-60% lower network latency and kernel-level observability.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — cloud & devops"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "non-causal-complementarity",
+    "reason": "eBPF-based Cilium is one of several optional networking plugins for Kubernetes rather than primary-source evidence that eBPF accelerated Kubernetes."
+  },
+  {
+    "id": "sentry--enabled-->opentelemetry",
+    "fromEvent": "sentry",
+    "toEvent": "opentelemetry",
+    "relationship": "enabled",
+    "confidence": 0.6,
+    "evidence": "Sentry added OpenTelemetry support — traces captured by OTel SDKs can feed into Sentry for error-correlated performance monitoring. Error tracking met distributed tracing.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — cloud & devops"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "direction-mismatch",
+    "reason": "The link runs the other way: Sentry can take in OpenTelemetry data. OpenTelemetry came from merging OpenCensus and OpenTracing."
+  },
+  {
+    "id": "microservices--enabled-->istio",
+    "fromEvent": "microservices",
+    "toEvent": "istio",
+    "relationship": "enabled",
+    "confidence": 0.82,
+    "evidence": "Istio addresses the cross-cutting concerns of microservices: mTLS between services, distributed tracing, traffic management. The more microservices you run, the more Istio's value compounds.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — cloud & devops"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"enabled\" did not match the source, which describes a conceptual influence. Replaced by microservices--inspired-->istio.",
+    "replacedBy": "microservices--inspired-->istio"
+  },
+  {
+    "id": "grpc--accelerated-->istio",
+    "fromEvent": "grpc",
+    "toEvent": "istio",
+    "relationship": "accelerated",
+    "confidence": 0.68,
+    "evidence": "gRPC is natively supported by Envoy and Istio — HTTP/2 streaming, service discovery, and load balancing. Istio's traffic management layer works especially well with gRPC's typed contracts.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — cloud & devops"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"accelerated\" did not match the source, which shows something built on the earlier work rather than sped up by it. Replaced by grpc--enabled-->istio.",
+    "replacedBy": "grpc--enabled-->istio"
+  },
+  {
+    "id": "etcd--inspired-->consul",
+    "fromEvent": "etcd",
+    "toEvent": "consul",
+    "relationship": "inspired",
+    "confidence": 0.6,
+    "evidence": "etcd and Consul solve overlapping problems (distributed KV, service discovery). Both emerged in 2013-2014 from the same distributed systems moment. HashiCorp saw etcd and built Consul with a richer service-discovery UX.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — cloud & devops"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Consul's early documentation compares it with ZooKeeper, doozerd and etcd. It does not say that etcd influenced its design."
+  },
+  {
+    "id": "letsencrypt--enabled-->pwa",
+    "fromEvent": "letsencrypt",
+    "toEvent": "pwa",
+    "relationship": "enabled",
+    "confidence": 0.82,
+    "evidence": "Service Workers (the core PWA technology) require HTTPS. Let's Encrypt made HTTPS free, enabling any developer to deploy a PWA. Before LE, the $100+/year SSL cert was a barrier.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — cloud & devops"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "wrong-target",
+    "reason": "The sources say progressive web apps need an encrypted connection, but none credits Let's Encrypt with making them possible."
+  },
+  {
+    "id": "letsencrypt--enabled-->cloudflare",
+    "fromEvent": "letsencrypt",
+    "toEvent": "cloudflare",
+    "relationship": "enabled",
+    "confidence": 0.75,
+    "evidence": "Cloudflare integrates Let's Encrypt certificates automatically. The \"one-click HTTPS\" that Cloudflare offers uses LE as the certificate authority.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — cloud & devops"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "targetFacet": "capability",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Cloudflare launched free Universal SSL in September 2014 before Let's Encrypt launched, and uses Let's Encrypt as only one of several certificate authorities alongside Google Trust Services, SSL.com, and Sectigo."
+  },
+  {
+    "id": "cloudflare_workers--accelerated-->vercel",
+    "fromEvent": "cloudflare_workers",
+    "toEvent": "vercel",
+    "relationship": "accelerated",
+    "confidence": 0.65,
+    "evidence": "Cloudflare Workers demonstrated edge-first deployment; Vercel adopted edge runtimes and edge functions, competing with Cloudflare's edge compute offering. Both accelerated edge adoption.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — cloud & devops"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "targetFacet": "evolution",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"accelerated\" did not match the source, which shows something built on the earlier work rather than sped up by it. Replaced by cloudflare_workers--enabled-->vercel.",
+    "replacedBy": "cloudflare_workers--enabled-->vercel"
+  },
+  {
+    "id": "aws--enabled-->elasticsearch",
+    "fromEvent": "aws",
+    "toEvent": "elasticsearch",
+    "relationship": "enabled",
+    "confidence": 0.72,
+    "evidence": "AWS launched Amazon OpenSearch (Elasticsearch fork). Cloud-native Elasticsearch became possible because AWS provisioned and managed the complex distributed cluster setup for customers.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — cloud & devops"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"enabled\" overstated the link: the source shows AWS / Cloud Computing speeding up Elasticsearch, not bringing it about. Replaced by aws--accelerated-->elasticsearch.",
+    "replacedBy": "aws--accelerated-->elasticsearch"
+  },
+  {
+    "id": "aws--accelerated-->kafka",
+    "fromEvent": "aws",
+    "toEvent": "kafka",
+    "relationship": "accelerated",
+    "confidence": 0.7,
+    "evidence": "Amazon MSK (Managed Streaming for Kafka) removed Kafka's operational complexity. Managing Kafka at scale is notoriously hard; MSK drove Kafka adoption beyond large organizations.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — cloud & devops"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"accelerated\" did not match the source, which describes a conceptual influence. Replaced by aws--inspired-->kafka.",
+    "replacedBy": "aws--inspired-->kafka"
+  },
+  {
+    "id": "kubernetes--enabled-->pulumi",
+    "fromEvent": "kubernetes",
+    "toEvent": "pulumi",
+    "relationship": "enabled",
+    "confidence": 0.7,
+    "evidence": "Pulumi's Kubernetes provider is one of its most-used integrations. Kubernetes YAML templating (Helm's weakness) pushed teams toward Pulumi's real-language approach.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — cloud & devops"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "non-causal-complementarity",
+    "reason": "Pulumi manages many platforms, Kubernetes among them. Its launch post thanks Kubernetes along with other projects but names no idea taken from it."
+  },
+  {
+    "id": "terraform--inspired-->pulumi",
+    "fromEvent": "terraform",
+    "toEvent": "pulumi",
+    "relationship": "inspired",
+    "confidence": 0.75,
+    "evidence": "Pulumi was built as a reaction to Terraform's HCL DSL. \"Terraform but in TypeScript\" is the one-line pitch. Terraform had to exist and dominate before Pulumi could offer a contrast.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — cloud & devops"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"inspired\" did not match the source, which shows something built on the earlier work rather than sped up by it. Replaced by terraform--enabled-->pulumi.",
+    "replacedBy": "terraform--enabled-->pulumi"
+  },
+  {
+    "id": "pagerduty--enabled-->prometheus",
+    "fromEvent": "pagerduty",
+    "toEvent": "prometheus",
+    "relationship": "enabled",
+    "confidence": 0.72,
+    "evidence": "Prometheus Alertmanager routes alerts to PagerDuty. The Prometheus → Alertmanager → PagerDuty pipeline is the canonical SRE on-call architecture.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — cloud & devops"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "non-causal-complementarity",
+    "reason": "PagerDuty is one of many optional alert receivers supported by Prometheus Alertmanager rather than a prerequisite that enabled Prometheus."
+  },
+  {
+    "id": "prometheus--enabled-->pagerduty",
+    "fromEvent": "prometheus",
+    "toEvent": "pagerduty",
+    "relationship": "enabled",
+    "confidence": 0.72,
+    "evidence": "Prometheus fires alerts based on PromQL rules; PagerDuty receives them for routing and escalation. Each tool handles its layer: metrics → alert → incident management.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — cloud & devops"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "targetFacet": "capability",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "non-causal-complementarity",
+    "reason": "Prometheus Alertmanager and PagerDuty connect through a standard alerting integration alongside many other receivers and monitoring tools, representing complementarity rather than enablement."
+  },
+  {
+    "id": "kafka--enabled-->ai",
+    "fromEvent": "kafka",
+    "toEvent": "ai",
+    "relationship": "enabled",
+    "confidence": 0.65,
+    "evidence": "Kafka's real-time event streams feed ML feature stores and model training pipelines. Event-driven architectures — Kafka at the center — power real-time recommendation and fraud detection systems.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — cloud & devops"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Case studies such as Notion's describe Kafka-based infrastructure behind individual AI products. They do not establish that the generative AI era depends on Kafka."
+  },
+  {
+    "id": "redis--enabled-->ai",
+    "fromEvent": "redis",
+    "toEvent": "ai",
+    "relationship": "enabled",
+    "confidence": 0.6,
+    "evidence": "Redis stores ML model caches, session context, and rate limits for LLM API calls. As AI inference became latency-sensitive, Redis's sub-millisecond reads made it essential infrastructure.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — cloud & devops"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "The source describes ways to use Redis in AI apps. It does not show the generative AI era depending on Redis."
+  },
+  {
+    "id": "grpc--enabled-->transformer",
+    "fromEvent": "grpc",
+    "toEvent": "transformer",
+    "relationship": "enabled",
+    "confidence": 0.7,
+    "evidence": "Google's internal infrastructure for training Transformers uses gRPC for distributed communication between workers. TensorFlow's distributed training is built on gRPC.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — cloud & devops"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "The authors of the 2017 Transformer paper report training their models on one machine with eight GPUs. They do not mention gRPC."
+  },
+  {
+    "id": "javascript--accelerated-->mongodb",
+    "fromEvent": "javascript",
+    "toEvent": "mongodb",
+    "relationship": "accelerated",
+    "confidence": 0.78,
+    "evidence": "MongoDB stores BSON (Binary JSON). Node.js developers working with JSON data found MongoDB's model natural — the same data structure in JS and in the database. MEAN stack (MongoDB + Express + Angular + Node) drove MongoDB adoption.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — databases"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"accelerated\" did not match the source, which shows something built on the earlier work rather than sped up by it. Replaced by javascript--enabled-->mongodb.",
+    "replacedBy": "javascript--enabled-->mongodb"
+  },
+  {
+    "id": "nodejs--accelerated-->mongodb",
+    "fromEvent": "nodejs",
+    "toEvent": "mongodb",
+    "relationship": "accelerated",
+    "confidence": 0.75,
+    "evidence": "Mongoose (the Node MongoDB ODM) made MongoDB the default database for Node.js CRUD apps. The Node ecosystem normalized \"JavaScript everywhere including the database format.\"",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — databases"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"accelerated\" did not match the source, which shows something built on the earlier work rather than sped up by it. Replaced by nodejs--enabled-->mongodb.",
+    "replacedBy": "nodejs--enabled-->mongodb"
+  },
+  {
+    "id": "bigquery--enabled-->snowflake",
+    "fromEvent": "bigquery",
+    "toEvent": "snowflake",
+    "relationship": "enabled",
+    "confidence": 0.72,
+    "evidence": "BigQuery (2010) proved the \"serverless cloud data warehouse\" concept — pay-per-query, no cluster management. Snowflake (2014) offered the same paradigm with superior data sharing and multi-cloud.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — databases"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"enabled\" did not match the source, which describes a conceptual influence. Replaced by bigquery--inspired-->snowflake.",
+    "replacedBy": "bigquery--inspired-->snowflake"
+  },
+  {
+    "id": "aws--accelerated-->bigquery",
+    "fromEvent": "aws",
+    "toEvent": "bigquery",
+    "relationship": "accelerated",
+    "confidence": 0.65,
+    "evidence": "AWS's commercial success proved cloud infrastructure as a business model. Google launched BigQuery in 2010 as its answer to AWS Redshift in the data warehouse space.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — databases"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Google Research's Dremel paper and BigQuery documentation trace BigQuery to Google's internal Dremel analytics system rather than acceleration by AWS."
+  },
+  {
+    "id": "dbt--accelerated-->snowflake",
+    "fromEvent": "dbt",
+    "toEvent": "snowflake",
+    "relationship": "accelerated",
+    "confidence": 0.82,
+    "evidence": "dbt was purpose-built for SQL-first transformation inside data warehouses like Snowflake and BigQuery. The \"modern data stack\" is dbt + Snowflake — each made the other more valuable.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — databases"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "targetFacet": "adoption",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"accelerated\" did not match the source, which shows something built on the earlier work rather than sped up by it. Replaced by dbt--enabled-->snowflake.",
+    "replacedBy": "dbt--enabled-->snowflake"
+  },
+  {
+    "id": "dbt--accelerated-->bigquery",
+    "fromEvent": "dbt",
+    "toEvent": "bigquery",
+    "relationship": "accelerated",
+    "confidence": 0.78,
+    "evidence": "Same relationship as dbt → Snowflake. dbt works natively with BigQuery's SQL dialect and storage model, making BigQuery+dbt a common enterprise analytics stack.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — databases"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "targetFacet": "adoption",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "non-causal-complementarity",
+    "reason": "The guide shows dbt running Python steps on a BigQuery feature. It does not show dbt adding that ability to BigQuery."
+  },
+  {
+    "id": "kafka--enabled-->snowflake",
+    "fromEvent": "kafka",
+    "toEvent": "snowflake",
+    "relationship": "enabled",
+    "confidence": 0.72,
+    "evidence": "Kafka → Snowflake Connector is a production-standard real-time ingestion pattern. Event streams in Kafka land in Snowflake tables for analytical queries — real-time operational data meets analytical SQL.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — databases"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "non-causal-complementarity",
+    "reason": "Snowflake's Kafka connector is one of several optional ways to load data, not something Snowflake depends on."
+  },
+  {
+    "id": "pinecone--enabled-->langchain",
+    "fromEvent": "pinecone",
+    "toEvent": "langchain",
+    "relationship": "enabled",
+    "confidence": 0.78,
+    "evidence": "LangChain's vector store abstraction (Pinecone, Weaviate, Chroma, pgvector) made vector DBs a composable RAG component. Pinecone was LangChain's first and most-documented integration.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — databases"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Pinecone is only one of many optional vector store integrations wrapped by LangChain rather than a technical prerequisite that enabled LangChain."
+  },
+  {
+    "id": "pgvector--accelerated-->supabase",
+    "fromEvent": "pgvector",
+    "toEvent": "supabase",
+    "relationship": "accelerated",
+    "confidence": 0.82,
+    "evidence": "Supabase integrated pgvector natively — \"your Postgres instance now does AI.\" Supabase + pgvector became the default open-source RAG stack for teams already using Supabase.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — databases"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "targetFacet": "capability",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"accelerated\" did not match the source, which shows something built on the earlier work rather than sped up by it. Replaced by pgvector--enabled-->supabase.",
+    "replacedBy": "pgvector--enabled-->supabase"
+  },
+  {
+    "id": "pgvector--accelerated-->neon",
+    "fromEvent": "pgvector",
+    "toEvent": "neon",
+    "relationship": "accelerated",
+    "confidence": 0.75,
+    "evidence": "Neon added pgvector support, making serverless Postgres with vector search available. Combined with Vercel's edge functions, the Neon + pgvector stack became popular for AI-powered Next.js apps.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — databases"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"accelerated\" did not match the source, which shows something built on the earlier work rather than sped up by it. Replaced by pgvector--enabled-->neon.",
+    "replacedBy": "pgvector--enabled-->neon"
+  },
+  {
+    "id": "sqlalchemy--inspired-->prisma",
+    "fromEvent": "sqlalchemy",
+    "toEvent": "prisma",
+    "relationship": "inspired",
+    "confidence": 0.65,
+    "evidence": "Prisma was inspired by SQLAlchemy's concept of type-safe database access, but redesigned for TypeScript's type system. \"SQLAlchemy but for TypeScript, with migrations included.\"",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — databases"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Prisma's launch post and documentation never mention SQLAlchemy. The launch post compares Prisma with other tools, Sequelize and GORM."
+  },
+  {
+    "id": "prisma--inspired-->drizzle",
+    "fromEvent": "prisma",
+    "toEvent": "drizzle",
+    "relationship": "inspired",
+    "confidence": 0.78,
+    "evidence": "Drizzle was built as a Prisma alternative for edge environments where Prisma's runtime was too heavy. Every Drizzle design decision is a direct contrast to a Prisma trade-off.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — databases"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Drizzle's own pages do not credit Prisma. Prisma's blog says the two tools grew alike by solving the same problems, not by copying."
+  },
+  {
+    "id": "nextjs--accelerated-->prisma",
+    "fromEvent": "nextjs",
+    "toEvent": "prisma",
+    "relationship": "accelerated",
+    "confidence": 0.78,
+    "evidence": "Next.js + Prisma is one of the most-documented full-stack TypeScript patterns. Next.js API routes → Prisma → PostgreSQL became the default \"build a web app\" starting point.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — databases"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "non-causal-complementarity",
+    "reason": "Next.js and Prisma are complementary TypeScript tools documented together in integration guides, without primary-source evidence that Next.js accelerated Prisma."
+  },
+  {
+    "id": "nextjs--accelerated-->drizzle",
+    "fromEvent": "nextjs",
+    "toEvent": "drizzle",
+    "relationship": "accelerated",
+    "confidence": 0.75,
+    "evidence": "Drizzle's edge-compatibility made it the ORM of choice for Next.js Edge API routes and Vercel Edge Functions, where Prisma's Node.js runtime doesn't work.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — databases"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "non-causal-complementarity",
+    "reason": "Drizzle ORM targets Node.js, Bun, Deno, Cloudflare Workers, browsers, and edge runtimes broadly, without primary-source evidence that Next.js accelerated Drizzle."
+  },
+  {
+    "id": "git--enabled-->flyway",
+    "fromEvent": "git",
+    "toEvent": "flyway",
+    "relationship": "enabled",
+    "confidence": 0.72,
+    "evidence": "Flyway's numbered migration files map naturally to Git commits — each migration is a versioned, ordered change applied once. Git became the outer version control layer for Flyway migrations.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — databases"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "non-causal-complementarity",
+    "reason": "Flyway versions database migrations using numbered scripts independently of any specific version control system; storing those scripts in Git reflects workflow complementarity rather than Git enabling Flyway."
+  },
+  {
+    "id": "git--inspired-->planetscale",
+    "fromEvent": "git",
+    "toEvent": "planetscale",
+    "relationship": "inspired",
+    "confidence": 0.72,
+    "evidence": "PlanetScale's \"database branching\" concept directly mirrors Git branching: create a branch, apply schema changes, open a deploy request (pull request), merge. Git's workflow applied to database schemas.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — databases"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "PlanetScale compares its database branches to Git branches to explain them. It does not say that Git gave it the idea."
+  },
+  {
+    "id": "nosql_movement--enabled-->firebase_rtdb",
+    "fromEvent": "nosql_movement",
+    "toEvent": "firebase_rtdb",
+    "relationship": "enabled",
+    "confidence": 0.75,
+    "evidence": "Firebase's JSON tree is a NoSQL data model. The NoSQL movement's acceptance of schema-less, document-oriented storage validated Firebase's approach to mobile app data.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — databases"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Firebase documentation classifies Realtime Database as a NoSQL cloud database, which is a category label rather than evidence that the 2009 NoSQL movement enabled its creation."
+  },
+  {
+    "id": "neo4j--enabled-->transformer",
+    "fromEvent": "neo4j",
+    "toEvent": "transformer",
+    "relationship": "enabled",
+    "confidence": 0.5,
+    "evidence": "Knowledge graphs (Neo4j) are one input to early NLP and AI systems. Graph-structured knowledge informed reasoning systems before transformers; some transformer pipelines still use graph context as augmentation.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — databases"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "wrong-target",
+    "reason": "The Transformer paper and Google's announcement do not mention Neo4j or graph databases. Neo4j's page on AI does not claim a part in creating it."
+  },
+  {
+    "id": "kubernetes--accelerated-->mongodb",
+    "fromEvent": "kubernetes",
+    "toEvent": "mongodb",
+    "relationship": "accelerated",
+    "confidence": 0.65,
+    "evidence": "MongoDB Atlas Kubernetes Operator and the Percona Operator made MongoDB a K8s-native workload. Container orchestration removed the primary barrier to self-hosting production MongoDB.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — databases"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "targetFacet": "adoption",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"accelerated\" did not match the source, which shows something built on the earlier work rather than sped up by it. Replaced by kubernetes--enabled-->mongodb.",
+    "replacedBy": "kubernetes--enabled-->mongodb"
+  },
+  {
+    "id": "github_copilot--accelerated-->prisma",
+    "fromEvent": "github_copilot",
+    "toEvent": "prisma",
+    "relationship": "accelerated",
+    "confidence": 0.6,
+    "evidence": "Prisma's schema DSL and typed client are particularly AI-friendly — Copilot and Cursor can generate valid Prisma schemas and queries from natural language. AI coding tools drove Prisma adoption by reducing the learning curve.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — databases"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "targetFacet": "adoption",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "non-causal-complementarity",
+    "reason": "Prisma's documentation covers several AI assistants, and Prisma works without them."
+  },
+  {
+    "id": "linux--enabled-->cuda",
+    "fromEvent": "linux",
+    "toEvent": "cuda",
+    "relationship": "enabled",
+    "confidence": 0.82,
+    "evidence": "CUDA requires Linux for production ML workloads — NVIDIA's CUDA drivers are Linux-first, NCCL (multi-GPU communication) requires Linux, and all major ML training clusters run Linux.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — AI tooling"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "non-causal-complementarity",
+    "reason": "NVIDIA supports CUDA on several operating systems. One CUDA 12.2 memory feature needs a recent Linux kernel, but that does not show CUDA as a whole depending on Linux."
+  },
+  {
+    "id": "moores_law--enabled-->cuda",
+    "fromEvent": "moores_law",
+    "toEvent": "cuda",
+    "relationship": "enabled",
+    "confidence": 0.78,
+    "evidence": "CUDA became powerful enough to matter because GPU transistor counts followed Moore's Law. A 2007-era GPU had enough compute to make CUDA useful but not transformative; 2022 GPUs (H100) made it civilization-altering.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — AI tooling"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"enabled\" did not match the source, which describes a conceptual influence. Replaced by moores_law--inspired-->cuda.",
+    "replacedBy": "moores_law--inspired-->cuda"
+  },
+  {
+    "id": "scikit_learn--enabled-->keras",
+    "fromEvent": "scikit_learn",
+    "toEvent": "keras",
+    "relationship": "enabled",
+    "confidence": 0.7,
+    "evidence": "scikit-learn established the \"fit/transform/predict\" API pattern that Keras and PyTorch adopted. The ergonomic ML API design that made DL accessible was informed by scikit-learn's usability work.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — AI tooling"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"enabled\" did not match the source, which describes a conceptual influence. Replaced by scikit_learn--inspired-->keras.",
+    "replacedBy": "scikit_learn--inspired-->keras"
+  },
+  {
+    "id": "scikit_learn--enabled-->tensorflow",
+    "fromEvent": "scikit_learn",
+    "toEvent": "tensorflow",
+    "relationship": "enabled",
+    "confidence": 0.65,
+    "evidence": "TensorFlow's high-level APIs (Estimators, then Keras) were influenced by scikit-learn's unified interface. The goal was \"ML accessible to everyone\" that scikit-learn proved was achievable.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — AI tooling"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"enabled\" did not match the source, which describes a conceptual influence. Replaced by scikit_learn--inspired-->tensorflow.",
+    "replacedBy": "scikit_learn--inspired-->tensorflow"
+  },
+  {
+    "id": "langchain--accelerated-->rag_pattern",
+    "fromEvent": "langchain",
+    "toEvent": "rag_pattern",
+    "relationship": "accelerated",
+    "confidence": 0.82,
+    "evidence": "LangChain popularized RAG by making it a first-class workflow (RetrievalQA, ConversationalRetrievalChain). The pattern existed in the literature; LangChain made it a 10-line implementation.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — AI tooling"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "targetFacet": "adoption",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"accelerated\" did not match the source, which shows something built on the earlier work rather than sped up by it. Replaced by langchain--enabled-->rag_pattern.",
+    "replacedBy": "langchain--enabled-->rag_pattern"
+  },
+  {
+    "id": "rag_pattern--accelerated-->langchain",
+    "fromEvent": "rag_pattern",
+    "toEvent": "langchain",
+    "relationship": "accelerated",
+    "confidence": 0.82,
+    "evidence": "RAG is LangChain's primary use case. The framework's retriever abstraction and chain composition were designed around the RAG pattern.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — AI tooling"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"accelerated\" did not match the source, which shows something built on the earlier work rather than sped up by it. Replaced by rag_pattern--enabled-->langchain.",
+    "replacedBy": "rag_pattern--enabled-->langchain"
+  },
+  {
+    "id": "pytorch--accelerated-->wandb",
+    "fromEvent": "pytorch",
+    "toEvent": "wandb",
+    "relationship": "accelerated",
+    "confidence": 0.78,
+    "evidence": "W&B's tightest integration is with PyTorch. `wandb.watch(model)` hooks into PyTorch's autograd to capture gradients and parameter histograms. The PyTorch research community drove W&B adoption.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — AI tooling"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "non-causal-complementarity",
+    "reason": "Weights & Biases' launch announcement and integrations documentation treat PyTorch as one of several supported ML frameworks alongside TensorFlow and XGBoost, without evidence that PyTorch accelerated W&B adoption."
+  },
+  {
+    "id": "onnx--enabled-->tensorflow",
+    "fromEvent": "onnx",
+    "toEvent": "tensorflow",
+    "relationship": "enabled",
+    "confidence": 0.75,
+    "evidence": "ONNX enables PyTorch → TensorFlow model conversion via ONNX as an intermediate format. Teams can train in PyTorch (research) and deploy in TensorFlow Serving (production) via ONNX.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — AI tooling"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "targetFacet": "capability",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "non-causal-complementarity",
+    "reason": "The ONNX project's tf2onnx tool converts TensorFlow models to ONNX. It does not show TensorFlow depending on ONNX."
+  },
+  {
+    "id": "chatgpt--inspired-->ollama",
+    "fromEvent": "chatgpt",
+    "toEvent": "ollama",
+    "relationship": "inspired",
+    "confidence": 0.72,
+    "evidence": "Ollama's UX (\"run a model with one command\") mirrors the ChatGPT interface — except local, private, and free. ChatGPT set the interaction paradigm; Ollama made it self-hostable.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — AI tooling"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Ollama's initial README, website, and official blog describe a local CLI and container-like workflow for running open models without crediting ChatGPT as inspiration."
+  },
+  {
+    "id": "kubernetes--accelerated-->ray",
+    "fromEvent": "kubernetes",
+    "toEvent": "ray",
+    "relationship": "accelerated",
+    "confidence": 0.75,
+    "evidence": "KubeRay operator made Ray a first-class Kubernetes workload. Production Ray deployments run on K8s; the operator handles scaling, fault recovery, and GPU resource management.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — AI tooling"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Duplicate pair. The documented part of the relationship, running Ray on Kubernetes with KubeRay, is carried by kubernetes--enabled-->ray.",
+    "replacedBy": "kubernetes--enabled-->ray"
+  },
+  {
+    "id": "langchain--inspired-->mcp_protocol",
+    "fromEvent": "langchain",
+    "toEvent": "mcp_protocol",
+    "relationship": "inspired",
+    "confidence": 0.75,
+    "evidence": "LangChain's \"Tool\" abstraction (search tool, calculator tool, API tool) is the predecessor concept to MCP tools. MCP standardizes what LangChain demonstrated: agents need structured tool calls.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — AI tooling"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "wrong-target",
+    "reason": "The official Model Context Protocol specification explicitly states MCP takes inspiration from the Language Server Protocol (LSP) and makes no reference to LangChain."
+  },
+  {
+    "id": "pgp--enabled-->ssl_tls",
+    "fromEvent": "pgp",
+    "toEvent": "ssl_tls",
+    "relationship": "enabled",
+    "confidence": 0.65,
+    "evidence": "PGP demonstrated that public-key cryptography was practically implementable at scale. Netscape designers of SSL built on the same public-key infrastructure concepts PGP popularized.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — security"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "RFC 5081 described using OpenPGP certificates in TLS in 2007, and RFC 6091 replaced it in 2011. These later extensions do not show PGP enabling the original SSL protocol."
+  },
+  {
+    "id": "pgp--inspired-->vault",
+    "fromEvent": "pgp",
+    "toEvent": "vault",
+    "relationship": "inspired",
+    "confidence": 0.55,
+    "evidence": "PGP's concept of key-based secrets management — asymmetric keys for identity, symmetric keys for data — informs how Vault stores and issues secrets via PKI.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — security"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"inspired\" did not match the source, which shows something built on the earlier work rather than sped up by it. Replaced by pgp--enabled-->vault.",
+    "replacedBy": "pgp--enabled-->vault"
+  },
+  {
+    "id": "oauth--enabled-->jwt",
+    "fromEvent": "oauth",
+    "toEvent": "jwt",
+    "relationship": "enabled",
+    "confidence": 0.88,
+    "evidence": "JWT became the standard format for OAuth 2.0 access tokens and OIDC ID tokens. OAuth needed a compact, verifiable token format; JWT provided it.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — security"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "JSON Web Token was standardized by the IETF group that also works on OAuth. That shared group does not show OAuth enabling the token format."
+  },
+  {
+    "id": "jwt--accelerated-->oauth",
+    "fromEvent": "jwt",
+    "toEvent": "oauth",
+    "relationship": "accelerated",
+    "confidence": 0.82,
+    "evidence": "JWT made OAuth tokens self-validating — resource servers verify the signature without calling the authorization server. This enabled stateless microservice authentication at scale.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — security"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"accelerated\" did not match the source, which shows something built on the earlier work rather than sped up by it. Replaced by jwt--enabled-->oauth.",
+    "replacedBy": "jwt--enabled-->oauth"
+  },
+  {
+    "id": "webauthn--accelerated-->okta",
+    "fromEvent": "webauthn",
+    "toEvent": "okta",
+    "relationship": "accelerated",
+    "confidence": 0.72,
+    "evidence": "Okta added WebAuthn/passkey support to its platform — hardware security keys and biometrics as MFA factors. WebAuthn made phishing-resistant MFA a first-class Okta feature.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — security"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "targetFacet": "capability",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"accelerated\" did not match the source, which shows something built on the earlier work rather than sped up by it. Replaced by webauthn--enabled-->okta.",
+    "replacedBy": "webauthn--enabled-->okta"
+  },
+  {
+    "id": "aws--accelerated-->soc2",
+    "fromEvent": "aws",
+    "toEvent": "soc2",
+    "relationship": "accelerated",
+    "confidence": 0.72,
+    "evidence": "AWS becoming the enterprise default for infrastructure raised SOC 2 compliance from a nice-to-have to a requirement. Enterprises asking \"is your cloud vendor SOC 2 compliant?\" pushed every SaaS to certify.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — security"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Sources tie SOC 2 to cloud providers in general; none shows AWS speeding up its adoption."
+  },
+  {
+    "id": "gdpr--accelerated-->soc2",
+    "fromEvent": "gdpr",
+    "toEvent": "soc2",
+    "relationship": "accelerated",
+    "confidence": 0.68,
+    "evidence": "GDPR created organizational awareness of data governance. SOC 2 (US) and GDPR (EU) together became the dual compliance minimum that any SaaS selling to enterprises needed.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — security"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "targetFacet": "adoption",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "GDPR is an EU privacy regulation and SOC 2 is an AICPA auditing standard; no primary source shows that GDPR accelerated SOC 2 adoption."
+  },
+  {
+    "id": "soc2--enabled-->vault",
+    "fromEvent": "soc2",
+    "toEvent": "vault",
+    "relationship": "enabled",
+    "confidence": 0.75,
+    "evidence": "SOC 2 controls require auditable secrets management (CC6.1-CC6.7 logical access). Vault's dynamic credentials, audit log, and access policies map directly to SOC 2 control requirements.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — security"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Vault's launch coverage and core documentation do not attribute Vault's creation to SOC 2; mapping secrets auditing to compliance controls reflects customer demand rather than technical enablement."
+  },
+  {
+    "id": "gdpr--accelerated-->okta",
+    "fromEvent": "gdpr",
+    "toEvent": "okta",
+    "relationship": "accelerated",
+    "confidence": 0.65,
+    "evidence": "GDPR's \"right to erasure\" and \"consent management\" requirements made user identity management a compliance challenge. Okta's lifecycle management and audit logging helped enterprises demonstrate GDPR compliance.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — security"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "targetFacet": "adoption",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Okta describes features that help customers follow GDPR. It does not say GDPR increased its adoption."
+  },
+  {
+    "id": "owasp--enabled-->snyk",
+    "fromEvent": "owasp",
+    "toEvent": "snyk",
+    "relationship": "enabled",
+    "confidence": 0.75,
+    "evidence": "Snyk's vulnerability categories and remediation guidance are organized around OWASP risks. OWASP Top 10 is the standard Snyk references when explaining why a dependency is dangerous.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — security"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Snyk references OWASP Top 10 risk categories in security guidance and scanning, which is standard domain alignment rather than OWASP enabling Snyk's creation."
+  },
+  {
+    "id": "owasp--enabled-->cors",
+    "fromEvent": "owasp",
+    "toEvent": "cors",
+    "relationship": "enabled",
+    "confidence": 0.72,
+    "evidence": "CORS was designed to enforce the Same-Origin Policy, which prevents the CSRF and data exfiltration attacks that appear in OWASP Top 10. OWASP's articulation of XSS and CSRF drove CORS specification.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — security"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "W3C CORS defines how to authorize cross-origin requests rather than enforce the Same-Origin Policy, and neither the W3C CORS specification nor MDN attributes CORS to OWASP."
+  },
+  {
+    "id": "dependabot--accelerated-->supply_chain_security",
+    "fromEvent": "dependabot",
+    "toEvent": "supply_chain_security",
+    "relationship": "accelerated",
+    "confidence": 0.72,
+    "evidence": "Dependabot automated the first line of supply chain defense — keeping dependencies up to date. But SolarWinds proved that updates themselves can be compromised, expanding supply chain security beyond just version pinning.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — security"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"accelerated\" did not match the source, which shows something built on the earlier work rather than sped up by it. Replaced by dependabot--enabled-->supply_chain_security.",
+    "replacedBy": "dependabot--enabled-->supply_chain_security"
+  },
+  {
+    "id": "snyk--accelerated-->supply_chain_security",
+    "fromEvent": "snyk",
+    "toEvent": "supply_chain_security",
+    "relationship": "accelerated",
+    "confidence": 0.72,
+    "evidence": "Snyk's container scanning and license compliance checks address supply chain integrity beyond CVEs. Snyk positioned itself as the developer-security platform for the supply chain era.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — security"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Snyk is a commercial security scanner operating in the application security market, without primary-source evidence that it accelerated the 2020 supply chain security movement."
+  },
+  {
+    "id": "vault--accelerated-->kubernetes",
+    "fromEvent": "vault",
+    "toEvent": "kubernetes",
+    "relationship": "accelerated",
+    "confidence": 0.75,
+    "evidence": "Vault's Kubernetes auth method made secrets injection into pods the standard pattern. The Vault Agent Injector (sidecar) and Secrets Store CSI driver made Vault-managed secrets native to K8s workloads.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — security"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "targetFacet": "capability",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "non-causal-complementarity",
+    "reason": "Vault's Kubernetes authentication method integrates Vault with Kubernetes pods, which is optional tool complementarity rather than Vault accelerating Kubernetes capabilities."
+  },
+  {
+    "id": "zero_trust--accelerated-->okta",
+    "fromEvent": "zero_trust",
+    "toEvent": "okta",
+    "relationship": "accelerated",
+    "confidence": 0.82,
+    "evidence": "Zero Trust requires identity as the control plane — every access request verified regardless of network. Okta is the identity layer zero trust architectures are built on: no network perimeter, only verified identity.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — security"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "targetFacet": "adoption",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Okta's annual report says its product helps customers adopt Zero Trust. It does not credit Zero Trust with Okta's growth."
+  },
+  {
+    "id": "zero_trust--accelerated-->vault",
+    "fromEvent": "zero_trust",
+    "toEvent": "vault",
+    "relationship": "accelerated",
+    "confidence": 0.78,
+    "evidence": "Zero Trust extends to infrastructure secrets — no implicit trust for service-to-service calls. Vault's dynamic credentials and PKI are the secrets management layer in a zero-trust architecture.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — security"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "HashiCorp describes individual customers using Vault in a zero trust setting. Those examples do not show zero trust speeding up wider adoption of Vault."
+  },
+  {
+    "id": "zero_trust--accelerated-->cloudflare",
+    "fromEvent": "zero_trust",
+    "toEvent": "cloudflare",
+    "relationship": "accelerated",
+    "confidence": 0.78,
+    "evidence": "Cloudflare Zero Trust (ZTNA) is a commercial zero-trust product. Cloudflare's global network became the access proxy that enforces identity-aware access without a VPN.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — security"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"accelerated\" did not match the source, which describes a conceptual influence. Replaced by zero_trust--inspired-->cloudflare.",
+    "replacedBy": "zero_trust--inspired-->cloudflare"
+  },
+  {
+    "id": "aws--accelerated-->zero_trust",
+    "fromEvent": "aws",
+    "toEvent": "zero_trust",
+    "relationship": "accelerated",
+    "confidence": 0.68,
+    "evidence": "AWS's IAM model — fine-grained, role-based access with no implicit trust — embodies zero trust at the cloud layer. AWS's scale normalized the zero-trust thinking for infrastructure access.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — security"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"accelerated\" did not match the source, which describes a conceptual influence. Replaced by aws--inspired-->zero_trust.",
+    "replacedBy": "aws--inspired-->zero_trust"
+  },
+  {
+    "id": "owasp--enabled-->supply_chain_security",
+    "fromEvent": "owasp",
+    "toEvent": "supply_chain_security",
+    "relationship": "enabled",
+    "confidence": 0.72,
+    "evidence": "OWASP expanded its scope to include \"A06:2021 Vulnerable and Outdated Components\" — the supply chain attack surface. OWASP top 10 entry legitimized supply chain as a web security concern.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — security"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "wrong-target",
+    "reason": "The source is about CycloneDX, another OWASP project. The event here is the OWASP Top 10 list.",
+    "replacedBy": "supply_chain_security--inspired-->owasp"
+  },
+  {
+    "id": "letsencrypt--enabled-->webauthn",
+    "fromEvent": "letsencrypt",
+    "toEvent": "webauthn",
+    "relationship": "enabled",
+    "confidence": 0.78,
+    "evidence": "WebAuthn requires HTTPS. Let's Encrypt made HTTPS free and ubiquitous, removing the last barrier to deploying WebAuthn on any website. No free TLS → WebAuthn adoption would lag.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — security"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "wrong-target",
+    "reason": "The W3C WebAuthn specification requires a secure transport such as TLS/HTTPS (already linked via ssl_tls), not Let's Encrypt specifically."
+  },
+  {
+    "id": "iphone--enabled-->swift",
+    "fromEvent": "iphone",
+    "toEvent": "swift",
+    "relationship": "enabled",
+    "confidence": 0.88,
+    "evidence": "Swift replaced Objective-C for iOS development. No iPhone/iOS ecosystem → no need for a modern Apple programming language.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — mobile"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Swift's creator says it began as an attempt at a simpler language than C, C++ and Objective-C, and does not credit the iPhone."
+  },
+  {
+    "id": "app_store--accelerated-->google_play",
+    "fromEvent": "app_store",
+    "toEvent": "google_play",
+    "relationship": "accelerated",
+    "confidence": 0.82,
+    "evidence": "Google Play was launched to match Apple's App Store model. The commercial success of the App Store (10M downloads in first weekend) made Google accelerate Android Market's launch.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — mobile"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Reporters compared the two stores when Google announced Android Market in 2008. Neither the reports nor Google say that the App Store gave Google the idea."
+  },
+  {
+    "id": "kotlin--accelerated-->android",
+    "fromEvent": "kotlin",
+    "toEvent": "android",
+    "relationship": "accelerated",
+    "confidence": 0.84,
+    "evidence": "Android adopted a Kotlin-first approach and Android Studio fully supports Kotlin, making Kotlin a central part of the Android developer ecosystem after Android already existed. This is an ecosystem/adoption influence, not causation of the original Android platform.",
+    "sources": [
+      {
+        "type": "primary",
+        "reliability": 0.99,
+        "citation": "Android Developers — Android's Kotlin-first approach",
+        "url": "https://developer.android.com/kotlin/first"
+      },
+      {
+        "type": "primary",
+        "reliability": 0.99,
+        "citation": "Android Developers — Kotlin on Android FAQ",
+        "url": "https://developer.android.com/kotlin/faq"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "targetFacet": "ecosystem",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"accelerated\" did not match the source, which shows something built on the earlier work rather than sped up by it. Replaced by kotlin--enabled-->android.",
+    "replacedBy": "kotlin--enabled-->android"
+  },
+  {
+    "id": "reactjs--inspired-->swiftui",
+    "fromEvent": "reactjs",
+    "toEvent": "swiftui",
+    "relationship": "inspired",
+    "confidence": 0.78,
+    "evidence": "SwiftUI's declarative, component-based model directly mirrors React's. Apple studied React's success and built SwiftUI with the same \"UI as a function of state\" philosophy.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — mobile"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Apple's SwiftUI launch announcement, Swift 5.1 release notes, and the Swift Evolution result builders proposal do not attribute SwiftUI's design to React."
+  },
+  {
+    "id": "golang--inspired-->flutter",
+    "fromEvent": "golang",
+    "toEvent": "flutter",
+    "relationship": "inspired",
+    "confidence": 0.45,
+    "evidence": "Google created both Go and Dart (Flutter's language) as alternatives to incumbent languages for different domains. Go for server infrastructure; Dart for client UI. Both reflect Google's philosophy of purpose-built languages over incumbent compromise.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — mobile"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "non-causal-complementarity",
+    "reason": "Flutter's FAQ explains why its team chose the Dart language and does not mention Go. The two only share a parent company, Google."
+  },
+  {
+    "id": "webassembly--enabled-->tauri",
+    "fromEvent": "webassembly",
+    "toEvent": "tauri",
+    "relationship": "enabled",
+    "confidence": 0.65,
+    "evidence": "Tauri's next-gen architecture (Tauri v2) integrates WASM for cross-platform plugins. WASM enables Tauri plugins to run safely in a sandboxed environment across Windows, macOS, and Linux.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — mobile"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "non-causal-complementarity",
+    "reason": "Rust frameworks that compile to WebAssembly are one optional way to write the interface of a Tauri app. Tauri does not need WebAssembly."
+  },
+  {
+    "id": "firebase--accelerated-->react_native",
+    "fromEvent": "firebase",
+    "toEvent": "react_native",
+    "relationship": "accelerated",
+    "confidence": 0.78,
+    "evidence": "Firebase + React Native became the default \"build an MVP mobile app\" stack. Firebase handles auth, data, and push notifications without a custom backend; React Native handles the UI.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — mobile"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "non-causal-complementarity",
+    "reason": "Firebase and React Native are complementary mobile backend and UI tools with integration libraries, without primary-source evidence that Firebase accelerated React Native."
+  },
+  {
+    "id": "firebase--accelerated-->expo",
+    "fromEvent": "firebase",
+    "toEvent": "expo",
+    "relationship": "accelerated",
+    "confidence": 0.72,
+    "evidence": "Expo + Firebase is a common combination — Expo for the cross-platform build/distribution, Firebase for the backend. Both reduce mobile app development to primarily frontend work.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — mobile"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "non-causal-complementarity",
+    "reason": "Expo's documentation describes how to integrate Firebase as an optional backend service, reflecting tool complementarity rather than Firebase accelerating Expo."
+  },
+  {
+    "id": "aws--accelerated-->firebase",
+    "fromEvent": "aws",
+    "toEvent": "firebase",
+    "relationship": "accelerated",
+    "confidence": 0.68,
+    "evidence": "AWS Amplify (2017) was Amazon's direct response to Firebase — same BaaS concept for mobile, but on AWS infrastructure. Firebase's success with mobile developers prompted AWS to enter the BaaS market.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — mobile"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "direction-mismatch",
+    "reason": "The evidence cites AWS Amplify (2017) as a response to Firebase (2014), reversing causality and offering no evidence that AWS accelerated Firebase."
+  },
+  {
+    "id": "xcode--accelerated-->swift",
+    "fromEvent": "xcode",
+    "toEvent": "swift",
+    "relationship": "accelerated",
+    "confidence": 0.82,
+    "evidence": "Xcode gained Swift support on day one (2014 WWDC). Xcode's Playgrounds feature made Swift's interactive REPL a learning tool. Xcode's tight integration with Swift drove adoption.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — mobile"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"accelerated\" did not match the source, which shows something built on the earlier work rather than sped up by it. Replaced by xcode--enabled-->swift.",
+    "replacedBy": "xcode--enabled-->swift"
+  },
+  {
+    "id": "xcode--accelerated-->swiftui",
+    "fromEvent": "xcode",
+    "toEvent": "swiftui",
+    "relationship": "accelerated",
+    "confidence": 0.85,
+    "evidence": "Xcode's SwiftUI canvas (live preview of UI components as you type) was a key selling feature of SwiftUI. Without Xcode's preview infrastructure, SwiftUI's DX advantage disappears.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — mobile"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"accelerated\" did not match the source, which shows something built on the earlier work rather than sped up by it. Replaced by xcode--enabled-->swiftui.",
+    "replacedBy": "xcode--enabled-->swiftui"
+  },
+  {
+    "id": "android_studio--accelerated-->kotlin",
+    "fromEvent": "android_studio",
+    "toEvent": "kotlin",
+    "relationship": "accelerated",
+    "confidence": 0.82,
+    "evidence": "Android Studio added first-class Kotlin support (autocomplete, refactoring, inspection) in 2017, the same year Google announced Kotlin as preferred. IDE support was crucial to adoption.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — mobile"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"accelerated\" did not match the source, which shows something built on the earlier work rather than sped up by it. Replaced by android_studio--enabled-->kotlin.",
+    "replacedBy": "android_studio--enabled-->kotlin"
+  },
+  {
+    "id": "android_studio--accelerated-->jetpack_compose",
+    "fromEvent": "android_studio",
+    "toEvent": "jetpack_compose",
+    "relationship": "accelerated",
+    "confidence": 0.82,
+    "evidence": "Compose previews in Android Studio (live rendering of @Composable functions) are the key DX feature of Compose. Without Android Studio's preview, Compose adoption would be slower.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — mobile"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"accelerated\" did not match the source, which shows something built on the earlier work rather than sped up by it. Replaced by android_studio--enabled-->jetpack_compose.",
+    "replacedBy": "android_studio--enabled-->jetpack_compose"
+  },
+  {
+    "id": "github_actions--accelerated-->fastlane",
+    "fromEvent": "github_actions",
+    "toEvent": "fastlane",
+    "relationship": "accelerated",
+    "confidence": 0.78,
+    "evidence": "GitHub Actions + Fastlane is the standard mobile CI/CD pipeline. Actions triggers builds; Fastlane handles code signing, building, and distributing to TestFlight/Play Store.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — mobile"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "targetFacet": "capability",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "non-causal-complementarity",
+    "reason": "Fastlane lists GitHub Actions as one of twelve supported CI runners alongside Jenkins and CircleCI, reflecting tool complementarity rather than GitHub Actions accelerating Fastlane's capabilities."
+  },
+  {
+    "id": "pwa--enabled-->expo",
+    "fromEvent": "pwa",
+    "toEvent": "expo",
+    "relationship": "enabled",
+    "confidence": 0.65,
+    "evidence": "Expo supports PWA output — the same Expo project can compile to iOS, Android, and a PWA. PWA's service worker support on mobile browsers reduces the gap between Expo web and native.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — mobile"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Progressive Web App output is an optional web guide in Expo rather than a prerequisite that enabled Expo's cross-platform app framework."
+  },
+  {
+    "id": "react_native--enabled-->pwa",
+    "fromEvent": "react_native",
+    "toEvent": "pwa",
+    "relationship": "enabled",
+    "confidence": 0.65,
+    "evidence": "React Native Web (same component code targeting DOM) and PWA together enable \"universal apps\" — one React codebase targeting iOS, Android, and progressive web simultaneously.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — mobile"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "non-causal-complementarity",
+    "reason": "React Native for Web is a separate library. A site that uses it can also be a progressive web app, but the source does not show React Native enabling such apps."
+  },
+  {
+    "id": "iphone--accelerated-->pwa",
+    "fromEvent": "iphone",
+    "toEvent": "pwa",
+    "relationship": "accelerated",
+    "confidence": 0.6,
+    "evidence": "Apple's reluctance to support PWA features (push notifications, home screen install) — and eventual capitulation (iOS 16.4+) — was driven by iPhone's dominant market position creating PWA adoption pressure.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.9,
+        "citation": "Causari curated baseline — mobile"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"accelerated\" did not match the source, which shows something built on the earlier work rather than sped up by it. Replaced by iphone--enabled-->pwa.",
+    "replacedBy": "iphone--enabled-->pwa"
+  },
+  {
+    "id": "timesharing--enabled-->unix",
+    "fromEvent": "timesharing",
+    "toEvent": "unix",
+    "relationship": "enabled",
+    "confidence": 0.85,
+    "evidence": "Unix grew directly out of MIT/Bell Labs time-sharing work — Thompson and Ritchie built it as a leaner answer to the Multics time-sharing project.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.85,
+        "citation": "Causari curated baseline — cross-domain depth"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"enabled\" did not match the source, which describes a conceptual influence. Replaced by timesharing--inspired-->unix.",
+    "replacedBy": "timesharing--inspired-->unix"
+  },
+  {
+    "id": "mcculloch_pitts--enabled-->perceptron",
+    "fromEvent": "mcculloch_pitts",
+    "toEvent": "perceptron",
+    "relationship": "enabled",
+    "confidence": 0.92,
+    "evidence": "Historical accounts of neural networks describe Rosenblatt's perceptron as based on the simplified single-neuron model introduced by McCulloch and Pitts, with Rosenblatt adding a trainable pattern-recognition learning rule.",
+    "evidence_vi": "Theo các tài liệu về lịch sử mạng nơ-ron, Rosenblatt phát triển perceptron từ mô hình nơ-ron đơn giản của McCulloch và Pitts, rồi thêm quy tắc giúp nó học cách nhận dạng mẫu.",
+    "sources": [
+      {
+        "type": "academic",
+        "reliability": 0.99,
+        "citation": "Terrence J. Sejnowski, 'The unreasonable effectiveness of deep learning in artificial intelligence', PNAS 2020.",
+        "url": "https://doi.org/10.1073/pnas.1907373117"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"enabled\" did not match the source, which describes a conceptual influence. Replaced by mcculloch_pitts--inspired-->perceptron.",
+    "replacedBy": "mcculloch_pitts--inspired-->perceptron"
+  },
+  {
+    "id": "babbage_engine--inspired-->von_neumann_arch",
+    "fromEvent": "babbage_engine",
+    "toEvent": "von_neumann_arch",
+    "relationship": "inspired",
+    "confidence": 0.4,
+    "evidence": "Babbage's Analytical Engine prefigured the stored-program design — a store, a mill (ALU), and sequential control — but this is a retrospective architectural parallel: von Neumann's 1945 EDVAC draft is not documented as derived from Babbage, whose work was little-studied until the 1960s.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.85,
+        "citation": "Causari curated baseline — cross-domain depth"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "non-causal-complementarity",
+    "reason": "Museum pages only note that Babbage's design resembles modern computers. A colleague recalled that von Neumann gave credit for the basic idea to Alan Turing."
+  },
+  {
+    "id": "moores_law--enabled-->deep_blue",
+    "fromEvent": "moores_law",
+    "toEvent": "deep_blue",
+    "relationship": "enabled",
+    "confidence": 0.55,
+    "evidence": "Deep Blue's exhaustive alpha-beta search ran on ~480 custom chess VLSI chips, exploiting the era's transistor density (the trend Moore's Law tracks) more than Moore's Law as a direct cause.",
+    "sources": [
+      {
+        "type": "demo-seed",
+        "reliability": 0.85,
+        "citation": "Causari curated baseline — cross-domain depth"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "IBM's pages on Deep Blue do not mention Moore's Law. They credit its power to hundreds of chips designed specially for chess."
+  },
+  {
+    "id": "dartmouth_conf--inspired-->deep_blue",
+    "fromEvent": "dartmouth_conf",
+    "toEvent": "deep_blue",
+    "relationship": "inspired",
+    "confidence": 0.55,
+    "evidence": "Deep Blue is the high-water mark of the symbolic / search-based AI tradition the Dartmouth founders set in motion (Shannon's 1950 chess paper, Samuel's checkers). The lineage is conceptual and indirect — Deep Blue's direct ancestry runs through CMU's ChipTest/Deep Thought, four decades and many programs after Dartmouth.",
+    "sources": [
+      {
+        "type": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Deep_Blue_(chess_computer)",
+        "reliability": 0.75
+      }
+    ],
+    "contributedBy": "expert",
+    "validated": false,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "The Deep Blue team traces its work to ChipTest and Deep Thought without crediting the Dartmouth workshop as an inspiration."
+  },
+  {
+    "id": "cuda--enabled-->alphago",
+    "fromEvent": "cuda",
+    "toEvent": "alphago",
+    "relationship": "enabled",
+    "confidence": 0.62,
+    "evidence": "AlphaGo's policy and value networks were deep CNNs trained on parallel GPU hardware (the AlphaGo Lee distributed system used ~176 GPUs alongside TPUs for play). GPGPU training compute — of which CUDA is the dominant API — was a precondition for learning Go evaluation; the attribution is to GPU compute broadly, not CUDA exclusively.",
+    "sources": [
+      {
+        "type": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/AlphaGo",
+        "reliability": 0.75
+      }
+    ],
+    "contributedBy": "expert",
+    "validated": false,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "The AlphaGo paper says its networks were trained on GPUs with the DistBelief system and does not mention CUDA."
+  },
+  {
+    "id": "integrated_circuit--accelerated-->transformer",
+    "fromEvent": "integrated_circuit",
+    "toEvent": "transformer",
+    "relationship": "accelerated",
+    "confidence": 0.6,
+    "evidence": "Modern Transformer training runs on GPUs/TPUs — billions of integrated-circuit transistors. The IC miniaturization curve (via Moore's Law) supplied the FLOPs the 2017 architecture needs; attribution is to the broad hardware substrate, not a direct technical lineage — hence accelerated rather than a tight precondition.",
+    "sources": [
+      {
+        "type": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Integrated_circuit",
+        "reliability": 0.75
+      }
+    ],
+    "contributedBy": "expert",
+    "validated": false,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Sources show Transformer models running on particular chips. None traces the architecture back to the integrated circuit."
+  },
+  {
+    "id": "von_neumann_arch--enabled-->unix",
+    "fromEvent": "von_neumann_arch",
+    "toEvent": "unix",
+    "relationship": "enabled",
+    "confidence": 0.7,
+    "evidence": "Unix is a stored-program operating system: it loads programs and their data into the same addressable memory of a von Neumann machine (the PDP-7/PDP-11). The stored-program model is the architectural precondition for an OS that schedules arbitrary user programs.",
+    "sources": [
+      {
+        "type": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Von_Neumann_architecture",
+        "reliability": 0.75
+      }
+    ],
+    "contributedBy": "expert",
+    "validated": false,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "The Unix papers describe memory layouts on particular PDP machines without establishing a shared instruction and data memory as a requirement for Unix."
+  },
+  {
+    "id": "timesharing--inspired-->aws",
+    "fromEvent": "timesharing",
+    "toEvent": "aws",
+    "relationship": "inspired",
+    "confidence": 0.55,
+    "evidence": "Cloud IaaS is multi-tenant time-sharing at datacenter scale — many isolated customers billed for slices of shared physical machines. CTSS/Multics established the multi-user-on-shared-hardware model AWS industrialized; the link is conceptual lineage across 45 years, not direct descent.",
+    "sources": [
+      {
+        "type": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Time-sharing",
+        "reliability": 0.75
+      }
+    ],
+    "contributedBy": "expert",
+    "validated": false,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Amazon attributes the launch of AWS to its own infrastructure challenges and gives no indication that early time-sharing projects inspired it."
+  },
+  {
+    "id": "gnu_project--accelerated-->git",
+    "fromEvent": "gnu_project",
+    "toEvent": "git",
+    "relationship": "accelerated",
+    "confidence": 0.6,
+    "evidence": "Git was written as free software under GPLv2 and developed against the GNU userland (bash, coreutils, diff). The GNU/FSF free-software framework Torvalds released Git into helped it spread without licensing friction — the contrast with proprietary BitKeeper that triggered Git's creation. The GNU toolchain was background context, so accelerated rather than a hard precondition.",
+    "sources": [
+      {
+        "type": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Git",
+        "reliability": 0.75
+      }
+    ],
+    "contributedBy": "expert",
+    "validated": false,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"accelerated\" did not match the source, which shows something built on the earlier work rather than sped up by it. Replaced by gnu_project--enabled-->git.",
+    "replacedBy": "gnu_project--enabled-->git"
+  },
+  {
+    "id": "ethernet--accelerated-->web",
+    "fromEvent": "ethernet",
+    "toEvent": "web",
+    "relationship": "accelerated",
+    "confidence": 0.55,
+    "evidence": "Ethernet became the dominant local-area link layer connecting end hosts to internet routers and servers; the web rides on that physical connectivity. The web could have run over other link layers, so this is an enabling-substrate acceleration, not a direct cause of hypertext.",
+    "sources": [
+      {
+        "type": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ethernet",
+        "reliability": 0.75
+      }
+    ],
+    "contributedBy": "expert",
+    "validated": false,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "CERN used Ethernet on its network, but the Web proposals and server documentation do not credit it with speeding the spread of the Web."
+  },
+  {
+    "id": "boolean_algebra--inspired-->relational_db",
+    "fromEvent": "boolean_algebra",
+    "toEvent": "relational_db",
+    "relationship": "inspired",
+    "confidence": 0.5,
+    "evidence": "Codd's relational model is grounded in first-order predicate logic and set theory; relational algebra and the closed-world query semantics descend from the formal-logic tradition Boole began. The influence is foundational and conceptual, not a direct technical step.",
+    "sources": [
+      {
+        "type": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Relational_model",
+        "reliability": 0.75
+      }
+    ],
+    "contributedBy": "expert",
+    "validated": false,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Codd discusses relations and predicate calculus without attributing the relational model to Boolean algebra."
+  },
+  {
+    "id": "relational_db--accelerated-->oauth",
+    "fromEvent": "relational_db",
+    "toEvent": "oauth",
+    "relationship": "accelerated",
+    "confidence": 0.5,
+    "evidence": "OAuth authorization servers persist clients, scopes, grants, and tokens in some queryable store; relational databases were the default backing store when OAuth servers were built, which made stateful token issuance practical. OAuth is storage-agnostic (Redis or any KV store works), so this is an acceleration context, not a precondition.",
+    "sources": [
+      {
+        "type": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/OAuth",
+        "reliability": 0.75
+      }
+    ],
+    "contributedBy": "expert",
+    "validated": false,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "non-causal-complementarity",
+    "reason": "OAuth defines authorization flows, and implementations can store client records in memory or in a database."
+  },
+  {
+    "id": "git--caused-->gitlab",
+    "fromEvent": "git",
+    "toEvent": "gitlab",
+    "relationship": "caused",
+    "confidence": 0.92,
+    "evidence": "GitLab is a web-based Git repository manager and DevOps platform; its entire product — repos, merge requests, CI/CD — is built on Git's distributed version-control model. Without Git there is no GitLab. (Existing edges into gitlab come from Jenkins/GitHub; this adds the foundational Git dependency.)",
+    "sources": [
+      {
+        "type": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/GitLab",
+        "reliability": 0.75
+      }
+    ],
+    "contributedBy": "expert",
+    "validated": false,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"caused\" overstated the link: the source shows an enabling dependency, not a direct cause. Replaced by git--enabled-->gitlab.",
+    "replacedBy": "git--enabled-->gitlab"
+  },
+  {
+    "id": "git--accelerated-->npm",
+    "fromEvent": "git",
+    "toEvent": "npm",
+    "relationship": "accelerated",
+    "confidence": 0.5,
+    "evidence": "Git-based source hosting (notably GitHub) shaped npm's publish-and-install culture: npm supports installing packages directly from Git repositories, and the ecosystem's open-source distribution grew on Git hosting. npm's core resolution is registry/URL-based, so this is an acceleration context, not a hard precondition.",
+    "sources": [
+      {
+        "type": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Npm",
+        "reliability": 0.75
+      }
+    ],
+    "contributedBy": "expert",
+    "validated": false,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"accelerated\" did not match the source, which shows something built on the earlier work rather than sped up by it. Replaced by git--enabled-->npm.",
+    "replacedBy": "git--enabled-->npm"
+  },
+  {
+    "id": "imagenet--inspired-->transformer",
+    "fromEvent": "imagenet",
+    "toEvent": "transformer",
+    "relationship": "inspired",
+    "confidence": 0.5,
+    "evidence": "ImageNet/AlexNet established the 'large labeled data + deep nets + GPUs beats hand-engineered features' paradigm that the Transformer extended to sequence data; the methodological precedent (deep learning at scale works) shaped the research program. Conceptual influence, not technical dependency.",
+    "sources": [
+      {
+        "type": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/ImageNet",
+        "reliability": 0.75
+      }
+    ],
+    "contributedBy": "expert",
+    "validated": false,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "The 2017 Transformer paper does not credit ImageNet as an inspiration. ImageNet later became one of several training sets for image versions of the model."
+  },
+  {
+    "id": "docker--accelerated-->github_actions",
+    "fromEvent": "docker",
+    "toEvent": "github_actions",
+    "relationship": "accelerated",
+    "confidence": 0.6,
+    "evidence": "GitHub Actions can run jobs in Docker containers and Actions are commonly packaged as Docker images, which enriched how Actions isolates and distributes build steps. Actions also supports non-container VM runners, so Docker accelerated the containerized-runner model rather than being a hard precondition.",
+    "sources": [
+      {
+        "type": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/GitHub_Actions",
+        "reliability": 0.75
+      }
+    ],
+    "contributedBy": "expert",
+    "validated": false,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"accelerated\" did not match the source, which shows something built on the earlier work rather than sped up by it. Replaced by docker--enabled-->github_actions.",
+    "replacedBy": "docker--enabled-->github_actions"
+  },
+  {
+    "id": "docker--accelerated-->argocd",
+    "fromEvent": "docker",
+    "toEvent": "argocd",
+    "relationship": "accelerated",
+    "confidence": 0.55,
+    "evidence": "Argo CD's GitOps loop reconciles Kubernetes manifests and deploys container images from Git; Docker-format (OCI) images are the dominant artifact it ships. Argo CD's core concept is manifest-driven, and any OCI image format works, so Docker's ubiquity accelerated its deployment patterns rather than being a strict precondition.",
+    "sources": [
+      {
+        "type": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Argo_CD",
+        "reliability": 0.75
+      }
+    ],
+    "contributedBy": "expert",
+    "validated": false,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "non-causal-complementarity",
+    "reason": "Argo CD shows Docker in a sample build pipeline and its image updater supports several registries, without attributing adoption to Docker."
+  },
+  {
+    "id": "kubernetes--accelerated-->github_actions",
+    "fromEvent": "kubernetes",
+    "toEvent": "github_actions",
+    "relationship": "accelerated",
+    "confidence": 0.55,
+    "evidence": "The need to build, test, and roll out containerized workloads to Kubernetes is a primary use case that drove CI/CD platform adoption; Actions ships first-class Kubernetes deploy tooling. Kubernetes operations are a major demand driver, not a cause of the product.",
+    "sources": [
+      {
+        "type": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/GitHub_Actions",
+        "reliability": 0.75
+      }
+    ],
+    "contributedBy": "expert",
+    "validated": false,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "non-causal-complementarity",
+    "reason": "GitHub's Actions Runner Controller is an optional way to run self-hosted runners on Kubernetes. GitHub Actions does not depend on it."
+  },
+  {
+    "id": "clickhouse--accelerated-->grafana",
+    "fromEvent": "clickhouse",
+    "toEvent": "grafana",
+    "relationship": "accelerated",
+    "confidence": 0.55,
+    "evidence": "ClickHouse (open-sourced 2016) is a fast columnar OLAP store whose sub-second queries made it a popular observability/analytics backend behind Grafana dashboards — there is an official ClickHouse Grafana datasource plugin. ClickHouse's speed accelerated its adoption as a Grafana data source; it did not cause Grafana.",
+    "sources": [
+      {
+        "type": "wikipedia",
+        "url": "https://grafana.com/grafana/plugins/grafana-clickhouse-datasource/",
+        "reliability": 0.9,
+        "citation": "Grafana Labs — official ClickHouse datasource plugin: query and visualise ClickHouse data (logs, metrics, traces, time series) in Grafana dashboards."
+      }
+    ],
+    "contributedBy": "ai-generated",
+    "validated": false,
+    "scope": "world",
+    "targetFacet": "adoption",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"accelerated\" did not match the source, which shows something built on the earlier work rather than sped up by it. Replaced by clickhouse--enabled-->grafana.",
+    "replacedBy": "clickhouse--enabled-->grafana"
+  },
+  {
+    "id": "tensorflow--enabled-->wandb",
+    "fromEvent": "tensorflow",
+    "toEvent": "wandb",
+    "relationship": "enabled",
+    "confidence": 0.7,
+    "evidence": "Weights & Biases exists to track the runs of deep-learning frameworks; TensorFlow (2015), alongside PyTorch, is a first-class integration whose training loops emit the metrics W&B logs. The frameworks are the precondition for the tracking layer.",
+    "sources": [
+      {
+        "type": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lukas_Biewald",
+        "reliability": 0.9,
+        "citation": "Lukas Biewald — co-founded Weights & Biases (2017), a platform for tracking ML experiments and model management across ML frameworks."
+      }
+    ],
+    "contributedBy": "ai-generated",
+    "validated": false,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"enabled\" did not match the source, which describes a conceptual influence. Replaced by tensorflow--inspired-->wandb.",
+    "replacedBy": "tensorflow--inspired-->wandb"
+  },
+  {
+    "id": "presto--inspired-->snowflake",
+    "fromEvent": "presto",
+    "toEvent": "snowflake",
+    "relationship": "inspired",
+    "confidence": 0.45,
+    "evidence": "Presto (Facebook, 2012–2013) proved the value of decoupling a fast SQL query engine from the storage layer over big-data warehouses; the separation-of-compute-and-storage idea it popularised informs cloud warehouses like Snowflake. Conceptual influence, conservative.",
+    "sources": [
+      {
+        "type": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Presto_(SQL_query_engine)",
+        "reliability": 0.9,
+        "citation": "Presto (SQL query engine) — distributed interactive SQL decoupled from storage, running over Hadoop/HDFS warehouses; open-sourced 2013."
+      }
+    ],
+    "contributedBy": "ai-generated",
+    "validated": false,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Snowflake's paper says its support for semi-structured data is inspired by many of the big-data engines it lists, Presto among them. It does not single Presto out."
+  },
+  {
+    "id": "jupyter--accelerated-->scikit_learn",
+    "fromEvent": "jupyter",
+    "toEvent": "scikit_learn",
+    "relationship": "accelerated",
+    "confidence": 0.55,
+    "evidence": "The Jupyter notebook became the default interface for exploratory data science and ML, making interactive use of libraries like scikit-learn the everyday workflow and speeding their adoption. Adoption accelerant, not cause.",
+    "sources": [
+      {
+        "type": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Project_Jupyter",
+        "reliability": 0.9,
+        "citation": "Project Jupyter — became the standard browser-based notebook for data science / ML; Nature named it one of ten codes that transformed science."
+      }
+    ],
+    "contributedBy": "ai-generated",
+    "validated": false,
+    "scope": "world",
+    "targetFacet": "adoption",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"accelerated\" did not match the source, which shows something built on the earlier work rather than sped up by it. Replaced by jupyter--enabled-->scikit_learn.",
+    "replacedBy": "jupyter--enabled-->scikit_learn"
+  },
+  {
+    "id": "yarn_pkg--accelerated-->npm",
+    "fromEvent": "yarn_pkg",
+    "toEvent": "npm",
+    "relationship": "accelerated",
+    "confidence": 0.6,
+    "evidence": "Yarn's deterministic lockfile and parallel installs pressured npm to respond — npm shipped package-lock.json and a much faster client soon after. Competitive forcing function on npm's roadmap.",
+    "sources": [
+      {
+        "type": "wikipedia",
+        "url": "https://engineering.fb.com/2016/10/11/web/yarn-a-new-package-manager-for-javascript/",
+        "reliability": 0.9,
+        "citation": "Yarn: A new package manager for JavaScript (Engineering at Meta, 2016) — yarn.lock deterministic, reproducible installs and order-of-magnitude speedups; npm later adopted lockfiles."
+      }
+    ],
+    "contributedBy": "ai-generated",
+    "validated": false,
+    "scope": "world",
+    "targetFacet": "evolution",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"accelerated\" did not match the source, which describes a conceptual influence. Replaced by yarn_pkg--inspired-->npm.",
+    "replacedBy": "yarn_pkg--inspired-->npm"
+  },
+  {
+    "id": "hackerone--accelerated-->supply_chain_security",
+    "fromEvent": "hackerone",
+    "toEvent": "supply_chain_security",
+    "relationship": "accelerated",
+    "confidence": 0.55,
+    "evidence": "HackerOne's managed bug-bounty / disclosure platform scaled vulnerability reporting across vendors and their dependencies, accelerating maturity of the broader software-supply-chain security effort by routing more found-and-fixed flaws into it. Adoption accelerant, not a precondition.",
+    "sources": [
+      {
+        "type": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/HackerOne",
+        "reliability": 0.9,
+        "citation": "HackerOne — platform for crowdsourced security researchers / coordinated vulnerability disclosure across organisations and their software."
+      }
+    ],
+    "contributedBy": "ai-generated",
+    "validated": false,
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"accelerated\" did not match the source, which shows something built on the earlier work rather than sped up by it. Replaced by hackerone--enabled-->supply_chain_security.",
+    "replacedBy": "hackerone--enabled-->supply_chain_security"
+  },
+  {
+    "id": "us-ai-cryptography-disclosure-response-2026--caused-->big-tech-joint-pqc-transition-2026",
+    "fromEvent": "us-ai-cryptography-disclosure-response-2026",
+    "toEvent": "big-tech-joint-pqc-transition-2026",
+    "relationship": "caused",
+    "confidence": 0.92,
+    "evidence": "The nine-company statement explicitly endorses the US government's guidance and calls for accelerated implementation. This establishes the response relationship, not the origin of undisclosed discoveries.",
+    "sources": [
+      {
+        "type": "official",
+        "citation": "ONCD / NSA / CISA — Joint statement on recent advances in cryptographic and cybersecurity capabilities",
+        "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/",
+        "reliability": 0.98
+      },
+      {
+        "type": "official",
+        "citation": "Anthropic (joint signatories) — Joint statement on transition to post-quantum cryptography",
+        "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+        "reliability": 0.98
+      }
+    ],
+    "scope": "world",
+    "rejectedAt": "2026-12-27",
+    "rejectedFrom": "data/links.json",
+    "rejectionType": "relationship-overstatement",
+    "reason": "Legacy \"caused\" overstated the link: the source shows an enabling dependency, not a direct cause. Replaced by us-ai-cryptography-disclosure-response-2026--enabled-->big-tech-joint-pqc-transition-2026.",
+    "replacedBy": "us-ai-cryptography-disclosure-response-2026--enabled-->big-tech-joint-pqc-transition-2026"
   }
 ]

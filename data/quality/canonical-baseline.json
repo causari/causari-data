@@ -2,10 +2,10 @@
   "version": 2,
   "generatedAt": "2026-12-27",
   "debtCeilings": {
-    "demoSeedCanonicalLinks": 269,
-    "highConfidenceDemoSeedLinks": 107,
+    "demoSeedCanonicalLinks": 11,
+    "highConfidenceDemoSeedLinks": 7,
     "retroEventLinks": 0,
-    "highConfidenceDemoLifecycleLinks": 6
+    "highConfidenceDemoLifecycleLinks": 0
   },
   "legacyForecastIds": [
     "forecast_agi",

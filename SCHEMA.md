@@ -114,12 +114,12 @@ Example:
 {
   "fromEvent": "kotlin",
   "toEvent": "android",
-  "relationship": "accelerated",
+  "relationship": "enabled",
   "targetFacet": "ecosystem"
 }
 ```
 
-This means Kotlin accelerated the Android developer ecosystem after Android already existed. It does **not** mean Kotlin caused the 2008 Android event.
+This means Kotlin enabled part of the Android developer ecosystem after Android already existed. It does **not** mean Kotlin caused the 2008 Android event.
 
 Rules:
 

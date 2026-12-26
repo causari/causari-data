@@ -71,9 +71,9 @@
     "pattern": "Abstraction Layer Migration",
     "description": "Computing advances by adding abstraction layers that hide complexity. Assembly → C → Python → LLM prompts. Each layer sacrifices some control for dramatically wider accessibility. The new layer never fully replaces the old — it sits on top, and experts still drop down when needed.",
     "instances": [
-      "fortran--enabled-->c_language",
+      "fortran--inspired-->c_language",
       "c_language--enabled-->python",
-      "c_language--enabled-->java",
+      "c_language--inspired-->java",
       "javascript--enabled-->typescript",
       "docker--enabled-->kubernetes",
       "transformer--enabled-->ai"
@@ -91,9 +91,9 @@
     "instances": [
       "tcp_ip_standard--enabled-->web",
       "relational_db--enabled-->postgresql",
-      "relational_db--enabled-->nosql_movement",
+      "relational_db--inspired-->nosql_movement",
       "docker--enabled-->kubernetes",
-      "rest_api--enabled-->graphql"
+      "rest_api--inspired-->graphql"
     ],
     "predictiveValue": 0.78,
     "domains": [
