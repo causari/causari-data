@@ -44,7 +44,7 @@
   {
     "id": "us-ai-cryptography-disclosure-response-2026",
     "title": "US agencies respond to AI cryptography discoveries",
-    "title_vi": "Mỹ cảnh báo về khám phá mật mã của AI",
+    "title_vi": "Các cơ quan Mỹ phản hồi về khám phá mật mã của AI",
     "description": "ONCD, NSA and CISA reported disclosures from US frontier AI companies affecting some cryptography in use. Their public assessment was that recent advances did not pose an immediate widespread threat; the affected algorithms and practical attack capabilities were not specified. They urged accelerated infrastructure upgrades.",
     "description_vi": "ONCD, NSA và CISA thông báo đã nhận các khám phá từ công ty AI ảnh hưởng đến một số hệ thống mật mã. Theo đánh giá công khai của họ, chưa có đe dọa tức thời trên diện rộng; thuật toán cụ thể và khả năng tấn công thực tế chưa được nêu. Các cơ quan kêu gọi đẩy nhanh nâng cấp hạ tầng.",
     "yearNum": 2026,
@@ -84,10 +84,10 @@
   },
   {
     "id": "big-tech-joint-pqc-transition-2026",
-    "title": "Eight tech companies urge accelerated PQC migration",
-    "title_vi": "Tám tập đoàn công nghệ thúc đẩy chuyển đổi PQC",
-    "description": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle endorsed US guidance to accelerate adoption of NIST PQC standards. The coordinated statement marks a major security-policy response to advancing AI and quantum threats, not confirmation of a practical RSA break. Published December 2 US date; widely reported December 3.",
-    "description_vi": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI và Oracle ủng hộ hướng dẫn Mỹ đẩy nhanh áp dụng chuẩn PQC của NIST. Đây là mốc phối hợp an ninh trước rủi ro AI và lượng tử, không phải xác nhận RSA đã bị phá. Công bố ngày 2/12 theo ngày tại Mỹ, đưa tin rộng rãi ngày 3/12.",
+    "title": "Nine tech companies urge accelerated PQC migration",
+    "title_vi": "Chín tập đoàn công nghệ thúc đẩy chuyển đổi PQC",
+    "description": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI and Oracle endorsed US guidance to accelerate adoption of NIST PQC standards. The coordinated statement marks a major security-policy response to advancing AI and quantum threats, not confirmation of a practical RSA break. Published December 2 US date; widely reported December 3.",
+    "description_vi": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI và Oracle ủng hộ hướng dẫn Mỹ đẩy nhanh áp dụng chuẩn PQC của NIST. Đây là mốc phối hợp an ninh trước rủi ro AI và lượng tử, không phải xác nhận RSA đã bị phá. Công bố ngày 2/12 theo ngày tại Mỹ, đưa tin rộng rãi ngày 3/12.",
     "yearNum": 2026,
     "yearLabel": "2026-12-02",
     "date": "2026-12-02",
@@ -114,6 +114,7 @@
       "Apple",
       "Cloudflare",
       "Google",
+      "Meta",
       "Microsoft",
       "OpenAI",
       "Oracle"
