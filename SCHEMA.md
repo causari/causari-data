@@ -34,6 +34,7 @@ Version: 1.0
 | `relationship` | CausalRelationship | yes | See relationship types below |
 | `confidence` | number | yes | 0-1, curator-estimated strength of causal claim |
 | `evidence` | string | yes | 1-2 sentences explaining WHY this link exists |
+| `evidence_vi` | string | no | Vietnamese version of `evidence`, stating the same facts. When you edit one, edit the other. The causari.ai map shows it to people using Vietnamese. |
 | `targetFacet` | enum | no | Defaults to `event`. Use `adoption`, `capability`, `ecosystem`, or `evolution` when a later event affects the continuing lifecycle of an earlier entity rather than its original creation milestone. |
 
 ## Insight

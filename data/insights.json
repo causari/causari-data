@@ -23,7 +23,7 @@
     "pattern": "Substrate Substitution",
     "description": "A capability historically running on substrate A migrates to substrate B once B becomes cheaper or more flexible. Mechanical → electrical (1900s); analog → digital (1970s); silicon → quantum (forecast). The migration creates discontinuities in adjacent industries.",
     "instances": [
-      "turing_m--enabled-->transformer",
+      "transistor--enabled-->integrated_circuit",
       "forecast_quantum--enabled-->forecast_quantum_net"
     ],
     "predictiveValue": 0.78,
@@ -56,8 +56,7 @@
     "pattern": "Information as Physical Substrate",
     "description": "Across the 20th century, information progressively moves from \"abstract\" to \"physical\": Shannon's information theory, DNA as code, Landauer's principle, quantum information. The boundary between bits and matter dissolves.",
     "instances": [
-      "turing_m--enabled-->dna_disc",
-      "dna_disc--enabled-->internet",
+      "dna_disc--enabled-->genome",
       "forecast_synthesis--enabled-->forecast_bio_ai"
     ],
     "predictiveValue": 0.68,
@@ -91,7 +90,7 @@
     "description": "Technology follows a boom → fragmentation → standard → new boom cycle. Networking: many protocols → TCP/IP wins → web boom. Databases: many models → SQL standard → NoSQL reaction → NewSQL synthesis. Containers: many runtimes → OCI standard → K8s orchestration. The standard that wins is usually \"good enough\" technically but has the strongest ecosystem.",
     "instances": [
       "tcp_ip_standard--enabled-->web",
-      "relational_db--caused-->postgresql",
+      "relational_db--enabled-->postgresql",
       "relational_db--enabled-->nosql_movement",
       "docker--enabled-->kubernetes",
       "rest_api--enabled-->graphql"

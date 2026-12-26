@@ -4,13 +4,14 @@
     "fromEvent": "lang",
     "toEvent": "write",
     "relationship": "enabled",
-    "confidence": 0.8,
-    "evidence": "Spoken language created the cognitive scaffold (syntax, abstraction) that writing systems formalize. Without language structure, symbolic encoding has nothing to encode.",
+    "confidence": 0.82,
+    "evidence": "In Mesopotamia, pictographs first recorded accounts. From about 3000 BCE scribes also used signs for sounds, and writing could then record spoken language.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline"
+        "type": "academic",
+        "reliability": 0.95,
+        "citation": "Denise Schmandt-Besserat, University of Texas at Austin, The Evolution of Writing: \"marked the turning point when writing started emulating spoken language\"",
+        "url": "https://sites.utexas.edu/dsb/tokens/the-evolution-of-writing/"
       }
     ],
     "contributedBy": "system",
@@ -24,6 +25,7 @@
     "relationship": "enabled",
     "confidence": 0.78,
     "evidence": "The Library of Alexandria culminated a much older Near Eastern tradition of central repositories of written knowledge whose institutional roots extend back to the earliest cities and the advent of writing. Writing is therefore a necessary knowledge-storage substrate, while Alexandria's specific foundation had additional political and scholarly causes.",
+    "evidence_vi": "Thư viện Alexandria là đỉnh cao của một truyền thống lâu đời hơn nhiều: tập hợp văn bản vào một nơi, có ở Cận Đông từ thời những thành phố đầu tiên và khi chữ viết ra đời. Không có chữ viết thì không thể lưu giữ tri thức theo cách này. Riêng thư viện này còn ra đời vì lý do chính trị và học thuật.",
     "sources": [
       {
         "type": "academic",
@@ -43,84 +45,13 @@
     "relationship": "accelerated",
     "confidence": 0.64,
     "evidence": "The Renaissance began in 14th-century Italy before Gutenberg's press, and printing spread across Europe after c. 1440, accelerating wider access to classical and vernacular texts.",
+    "evidence_vi": "Thời Phục hưng bắt đầu ở Ý từ thế kỷ 14, trước máy in của Gutenberg. Từ khoảng năm 1440, nghề in lan khắp châu Âu, giúp nhiều người sớm đọc được sách cổ điển lẫn sách viết bằng tiếng bản xứ.",
     "sources": [
       {
         "type": "wikipedia",
         "reliability": 0.85,
-        "citation": "Wikipedia, Renaissance: \"Renaissance authors […] combined with the introduction of the printing press, this allowed many more people access to books\"",
+        "citation": "Wikipedia, Renaissance: \"Renaissance authors also began increasingly to use vernacular languages; combined with the introduction of the printing press, this allowed many more people access to books\"",
         "url": "https://en.wikipedia.org/wiki/Renaissance"
-      }
-    ],
-    "contributedBy": "system",
-    "validated": true,
-    "scope": "world"
-  },
-  {
-    "id": "darwin_ev--enabled-->relativity",
-    "fromEvent": "darwin_ev",
-    "toEvent": "relativity",
-    "relationship": "enabled",
-    "confidence": 0.8,
-    "evidence": "Evolutionary thinking normalized the idea that fundamental categories (species, time, frame of reference) are not absolute. This conceptual flexibility primed physics for relativity.",
-    "sources": [
-      {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline"
-      }
-    ],
-    "contributedBy": "system",
-    "validated": true,
-    "scope": "world"
-  },
-  {
-    "id": "relativity--enabled-->turing_m",
-    "fromEvent": "relativity",
-    "toEvent": "turing_m",
-    "relationship": "enabled",
-    "confidence": 0.8,
-    "evidence": "Hilbert's formalist program (which Turing addressed) was a response to crises in mathematical foundations that included relativity's reframing of geometry. Same intellectual climate.",
-    "sources": [
-      {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline"
-      }
-    ],
-    "contributedBy": "system",
-    "validated": true,
-    "scope": "world"
-  },
-  {
-    "id": "turing_m--enabled-->dna_disc",
-    "fromEvent": "turing_m",
-    "toEvent": "dna_disc",
-    "relationship": "enabled",
-    "confidence": 0.8,
-    "evidence": "Turing's information-theoretic framing seeded the metaphor of biological \"code\". The structural search for DNA was guided by the question: what is the substrate of biological information?",
-    "sources": [
-      {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline"
-      }
-    ],
-    "contributedBy": "system",
-    "validated": true,
-    "scope": "world"
-  },
-  {
-    "id": "dna_disc--enabled-->internet",
-    "fromEvent": "dna_disc",
-    "toEvent": "internet",
-    "relationship": "enabled",
-    "confidence": 0.8,
-    "evidence": "Information theory developed in molecular biology (Shannon, Wiener era) directly fed the network protocols that became ARPANET.",
-    "sources": [
-      {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline"
       }
     ],
     "contributedBy": "system",
@@ -134,6 +65,7 @@
     "relationship": "enabled",
     "confidence": 0.95,
     "evidence": "The World Wide Web was built as an application layer that used the existing Internet for network transport and distribution. W3C's history records Web software being made available over the Internet and the Web's protocols running on that network substrate.",
+    "evidence_vi": "World Wide Web được xây như một lớp ứng dụng trên Internet có sẵn, dùng Internet để truyền và phân phối dữ liệu. Lịch sử do W3C ghi lại cho thấy phần mềm Web được đưa lên Internet cho mọi người lấy về, và các giao thức của Web chạy trên mạng đó.",
     "sources": [
       {
         "type": "primary",
@@ -153,6 +85,7 @@
     "relationship": "enabled",
     "confidence": 0.75,
     "evidence": "Apple introduced the first iPhone in 2007 as three products in one, and one of them was an Internet communications device with desktop-class web browsing.",
+    "evidence_vi": "Năm 2007, Apple giới thiệu iPhone đầu tiên như ba sản phẩm trong một. Một trong số đó là thiết bị liên lạc qua Internet, duyệt web được như trên máy tính để bàn.",
     "sources": [
       {
         "type": "official",
@@ -166,76 +99,25 @@
     "scope": "world"
   },
   {
-    "id": "web--enabled-->genome",
+    "id": "web--accelerated-->genome",
     "fromEvent": "web",
     "toEvent": "genome",
-    "relationship": "enabled",
-    "confidence": 0.8,
-    "evidence": "Distributed genome sequencing required cheap global coordination — bandwidth and shared databases that the web provided.",
+    "relationship": "accelerated",
+    "confidence": 0.65,
+    "evidence": "The working draft of the human genome was released on the web on 7 July 2000. In the first 24 hours scientists downloaded half a trillion bytes of it.",
+    "evidence_vi": "Bản nháp hệ gen người được đưa lên web ngày 7/7/2000. Trong 24 giờ đầu, giới khoa học đã tải về nửa nghìn tỷ byte dữ liệu này.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "UCSC Genome Browser, Genome Browser History: \"the scientific community downloaded one-half trillion bytes of information from the assembled blueprint of our human species\"",
+        "url": "https://genome.ucsc.edu/goldenPath/history.html"
       }
     ],
     "contributedBy": "system",
     "validated": true,
-    "scope": "world"
-  },
-  {
-    "id": "genome--enabled-->bitcoin",
-    "fromEvent": "genome",
-    "toEvent": "bitcoin",
-    "relationship": "enabled",
-    "confidence": 0.55,
-    "evidence": "Decoding decentralized biological systems (no central planner; emergent behavior from rules) influenced the conceptual lineage that produced cryptocurrency.",
-    "sources": [
-      {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline"
-      }
-    ],
-    "contributedBy": "system",
-    "validated": true,
-    "scope": "world"
-  },
-  {
-    "id": "turing_m--enabled-->transformer",
-    "fromEvent": "turing_m",
-    "toEvent": "transformer",
-    "relationship": "enabled",
-    "confidence": 0.8,
-    "evidence": "Computational substrate for all neural architectures traces to Turing-complete machines.",
-    "sources": [
-      {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline"
-      }
-    ],
-    "contributedBy": "system",
-    "validated": true,
-    "scope": "world"
-  },
-  {
-    "id": "iphone--enabled-->transformer",
-    "fromEvent": "iphone",
-    "toEvent": "transformer",
-    "relationship": "enabled",
-    "confidence": 0.8,
-    "evidence": "Mobile + web at scale generated the training data corpus and the GPU economic incentive that made transformer-scale training viable.",
-    "sources": [
-      {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline"
-      }
-    ],
-    "contributedBy": "system",
-    "validated": true,
-    "scope": "world"
+    "scope": "world",
+    "targetFacet": "adoption"
   },
   {
     "id": "transformer--enabled-->ai",
@@ -244,6 +126,7 @@
     "relationship": "enabled",
     "confidence": 0.78,
     "evidence": "The Transformer architecture, proposed in 2017, was later widely adopted for training the large language models behind today's AI systems.",
+    "evidence_vi": "Kiến trúc Transformer, đề xuất năm 2017, về sau được dùng rộng rãi để huấn luyện các mô hình ngôn ngữ lớn đứng sau những hệ thống AI ngày nay.",
     "sources": [
       {
         "type": "wikipedia",
@@ -281,48 +164,13 @@
     "relationship": "accelerated",
     "confidence": 0.55,
     "evidence": "Printed encyclopaedias, the papers of learned societies and, from the 1790s, trade periodicals spread technical methods during the Industrial Revolution.",
+    "evidence_vi": "Trong thời Cách mạng Công nghiệp, bách khoa toàn thư bản in và các bài viết do hội khoa học xuất bản giúp phổ biến phương pháp kỹ thuật. Từ thập niên 1790, các tạp chí chuyên ngành cũng góp phần vào việc này.",
     "sources": [
       {
         "type": "wikipedia",
         "reliability": 0.85,
         "citation": "Wikipedia, Industrial Revolution: \"Technical encyclopaedias disseminated methods. […] Periodicals on manufacturing and patents emerged in the 1790s\"",
         "url": "https://en.wikipedia.org/wiki/Industrial_Revolution"
-      }
-    ],
-    "contributedBy": "system",
-    "validated": true,
-    "scope": "world"
-  },
-  {
-    "id": "rena--enabled-->darwin_ev",
-    "fromEvent": "rena",
-    "toEvent": "darwin_ev",
-    "relationship": "enabled",
-    "confidence": 0.8,
-    "evidence": "Renaissance humanism placed humans within nature rather than above it. This philosophical reframing was the long arc that made evolution thinkable.",
-    "sources": [
-      {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline"
-      }
-    ],
-    "contributedBy": "system",
-    "validated": true,
-    "scope": "world"
-  },
-  {
-    "id": "bitcoin--enabled-->ai",
-    "fromEvent": "bitcoin",
-    "toEvent": "ai",
-    "relationship": "enabled",
-    "confidence": 0.55,
-    "evidence": "Decentralized consensus mechanisms inform multi-agent AI architectures and distributed training. Conceptual cross-pollination.",
-    "sources": [
-      {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline"
       }
     ],
     "contributedBy": "system",
@@ -492,12 +340,13 @@
     "scope": "world"
   },
   {
-    "id": "turing_m--enabled-->mcculloch_pitts",
+    "id": "turing_m--inspired-->mcculloch_pitts",
     "fromEvent": "turing_m",
     "toEvent": "mcculloch_pitts",
-    "relationship": "enabled",
-    "confidence": 0.82,
-    "evidence": "In 1943 Warren McCulloch and Walter Pitts became the first to suggest that something like Turing's 1936 machine could model the mind, using networks of idealized neurons.",
+    "relationship": "inspired",
+    "confidence": 0.68,
+    "evidence": "In 1943 Warren McCulloch and Walter Pitts were the first to suggest that something resembling Turing's 1936 machine might provide a good model for the mind.",
+    "evidence_vi": "Năm 1943, Warren McCulloch và Walter Pitts là những người đầu tiên cho rằng một hệ thống giống máy Turing, được mô tả năm 1936, có thể là mô hình tốt để hiểu trí óc.",
     "sources": [
       {
         "type": "academic",
@@ -517,6 +366,7 @@
     "relationship": "inspired",
     "confidence": 0.6,
     "evidence": "The 1955 proposal for the Dartmouth workshop listed neuron nets among its topics and pointed to earlier work on them by Pitts and McCulloch, among others.",
+    "evidence_vi": "Bản đề xuất năm 1955 cho hội thảo Dartmouth đưa mạng nơ-ron vào danh sách chủ đề và nhắc tới các nghiên cứu trước đó của Pitts, McCulloch và những người khác.",
     "sources": [
       {
         "type": "primary",
@@ -530,17 +380,18 @@
     "scope": "world"
   },
   {
-    "id": "perceptron--caused-->ai_winter_1",
+    "id": "perceptron--accelerated-->ai_winter_1",
     "fromEvent": "perceptron",
     "toEvent": "ai_winter_1",
-    "relationship": "caused",
-    "confidence": 0.85,
-    "evidence": "Minsky and Papert's 1969 book Perceptrons emphasized the limits of single-layer perceptrons, contributing to the decline of neural network research and funding ahead of the first AI winter.",
+    "relationship": "accelerated",
+    "confidence": 0.6,
+    "evidence": "A 1969 book by Minsky and Papert stressed what perceptrons could not do. Mainstream research into them ended partly because of it, and in the 1970s money for neural network projects was hard to find.",
+    "evidence_vi": "Cuốn sách năm 1969 của Minsky và Papert nêu rõ những việc perceptron không làm được. Một phần vì thế, perceptron không còn là hướng nghiên cứu chính, và trong thập niên 1970 các dự án mạng nơ-ron rất khó xin được tiền.",
     "sources": [
       {
         "type": "wikipedia",
         "reliability": 0.85,
-        "citation": "Wikipedia, AI winter: \"Mainstream research into perceptrons ended partially because the 1969 book Perceptrons […] emphasized the limits of what perceptrons could do.\"",
+        "citation": "Wikipedia, AI winter: \"Mainstream research into perceptrons ended partially because the 1969 book Perceptrons […] emphasized the limits of what perceptrons could do. […] Major funding for projects neural network approaches was difficult to find in the 1970s\"",
         "url": "https://en.wikipedia.org/wiki/AI_winter"
       }
     ],
@@ -555,6 +406,7 @@
     "relationship": "enabled",
     "confidence": 0.9,
     "evidence": "AlexNet trained a multi-layer convolutional neural network end-to-end with gradient-based learning. Backpropagation is the optimization mechanism that made training such deep layered networks practical.",
+    "evidence_vi": "AlexNet là một mạng nơ-ron tích chập nhiều lớp, các lớp được huấn luyện cùng lúc. Lan truyền ngược cho biết cần chỉnh các trọng số theo hướng nào để giảm sai số, nhờ đó việc huấn luyện những mạng nhiều lớp như vậy mới khả thi.",
     "sources": [
       {
         "type": "academic",
@@ -574,6 +426,7 @@
     "relationship": "enabled",
     "confidence": 0.95,
     "evidence": "AlexNet was trained and evaluated on the ImageNet Large Scale Visual Recognition Challenge dataset. ImageNet supplied the labeled benchmark and training corpus that made the 2012 AlexNet result possible.",
+    "evidence_vi": "AlexNet được huấn luyện và đánh giá trên dữ liệu của cuộc thi nhận dạng ảnh ImageNet. ImageNet cung cấp kho ảnh đã gắn nhãn và thước đo chung, nhờ đó có kết quả của AlexNet năm 2012.",
     "sources": [
       {
         "type": "academic",
@@ -587,12 +440,13 @@
     "scope": "world"
   },
   {
-    "id": "alexnet--enabled-->alphago",
+    "id": "alexnet--inspired-->alphago",
     "fromEvent": "alexnet",
     "toEvent": "alphago",
-    "relationship": "enabled",
-    "confidence": 0.75,
-    "evidence": "AlphaGo's 2016 paper points to the success of deep convolutional networks in image classification, citing AlexNet, and uses a similar architecture to read the Go board.",
+    "relationship": "inspired",
+    "confidence": 0.65,
+    "evidence": "AlphaGo's 2016 paper points to the success of deep convolutional networks in visual tasks, citing AlexNet for image classification, and says it uses a similar architecture for Go.",
+    "evidence_vi": "Bài báo năm 2016 về AlphaGo dẫn AlexNet làm ví dụ về thành công của mạng tích chập sâu trong phân loại ảnh, và cho biết nhóm nghiên cứu dùng kiến trúc tương tự để chơi cờ vây.",
     "sources": [
       {
         "type": "academic",
@@ -612,6 +466,7 @@
     "relationship": "enabled",
     "confidence": 0.97,
     "evidence": "BERT is explicitly a Transformer-based bidirectional encoder model. The 2017 Transformer architecture is the direct architectural substrate BERT adapted for deep bidirectional pre-training.",
+    "evidence_vi": "BERT được xây trên bộ mã hoá của kiến trúc Transformer năm 2017. Khi được huấn luyện trước, mô hình xét cả phần văn bản đứng trước lẫn đứng sau mỗi từ.",
     "sources": [
       {
         "type": "academic",
@@ -631,6 +486,7 @@
     "relationship": "enabled",
     "confidence": 0.97,
     "evidence": "OpenAI describes GPT-2 as a large Transformer-based language model. The Transformer decoder architecture is a direct technical prerequisite for GPT-2's design.",
+    "evidence_vi": "OpenAI mô tả GPT-2 là một mô hình ngôn ngữ lớn dựa trên Transformer. Phần giải mã của Transformer là điều kiện kỹ thuật trực tiếp cho thiết kế của GPT-2.",
     "sources": [
       {
         "type": "primary",
@@ -650,6 +506,7 @@
     "relationship": "enabled",
     "confidence": 0.95,
     "evidence": "The GPT-3 paper states that GPT-3 uses the same model and architecture as GPT-2, scaled across a much larger family up to 175B parameters. GPT-2 therefore forms the direct model lineage and scaling recipe for GPT-3.",
+    "evidence_vi": "Theo bài báo về GPT-3, nhóm nghiên cứu dùng lại mô hình và kiến trúc của GPT-2 rồi mở rộng thành nhiều cỡ. Bản lớn nhất có 175 tỷ tham số.",
     "sources": [
       {
         "type": "academic",
@@ -669,6 +526,7 @@
     "relationship": "enabled",
     "confidence": 0.82,
     "evidence": "ChatGPT was fine-tuned from the GPT-3.5 series and then aligned for dialogue with reinforcement learning from human feedback. GPT-3 established the preceding GPT scaling lineage, while GPT-3.5 plus instruction/RLHF training supplied the immediate base.",
+    "evidence_vi": "GPT-3 mở đường cho các mô hình GPT lớn hơn. ChatGPT được tinh chỉnh từ dòng GPT-3.5, học cách làm theo chỉ dẫn, rồi được huấn luyện để trò chuyện bằng cách học tăng cường từ phản hồi của con người.",
     "sources": [
       {
         "type": "primary",
@@ -687,7 +545,8 @@
     "toEvent": "ai",
     "relationship": "accelerated",
     "confidence": 0.64,
-    "evidence": "ChatGPT popularized generative AI after its November 2022 launch and accelerated the modern AI boom, driving rapid investment and widespread public adoption.",
+    "evidence": "After its November 2022 launch, ChatGPT popularized generative AI and accelerated the AI boom, a period marked by rapid investment and public attention.",
+    "evidence_vi": "Sau khi ra mắt tháng 11/2022, ChatGPT đưa AI tạo sinh tới đông đảo người dùng và đẩy nhanh làn sóng AI, giai đoạn mà vốn đầu tư và sự chú ý của công chúng tăng nhanh.",
     "sources": [
       {
         "type": "wikipedia",
@@ -845,17 +704,18 @@
     "scope": "world"
   },
   {
-    "id": "transistor--caused-->integrated_circuit",
+    "id": "transistor--enabled-->integrated_circuit",
     "fromEvent": "transistor",
     "toEvent": "integrated_circuit",
-    "relationship": "caused",
-    "confidence": 0.95,
-    "evidence": "The IC is literally multiple transistors fabricated on a single semiconductor substrate. No transistor → no IC.",
+    "relationship": "enabled",
+    "confidence": 0.85,
+    "evidence": "Circuits made of separate transistors had to be soldered together part by part. Engineers therefore looked for a way to make transistors, resistors and capacitors in one block of semiconductor: the integrated circuit.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — computing"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "NobelPrize.org, The Nobel Prize in Physics 2000, Popular information: \"manufacturing transistors, resistors and condensers in a composite semiconductor block, an integrated circuit\"",
+        "url": "https://www.nobelprize.org/prizes/physics/2000/popular-information/"
       }
     ],
     "contributedBy": "system",
@@ -863,12 +723,12 @@
     "scope": "world"
   },
   {
-    "id": "integrated_circuit--caused-->moores_law",
+    "id": "integrated_circuit--enabled-->moores_law",
     "fromEvent": "integrated_circuit",
     "toEvent": "moores_law",
-    "relationship": "caused",
-    "confidence": 0.92,
-    "evidence": "In 1965 Gordon Moore plotted the number of components per integrated circuit from 1959 to 1964 and projected that it would keep doubling. That projection became Moore's law.",
+    "relationship": "enabled",
+    "confidence": 0.8,
+    "evidence": "In 1965 Gordon Moore drew a line through the number of components per integrated circuit at the lowest cost per component from 1959 to 1964, and projected a doubling every 12 months through 1975. That projection became Moore's law.",
     "sources": [
       {
         "type": "academic",
@@ -1282,17 +1142,18 @@
     "scope": "world"
   },
   {
-    "id": "web--caused-->javascript",
+    "id": "web--enabled-->javascript",
     "fromEvent": "web",
     "toEvent": "javascript",
-    "relationship": "caused",
-    "confidence": 0.95,
-    "evidence": "JavaScript was created in 10 days specifically for Netscape Navigator — a web browser. No web → no JavaScript.",
+    "relationship": "enabled",
+    "confidence": 0.85,
+    "evidence": "JavaScript, standardised as ECMAScript, was designed as a scripting language for web pages in browsers.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — computing"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Ecma International, ECMAScript Language Specification, edition 5.1: \"ECMAScript was originally designed to be a Web scripting language, providing a mechanism to enliven Web pages in browsers\"",
+        "url": "https://262.ecma-international.org/5.1/"
       }
     ],
     "contributedBy": "system",
@@ -1300,36 +1161,38 @@
     "scope": "world"
   },
   {
-    "id": "web--enabled-->rest_api",
+    "id": "web--inspired-->rest_api",
     "fromEvent": "web",
     "toEvent": "rest_api",
+    "relationship": "inspired",
+    "confidence": 0.68,
+    "evidence": "Roy Fielding's 2000 dissertation looked for architectural constraints that could improve the early World Wide Web, and described REST as the style used to guide the design of the modern Web.",
+    "evidence_vi": "Trong luận án năm 2000, Roy Fielding tìm cách cải thiện thiết kế của Web thời đầu. Luận án mô tả REST là bộ nguyên tắc đã định hướng thiết kế của Web hiện đại.",
+    "sources": [
+      {
+        "type": "primary",
+        "reliability": 0.95,
+        "citation": "Roy Fielding, 2000, Architectural Styles and the Design of Network-based Software Architectures, introduction: \"This classification is used to identify a set of architectural constraints that could be used to improve the architecture of the early World Wide Web.\"",
+        "url": "https://roy.gbiv.com/pubs/dissertation/introduction.htm"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world"
+  },
+  {
+    "id": "web--enabled-->google_pagerank",
+    "fromEvent": "web",
+    "toEvent": "google_pagerank",
     "relationship": "enabled",
-    "confidence": 0.82,
-    "evidence": "Roy Fielding described REST in his 2000 dissertation as the architectural style behind the Web, optimized for the Web's common case of moving large-grain hypermedia.",
+    "confidence": 0.85,
+    "evidence": "Google was built to crawl and index the web, and it ranks pages by using the links between them.",
     "sources": [
       {
         "type": "academic",
         "reliability": 0.95,
-        "citation": "Roy Fielding, 2000, Architectural Styles and the Design of Network-based Software Architectures, chapter 5: \"The REST interface is designed to be efficient for large-grain hypermedia data transfer, optimizing for the common case of the Web\"",
-        "url": "https://ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm"
-      }
-    ],
-    "contributedBy": "system",
-    "validated": true,
-    "scope": "world"
-  },
-  {
-    "id": "web--caused-->google_pagerank",
-    "fromEvent": "web",
-    "toEvent": "google_pagerank",
-    "relationship": "caused",
-    "confidence": 0.92,
-    "evidence": "Google exists because the web created an information discovery problem. PageRank is specifically a web graph algorithm.",
-    "sources": [
-      {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — computing"
+        "citation": "Brin and Page, The Anatomy of a Large-Scale Hypertextual Web Search Engine: \"a prototype of a large-scale search engine which makes heavy use of the structure present in hypertext\"",
+        "url": "https://research.google/pubs/the-anatomy-of-a-large-scale-hypertextual-web-search-engine/"
       }
     ],
     "contributedBy": "system",
@@ -1355,17 +1218,24 @@
     "scope": "world"
   },
   {
-    "id": "xerox_alto--caused-->macintosh",
+    "id": "xerox_alto--inspired-->macintosh",
     "fromEvent": "xerox_alto",
     "toEvent": "macintosh",
-    "relationship": "caused",
-    "confidence": 0.9,
-    "evidence": "Steve Jobs visited Xerox PARC in 1979 and saw the Alto. The Macintosh GUI was directly inspired by that visit — Apple hired PARC engineers.",
+    "relationship": "inspired",
+    "confidence": 0.8,
+    "evidence": "People from Apple saw the Alto's graphical interface at Xerox PARC in 1979. The Macintosh project had already begun, but PARC's ideas influenced it.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — computing"
+        "type": "academic",
+        "reliability": 0.95,
+        "citation": "Stanford University Libraries, Making the Macintosh, The Xerox PARC Visit: \"it's not that surprising that PARC's ideas had an influence on the Macintosh\"",
+        "url": "https://web.stanford.edu/dept/SUL/sites/mac/parc.html"
+      },
+      {
+        "type": "academic",
+        "reliability": 0.95,
+        "citation": "Computer History Museum, The Lisa: Apple's Most Influential Failure: \"In 1979, a delegation from Apple Computer, led by Steve Jobs, visited PARC and received a demonstration of Smalltalk on the Alto\"",
+        "url": "https://computerhistory.org/blog/the-lisa-apples-most-influential-failure/"
       }
     ],
     "contributedBy": "system",
@@ -1415,7 +1285,7 @@
     "toEvent": "git",
     "relationship": "caused",
     "confidence": 0.92,
-    "evidence": "Torvalds built Git specifically to manage the Linux kernel source after the BitKeeper license was revoked. Linux's scale requirements shaped Git's design.",
+    "evidence": "In 2005 BitKeeper stopped being free for the Linux kernel developers. That prompted them, and Linus Torvalds in particular, to build their own version control tool, Git.",
     "sources": [
       {
         "type": "official",
@@ -1435,6 +1305,7 @@
     "relationship": "enabled",
     "confidence": 0.82,
     "evidence": "GitHub is built on Git, hosting Git repositories in the cloud and adding planning and collaboration tools on top.",
+    "evidence_vi": "GitHub xây trên Git: lưu các kho Git trên đám mây và thêm công cụ lập kế hoạch, cộng tác.",
     "sources": [
       {
         "type": "official",
@@ -1473,6 +1344,7 @@
     "relationship": "enabled",
     "confidence": 0.82,
     "evidence": "Docker popularized a lightweight container runtime and a simple way to package applications, which created the need for an orchestrator across many machines. Kubernetes co-founder Brendan Burns wrote that Kubernetes would not exist without that shift.",
+    "evidence_vi": "Docker phổ biến một môi trường chạy container gọn nhẹ và cách đóng gói ứng dụng đơn giản, từ đó nảy sinh nhu cầu điều phối container trên nhiều máy. Brendan Burns, đồng sáng lập Kubernetes, viết rằng không có bước chuyển đó thì đã không có Kubernetes.",
     "sources": [
       {
         "type": "official",
@@ -1522,17 +1394,18 @@
     "scope": "world"
   },
   {
-    "id": "relational_db--caused-->postgresql",
+    "id": "relational_db--enabled-->postgresql",
     "fromEvent": "relational_db",
     "toEvent": "postgresql",
-    "relationship": "caused",
-    "confidence": 0.92,
-    "evidence": "PostgreSQL implements Codd's relational model. It's a direct descendant of the POSTGRES project, which was itself an evolution of the relational concept.",
+    "relationship": "enabled",
+    "confidence": 0.82,
+    "evidence": "PostgreSQL is built on the relational model and extends it with objects.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — computing"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "PostgreSQL Documentation, What Is PostgreSQL?: \"PostgreSQL is an object-relational database management system\"",
+        "url": "https://www.postgresql.org/docs/current/intro-whatis.html"
       }
     ],
     "contributedBy": "system",
@@ -1760,8 +1633,9 @@
     "fromEvent": "nodejs",
     "toEvent": "reactjs",
     "relationship": "enabled",
-    "confidence": 0.65,
+    "confidence": 0.7,
     "evidence": "Create React App, the starter kit React's team introduced in 2016, installs through npm and needs Node.js to run.",
+    "evidence_vi": "Create React App, bộ khởi tạo mà nhóm React giới thiệu năm 2016, cài qua npm và cần Node.js để chạy.",
     "sources": [
       {
         "type": "official",
@@ -1800,6 +1674,7 @@
     "relationship": "enabled",
     "confidence": 0.75,
     "evidence": "Docker is written in Go; creator Solomon Hykes cited Go's standard library, concurrency primitives, and ease of deployment as key factors in its success.",
+    "evidence_vi": "Docker được viết bằng Go. Theo Solomon Hykes, người tạo ra Docker, những yếu tố quan trọng giúp Docker thành công gồm thư viện chuẩn của Go, khả năng xử lý nhiều việc cùng lúc và việc dễ đưa chương trình vào vận hành.",
     "sources": [
       {
         "type": "official",
@@ -1819,11 +1694,12 @@
     "relationship": "enabled",
     "confidence": 0.72,
     "evidence": "Kubernetes is written in Go, alongside core cloud-native infrastructure projects such as Docker, etcd, and Terraform.",
+    "evidence_vi": "Kubernetes được viết bằng Go, cũng như Docker, etcd, Terraform và nhiều dự án hạ tầng đám mây cốt lõi khác.",
     "sources": [
       {
         "type": "official",
         "reliability": 0.95,
-        "citation": "The Go Blog, Ten Years of Go: \"Every major cloud provider today uses core cloud infrastructure written in Go, such as Docker, Etcd, Istio, Kubernetes, Prometheus, and Terraform\"",
+        "citation": "The Go Blog, 8 November 2019, Go Turns 10: \"Every major cloud provider today uses core cloud infrastructure written in Go, such as Docker, Etcd, Istio, Kubernetes, Prometheus, and Terraform\"",
         "url": "https://go.dev/blog/10years"
       }
     ],
@@ -1842,7 +1718,7 @@
       {
         "type": "official",
         "reliability": 0.95,
-        "citation": "The Go Blog, Ten Years of Go: \"Every major cloud provider today uses core cloud infrastructure written in Go, such as Docker, Etcd, Istio, Kubernetes, Prometheus, and Terraform\"",
+        "citation": "The Go Blog, 8 November 2019, Go Turns 10: \"Every major cloud provider today uses core cloud infrastructure written in Go, such as Docker, Etcd, Istio, Kubernetes, Prometheus, and Terraform\"",
         "url": "https://go.dev/blog/10years"
       }
     ],
@@ -1891,13 +1767,14 @@
     "fromEvent": "aws",
     "toEvent": "ai",
     "relationship": "enabled",
-    "confidence": 0.75,
-    "evidence": "AI labs train and deploy foundation models on cloud platforms. In 2023 Anthropic made AWS its primary cloud provider for that work.",
+    "confidence": 0.72,
+    "evidence": "In September 2023 Anthropic announced that AWS would become its primary cloud provider for mission-critical workloads, giving it chips for training and deploying its models.",
+    "evidence_vi": "Tháng 9/2023, Anthropic thông báo chọn AWS làm nhà cung cấp dịch vụ đám mây chính cho các tác vụ trọng yếu, và dùng chip của AWS để huấn luyện và triển khai mô hình.",
     "sources": [
       {
         "type": "official",
         "reliability": 0.95,
-        "citation": "Anthropic, 25 September 2023, Expanding access to safer AI with Amazon: \"AWS will become Anthropic's primary cloud provider […] providing our team with access to leading compute infrastructure […] for model training and deployment.\"",
+        "citation": "Anthropic, 25 September 2023, Expanding access to safer AI with Amazon: \"AWS will become Anthropic's primary cloud provider for mission critical workloads, providing our team with access to leading compute infrastructure\"",
         "url": "https://www.anthropic.com/news/anthropic-amazon"
       }
     ],
@@ -2105,17 +1982,18 @@
     "scope": "world"
   },
   {
-    "id": "web--caused-->ajax",
+    "id": "web--enabled-->ajax",
     "fromEvent": "web",
     "toEvent": "ajax",
-    "relationship": "caused",
-    "confidence": 0.92,
-    "evidence": "Ajax is an application-layer pattern on top of the web (HTTP + JavaScript). It requires a browser, a server, and XHR — all web-native. No web → no Ajax.",
+    "relationship": "enabled",
+    "confidence": 0.82,
+    "evidence": "Ajax lets a web page fetch new content from the server and update part of itself without a full reload.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — web ecosystem"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "MDN Web Docs, Ajax: \"is a web development technique in which a web app fetches content from the server by making asynchronous HTTP requests\"",
+        "url": "https://developer.mozilla.org/en-US/docs/Glossary/AJAX"
       }
     ],
     "contributedBy": "system",
@@ -2177,17 +2055,18 @@
     "scope": "world"
   },
   {
-    "id": "nodejs--caused-->npm",
+    "id": "nodejs--enabled-->npm",
     "fromEvent": "nodejs",
     "toEvent": "npm",
-    "relationship": "caused",
-    "confidence": 0.92,
-    "evidence": "npm was built specifically for Node.js's module system (require()). Node needed a package manager; npm was its package manager from the start.",
+    "relationship": "enabled",
+    "confidence": 0.85,
+    "evidence": "npm installs and shares packages for Node.js and is its standard package manager.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — web ecosystem"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Node.js, An introduction to the npm package manager: \"npm is the standard package manager for Node.js.\"",
+        "url": "https://nodejs.org/en/learn/getting-started/an-introduction-to-the-npm-package-manager"
       }
     ],
     "contributedBy": "system",
@@ -2365,35 +2244,18 @@
     "scope": "world"
   },
   {
-    "id": "vite--caused-->esbuild",
-    "fromEvent": "vite",
-    "toEvent": "esbuild",
-    "relationship": "caused",
-    "confidence": 0.8,
-    "evidence": "Vite uses esbuild internally for dependency pre-bundling and TypeScript transpilation. Vite popularized esbuild's approach and drove esbuild adoption.",
-    "sources": [
-      {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — web ecosystem"
-      }
-    ],
-    "contributedBy": "system",
-    "validated": true,
-    "scope": "world"
-  },
-  {
     "id": "esbuild--enabled-->vite",
     "fromEvent": "esbuild",
     "toEvent": "vite",
     "relationship": "enabled",
-    "confidence": 0.88,
-    "evidence": "esbuild's 100x speed improvement over JS-based tools is what makes Vite's near-instant dev server possible. No esbuild → no Vite dev server speed story.",
+    "confidence": 0.85,
+    "evidence": "Vite relied on esbuild to compile code quickly during development.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — web ecosystem"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Vite documentation, Why Vite: \"Vite originally relied on two separate tools under the hood: esbuild for fast compilation during development\"",
+        "url": "https://vite.dev/guide/why.html"
       }
     ],
     "contributedBy": "system",
@@ -2511,17 +2373,18 @@
     "scope": "world"
   },
   {
-    "id": "typescript--caused-->angular2",
+    "id": "typescript--enabled-->angular2",
     "fromEvent": "typescript",
     "toEvent": "angular2",
-    "relationship": "caused",
-    "confidence": 0.88,
-    "evidence": "Angular 2 was built in TypeScript from the ground up. Microsoft and Google co-designed Angular 2 with TypeScript as a first-class citizen. No TypeScript → Angular 2 would look completely different.",
+    "relationship": "enabled",
+    "confidence": 0.82,
+    "evidence": "Microsoft's TypeScript team and Google's Angular team worked together, and Angular 2 was built with TypeScript.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — web ecosystem"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Microsoft TypeScript blog, 5 March 2015, Angular 2: Built on TypeScript: \"we're happy to announce that Angular 2 will now be built with TypeScript\"",
+        "url": "https://devblogs.microsoft.com/typescript/angular-2-built-on-typescript/"
       }
     ],
     "contributedBy": "system",
@@ -2529,17 +2392,18 @@
     "scope": "world"
   },
   {
-    "id": "reactjs--caused-->nextjs",
+    "id": "reactjs--enabled-->nextjs",
     "fromEvent": "reactjs",
     "toEvent": "nextjs",
-    "relationship": "caused",
-    "confidence": 0.95,
-    "evidence": "Next.js is a React framework — it requires React as its rendering layer. No React → no Next.js.",
+    "relationship": "enabled",
+    "confidence": 0.85,
+    "evidence": "Next.js was released in 2016 as a small framework, built on top of React, for web apps that render on the server.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — web ecosystem"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Vercel blog, 25 October 2016, Next.js: \"a small framework for server-rendered universal JavaScript webapps, built on top of React, Webpack and Babel\"",
+        "url": "https://vercel.com/blog/next"
       }
     ],
     "contributedBy": "system",
@@ -2547,35 +2411,18 @@
     "scope": "world"
   },
   {
-    "id": "reactjs--caused-->redux",
-    "fromEvent": "reactjs",
-    "toEvent": "redux",
-    "relationship": "caused",
-    "confidence": 0.88,
-    "evidence": "Redux was created to solve React's component state sharing problem. The Flux architecture (Facebook's internal React state solution) directly inspired Redux.",
-    "sources": [
-      {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — web ecosystem"
-      }
-    ],
-    "contributedBy": "system",
-    "validated": true,
-    "scope": "world"
-  },
-  {
-    "id": "reactjs--caused-->react_native",
+    "id": "reactjs--enabled-->react_native",
     "fromEvent": "reactjs",
     "toEvent": "react_native",
-    "relationship": "caused",
-    "confidence": 0.95,
-    "evidence": "React Native is React rendered to native mobile UI instead of DOM. The component model, JSX, and hooks are identical. No React → no React Native.",
+    "relationship": "enabled",
+    "confidence": 0.85,
+    "evidence": "React Native brings React's way of building interfaces to Android and iOS apps.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — web ecosystem"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "React Native: \"React Native brings the React programming paradigm to platforms like Android and iOS.\"",
+        "url": "https://reactnative.dev/"
       }
     ],
     "contributedBy": "system",
@@ -2583,17 +2430,18 @@
     "scope": "world"
   },
   {
-    "id": "reactjs--caused-->remix",
+    "id": "reactjs--enabled-->remix",
     "fromEvent": "reactjs",
     "toEvent": "remix",
-    "relationship": "caused",
-    "confidence": 0.92,
-    "evidence": "Remix is a React framework. Ryan Florence was a core React Router author — Remix is the evolution of React Router into a full-stack framework.",
+    "relationship": "enabled",
+    "confidence": 0.8,
+    "evidence": "Remix was built as a layer on top of React Router, the routing library for React apps.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — web ecosystem"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Remix blog, Merging Remix and React Router: \"Remix has always just been a layer on top of React Router\"",
+        "url": "https://remix.run/blog/merging-remix-and-react-router"
       }
     ],
     "contributedBy": "system",
@@ -2619,17 +2467,18 @@
     "scope": "world"
   },
   {
-    "id": "vuejs--caused-->vite",
+    "id": "vuejs--inspired-->vite",
     "fromEvent": "vuejs",
     "toEvent": "vite",
-    "relationship": "caused",
-    "confidence": 0.9,
-    "evidence": "Vite was created by Evan You, Vue's author, to solve Vue's build performance problems. Vite started as \"Vue 3's build tool\" before expanding to support all frameworks.",
+    "relationship": "inspired",
+    "confidence": 0.82,
+    "evidence": "Vite began as a quick prototype that served Vue components straight to the browser.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — web ecosystem"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Vite blog, Announcing Vite 2.0: \"The original idea of Vite started as a hacky prototype that serves Vue single-file components over native ESM\"",
+        "url": "https://vite.dev/blog/announcing-vite2"
       }
     ],
     "contributedBy": "system",
@@ -2655,17 +2504,18 @@
     "scope": "world"
   },
   {
-    "id": "svelte--caused-->sveltekit",
+    "id": "svelte--enabled-->sveltekit",
     "fromEvent": "svelte",
     "toEvent": "sveltekit",
-    "relationship": "caused",
-    "confidence": 0.95,
-    "evidence": "SvelteKit is Svelte's official meta-framework. Same relationship as React→Next.js or Vue→Nuxt.",
+    "relationship": "enabled",
+    "confidence": 0.85,
+    "evidence": "SvelteKit is a framework for building whole web applications with Svelte.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — web ecosystem"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Svelte documentation, SvelteKit introduction: \"SvelteKit is a framework for rapidly developing robust, performant web applications using Svelte\"",
+        "url": "https://svelte.dev/docs/kit/introduction"
       }
     ],
     "contributedBy": "system",
@@ -2691,17 +2541,18 @@
     "scope": "world"
   },
   {
-    "id": "nodejs--caused-->deno",
+    "id": "nodejs--inspired-->deno",
     "fromEvent": "nodejs",
     "toEvent": "deno",
-    "relationship": "caused",
-    "confidence": 0.92,
-    "evidence": "Deno was built by Ryan Dahl as a correction of Node.js design mistakes (package.json, node_modules, no default security). Deno requires Node.js to have existed as the \"what we learned from.\"",
+    "relationship": "inspired",
+    "confidence": 0.82,
+    "evidence": "The creator of Node.js started Deno because Node had become slow to change and some of its early choices had turned out to be mistakes.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — web ecosystem"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Deno blog, Deno 1.0: \"Due to the large number of users that Node has, it is difficult and slow to evolve the system.\"",
+        "url": "https://deno.com/blog/v1"
       }
     ],
     "contributedBy": "system",
@@ -2727,17 +2578,18 @@
     "scope": "world"
   },
   {
-    "id": "typescript--caused-->deno",
+    "id": "typescript--enabled-->deno",
     "fromEvent": "typescript",
     "toEvent": "deno",
-    "relationship": "caused",
-    "confidence": 0.85,
-    "evidence": "Deno supports TypeScript natively without a compilation step. TypeScript-first was a core design decision — deno replaced babel/tsc in the workflow.",
+    "relationship": "enabled",
+    "confidence": 0.8,
+    "evidence": "Deno runs TypeScript directly and was designed with it in mind.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — web ecosystem"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Deno blog, Deno 1.0: \"Deno supports TypeScript without additional tooling. The runtime is designed with TypeScript in mind.\"",
+        "url": "https://deno.com/blog/v1"
       }
     ],
     "contributedBy": "system",
@@ -2763,17 +2615,18 @@
     "scope": "world"
   },
   {
-    "id": "service_workers--caused-->pwa",
+    "id": "service_workers--enabled-->pwa",
     "fromEvent": "service_workers",
     "toEvent": "pwa",
-    "relationship": "caused",
-    "confidence": 0.92,
-    "evidence": "Service Workers are the core enabling technology of PWAs. Offline caching, push notifications, background sync — all implemented via Service Workers. No Service Workers → no meaningful PWA.",
+    "relationship": "enabled",
+    "confidence": 0.85,
+    "evidence": "Service workers let progressive web apps work offline and keep themselves up to date.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — web ecosystem"
+        "type": "primary",
+        "reliability": 0.95,
+        "citation": "Alex Russell, 15 June 2015, Progressive Web Apps: Escaping Tabs Without Losing Our Soul: \"Progressively-enhanced with Service Workers to let them work offline\"",
+        "url": "https://infrequently.org/2015/06/progressive-apps-escaping-tabs-without-losing-our-soul/"
       }
     ],
     "contributedBy": "system",
@@ -2817,17 +2670,18 @@
     "scope": "world"
   },
   {
-    "id": "web--caused-->web_components",
+    "id": "web--enabled-->web_components",
     "fromEvent": "web",
     "toEvent": "web_components",
-    "relationship": "caused",
-    "confidence": 0.88,
-    "evidence": "Web Components are a native web platform specification — they exist to give the web its own component model independent of JS frameworks.",
+    "relationship": "enabled",
+    "confidence": 0.82,
+    "evidence": "Web Components are browser technologies for making reusable elements for web apps.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — web ecosystem"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "MDN Web Docs, Web Components: \"Web Components is a suite of different technologies allowing you to create reusable custom elements\"",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/API/Web_components"
       }
     ],
     "contributedBy": "system",
@@ -2889,12 +2743,13 @@
     "scope": "world"
   },
   {
-    "id": "rust_1_0--accelerated-->webassembly",
+    "id": "rust_1_0--enabled-->webassembly",
     "fromEvent": "rust_1_0",
     "toEvent": "webassembly",
-    "relationship": "accelerated",
-    "confidence": 0.6,
-    "evidence": "In 2018 Mozilla introduced wasm-pack, a tool that packages Rust code as WebAssembly modules that JavaScript developers can install from npm.",
+    "relationship": "enabled",
+    "confidence": 0.65,
+    "evidence": "In April 2018 Mozilla's developer blog introduced wasm-pack, a tool that packages Rust code for WebAssembly so that it can be published to npm and used alongside JavaScript.",
+    "evidence_vi": "Tháng 4/2018, blog dành cho lập trình viên của Mozilla giới thiệu wasm-pack, công cụ đóng gói mã Rust cho WebAssembly để đưa lên npm và dùng chung với JavaScript.",
     "sources": [
       {
         "type": "official",
@@ -2909,17 +2764,18 @@
     "targetFacet": "ecosystem"
   },
   {
-    "id": "nodejs--caused-->electron",
+    "id": "nodejs--enabled-->electron",
     "fromEvent": "nodejs",
     "toEvent": "electron",
-    "relationship": "caused",
-    "confidence": 0.95,
-    "evidence": "Electron embeds Node.js for system access in desktop apps. Electron = Chromium + Node.js. No Node.js → no Electron.",
+    "relationship": "enabled",
+    "confidence": 0.85,
+    "evidence": "Electron puts Chromium and Node.js inside desktop apps, so they can be written in JavaScript.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — web ecosystem"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Electron documentation, What is Electron?: \"By embedding Chromium and Node.js into its binary, Electron allows you to maintain one JavaScript codebase\"",
+        "url": "https://www.electronjs.org/docs/latest"
       }
     ],
     "contributedBy": "system",
@@ -2932,12 +2788,12 @@
     "toEvent": "electron",
     "relationship": "caused",
     "confidence": 0.92,
-    "evidence": "GitHub originally built Electron (as Atom Shell) as the cross-platform application shell for its Atom text editor before spinning it out for general desktop apps.",
+    "evidence": "GitHub built Electron, first called Atom Shell, as the application shell for its Atom editor, and meant it from the start to serve other desktop apps too.",
     "sources": [
       {
         "type": "official",
         "reliability": 0.95,
-        "citation": "Electron Blog, Atom Shell is now Electron: \"Electron is the cross-platform application shell we originally built for the Atom editor to handle the Chromium/Node.js event loop integration and native APIs.\"",
+        "citation": "Electron Blog, 23 April 2015, Atom Shell is now Electron: \"Electron is the cross-platform application shell we originally built for the Atom editor […] our goal wasn't just to support the needs of a text editor\"",
         "url": "https://www.electronjs.org/blog/electron"
       }
     ],
@@ -3096,13 +2952,14 @@
     "fromEvent": "netlify",
     "toEvent": "jamstack",
     "relationship": "caused",
-    "confidence": 0.88,
-    "evidence": "Matt Biilmann (Netlify CEO) coined the JAMstack term and Netlify embodies the pattern. JAMstack is the architecture that Netlify was built to serve.",
+    "confidence": 0.85,
+    "evidence": "Netlify's founders created the term Jamstack for a way of building sites that relied on existing web practice.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — web ecosystem"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Jamstack.org, What is Jamstack?: \"The name 'Jamstack' came about because as Matt Biilmann and Chris Bach were creating modern web development workflows and capabilities at Netlify\"",
+        "url": "https://jamstack.org/what-is-jamstack/"
       }
     ],
     "contributedBy": "system",
@@ -3389,9 +3246,15 @@
     "fromEvent": "apache_http",
     "toEvent": "nginx",
     "relationship": "caused",
-    "confidence": 0.92,
-    "evidence": "Igor Sysoev created Nginx to address the C10K concurrency problem with an event-based architecture rather than Apache's style of spawning processes or threads per request.",
+    "confidence": 0.9,
+    "evidence": "Igor Sysoev started work on what became NGINX after he realized that the way Apache handled connections could not scale with the growing Web. He set out to handle 10,000 simultaneous connections on a single server.",
     "sources": [
+      {
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "NGINX Blog, January 2022, Do Svidaniya, Igor, and Thank You for NGINX: \"He started work on what would become NGINX after he realized that the way the original Apache HTTP Server handled connections could not scale\"",
+        "url": "https://blog.nginx.org/blog/do-svidaniya-igor-thank-you-for-nginx"
+      },
       {
         "type": "primary",
         "reliability": 0.95,
@@ -3513,24 +3376,6 @@
     "targetFacet": "capability"
   },
   {
-    "id": "redis--caused-->nosql_movement",
-    "fromEvent": "redis",
-    "toEvent": "nosql_movement",
-    "relationship": "caused",
-    "confidence": 0.8,
-    "evidence": "Redis was one of the founding examples of the NoSQL movement — a non-relational store optimized for a specific data model (in-memory key-value). It demonstrated that not every problem needs SQL.",
-    "sources": [
-      {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — cloud & devops"
-      }
-    ],
-    "contributedBy": "system",
-    "validated": true,
-    "scope": "world"
-  },
-  {
     "id": "redis--enabled-->kafka",
     "fromEvent": "redis",
     "toEvent": "kafka",
@@ -3626,12 +3471,13 @@
     "toEvent": "github_actions",
     "relationship": "caused",
     "confidence": 0.92,
-    "evidence": "GitHub created GitHub Actions as a built-in workflow and CI/CD platform triggered by events inside GitHub repositories.",
+    "evidence": "GitHub introduced Actions in 2018 to automate workflows triggered by events in its repositories, and announced built-in CI/CD for it in August 2019.",
+    "evidence_vi": "Năm 2018, GitHub giới thiệu Actions để tự động chạy các quy trình khi có sự kiện trong kho mã. Tháng 8/2019, GitHub công bố tính năng tích hợp và triển khai liên tục (CI/CD) ngay trong Actions.",
     "sources": [
       {
         "type": "official",
         "reliability": 0.95,
-        "citation": "The GitHub Blog, GitHub Actions now supports CI/CD: \"GitHub Actions is an API for cause and effect on GitHub: orchestrate any workflow, based on any event, while GitHub manages the execution\"",
+        "citation": "The GitHub Blog, 8 August 2019, GitHub Actions now supports CI/CD: \"Since we introduced GitHub Actions last year […] you want CI/CD! […] GitHub Actions is an API for cause and effect on GitHub: orchestrate any workflow, based on any event\"",
         "url": "https://blog.github.com/news-insights/product-news/github-actions-now-supports-ci-cd/"
       }
     ],
@@ -4159,7 +4005,7 @@
       {
         "type": "official",
         "reliability": 0.95,
-        "citation": "The Go Blog, Ten Years of Go: \"Every major cloud provider today uses core cloud infrastructure written in Go, such as Docker, Etcd, Istio, Kubernetes, Prometheus, and Terraform\"",
+        "citation": "The Go Blog, 8 November 2019, Go Turns 10: \"Every major cloud provider today uses core cloud infrastructure written in Go, such as Docker, Etcd, Istio, Kubernetes, Prometheus, and Terraform\"",
         "url": "https://go.dev/blog/10years"
       }
     ],
@@ -4228,6 +4074,7 @@
     "relationship": "enabled",
     "confidence": 0.82,
     "evidence": "Let's Encrypt was created to provide free, automated TLS certificates so websites across the World Wide Web can enable HTTPS.",
+    "evidence_vi": "Let's Encrypt ra đời để cấp chứng chỉ TLS miễn phí và tự động, giúp các trang trên khắp World Wide Web bật được HTTPS.",
     "sources": [
       {
         "type": "official",
@@ -4278,11 +4125,11 @@
     "targetFacet": "capability"
   },
   {
-    "id": "cloudflare--caused-->cloudflare_workers",
+    "id": "cloudflare--enabled-->cloudflare_workers",
     "fromEvent": "cloudflare",
     "toEvent": "cloudflare_workers",
-    "relationship": "caused",
-    "confidence": 0.92,
+    "relationship": "enabled",
+    "confidence": 0.82,
     "evidence": "Cloudflare built Cloudflare Workers on its existing edge network, enabling developers to deploy programmable JavaScript at the edge.",
     "sources": [
       {
@@ -4485,6 +4332,7 @@
     "relationship": "caused",
     "confidence": 0.92,
     "evidence": "GitHub developed GitHub Copilot in collaboration with OpenAI, powered by OpenAI Codex trained on public source code and integrated into developer editors.",
+    "evidence_vi": "GitHub phát triển GitHub Copilot cùng OpenAI. Copilot chạy bằng OpenAI Codex, mô hình được huấn luyện trên mã nguồn công khai, và nằm ngay trong trình soạn mã của lập trình viên.",
     "sources": [
       {
         "type": "official",
@@ -4516,12 +4364,13 @@
     "scope": "world"
   },
   {
-    "id": "chatgpt--accelerated-->github_copilot",
+    "id": "chatgpt--enabled-->github_copilot",
     "fromEvent": "chatgpt",
     "toEvent": "github_copilot",
-    "relationship": "accelerated",
-    "confidence": 0.68,
-    "evidence": "GitHub Copilot launched in 2021 as code completion. In March 2023 GitHub added Copilot Chat, which it says builds on the work done with ChatGPT.",
+    "relationship": "enabled",
+    "confidence": 0.7,
+    "evidence": "In March 2023 GitHub announced Copilot Chat, which it said builds on the work OpenAI and Microsoft had done with ChatGPT and the new Bing.",
+    "evidence_vi": "Tháng 3/2023, GitHub công bố Copilot Chat và cho biết tính năng này dựa trên những gì OpenAI và Microsoft đã làm với ChatGPT và Bing mới.",
     "sources": [
       {
         "type": "official",
@@ -4596,6 +4445,7 @@
     "relationship": "enabled",
     "confidence": 0.7,
     "evidence": "OpenAI scaled Kubernetes clusters to 7,500 nodes so that its machine learning research teams could run larger experiments without changing their code.",
+    "evidence_vi": "OpenAI mở rộng cụm Kubernetes lên 7.500 nút để các nhóm nghiên cứu học máy chạy được thí nghiệm lớn hơn mà không phải sửa mã.",
     "sources": [
       {
         "type": "official",
@@ -4609,17 +4459,18 @@
     "scope": "world"
   },
   {
-    "id": "relational_db--caused-->mysql",
+    "id": "relational_db--enabled-->mysql",
     "fromEvent": "relational_db",
     "toEvent": "mysql",
-    "relationship": "caused",
-    "confidence": 0.88,
-    "evidence": "MySQL implements Codd's relational model with a GPL license. It's the direct open-source operationalization of the relational concept, purpose-built for web applications.",
+    "relationship": "enabled",
+    "confidence": 0.82,
+    "evidence": "MySQL stores data in separate tables, as the relational model describes.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — databases"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "MySQL 8.4 Reference Manual, What is MySQL?: \"MySQL databases are relational. A relational database stores data in separate tables\"",
+        "url": "https://dev.mysql.com/doc/refman/8.4/en/what-is-mysql.html"
       }
     ],
     "contributedBy": "system",
@@ -4627,17 +4478,24 @@
     "scope": "world"
   },
   {
-    "id": "relational_db--caused-->sqlite",
+    "id": "relational_db--enabled-->sqlite",
     "fromEvent": "relational_db",
     "toEvent": "sqlite",
-    "relationship": "caused",
-    "confidence": 0.9,
-    "evidence": "SQLite is a relational database — it implements SQL, tables, joins, and ACID transactions. The relational model is its entire design foundation.",
+    "relationship": "enabled",
+    "confidence": 0.82,
+    "evidence": "SQLite is a small database that runs inside an application and stores its data with the relational model.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — databases"
+        "type": "academic",
+        "reliability": 0.95,
+        "citation": "Gaffney et al., SQLite: Past, Present, and Future, PVLDB 15, 2022: \"may prefer a custom data model over the relational data model SQLite provides\"",
+        "url": "https://www.vldb.org/pvldb/vol15/p3535-gaffney.pdf"
+      },
+      {
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "SQLite, About SQLite: \"SQLite is an in-process library that implements a self-contained, serverless, zero-configuration, transactional SQL database engine\"",
+        "url": "https://www.sqlite.org/about.html"
       }
     ],
     "contributedBy": "system",
@@ -4649,13 +4507,14 @@
     "fromEvent": "mysql",
     "toEvent": "vitess",
     "relationship": "caused",
-    "confidence": 0.92,
-    "evidence": "Vitess was built specifically to shard MySQL. YouTube's MySQL installation hit scaling limits; Vitess adds a transparent sharding layer without changing MySQL itself.",
+    "confidence": 0.9,
+    "evidence": "YouTube created Vitess in 2010 because its MySQL database could no longer keep up with the site's growth.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — databases"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Vitess documentation, History: \"Vitess was created in 2010 to solve the MySQL scalability challenges that the team at YouTube faced.\"",
+        "url": "https://vitess.io/docs/24.0/overview/history/"
       }
     ],
     "contributedBy": "system",
@@ -4663,17 +4522,24 @@
     "scope": "world"
   },
   {
-    "id": "vitess--caused-->planetscale",
+    "id": "vitess--enabled-->planetscale",
     "fromEvent": "vitess",
     "toEvent": "planetscale",
-    "relationship": "caused",
-    "confidence": 0.92,
-    "evidence": "PlanetScale is Vitess commercialized. Same team (Sugu Sougoumarane et al.) built PlanetScale as a managed Vitess SaaS with the Git branching workflow for schema changes.",
+    "relationship": "enabled",
+    "confidence": 0.85,
+    "evidence": "PlanetScale was founded in 2018 by people who created and maintained Vitess, and it offers managed Vitess databases.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — databases"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "PlanetScale documentation, Vitess: \"PlanetScale for Vitess brings you fully-managed Vitess clusters\"",
+        "url": "https://planetscale.com/docs/vitess"
+      },
+      {
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "PlanetScale, About: \"PlanetScale was founded in 2018 by the co-creators and maintainers of the Vitess open source project.\"",
+        "url": "https://planetscale.com/about"
       }
     ],
     "contributedBy": "system",
@@ -4681,17 +4547,18 @@
     "scope": "world"
   },
   {
-    "id": "postgresql--caused-->supabase",
+    "id": "postgresql--enabled-->supabase",
     "fromEvent": "postgresql",
     "toEvent": "supabase",
-    "relationship": "caused",
-    "confidence": 0.95,
-    "evidence": "Supabase is PostgreSQL with a developer-friendly layer: REST API via PostgREST, real-time via logical replication, auth via GoTrue. No Postgres → no Supabase.",
+    "relationship": "enabled",
+    "confidence": 0.85,
+    "evidence": "Supabase is built around Postgres and adds tools that make it easier to use.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — databases"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Supabase documentation, Architecture: \"Postgres is the core of Supabase.\"",
+        "url": "https://supabase.com/docs/guides/getting-started/architecture"
       }
     ],
     "contributedBy": "system",
@@ -4699,17 +4566,18 @@
     "scope": "world"
   },
   {
-    "id": "postgresql--caused-->timescaledb",
+    "id": "postgresql--enabled-->timescaledb",
     "fromEvent": "postgresql",
     "toEvent": "timescaledb",
-    "relationship": "caused",
-    "confidence": 0.95,
-    "evidence": "TimescaleDB is a PostgreSQL extension — it runs inside Postgres as a foreign data wrapper extension. No PostgreSQL → no TimescaleDB.",
+    "relationship": "enabled",
+    "confidence": 0.85,
+    "evidence": "TimescaleDB is an extension that runs inside PostgreSQL and is made for time-series data.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — databases"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Timescale blog, When Boring is Awesome: Building a Scalable Time-Series Database on PostgreSQL: \"TimescaleDB is engineered up from PostgreSQL (packaged as an extension)\"",
+        "url": "https://www.tigerdata.com/blog/when-boring-is-awesome-building-a-scalable-time-series-database-on-postgresql-2900ea453ee2"
       }
     ],
     "contributedBy": "system",
@@ -4717,17 +4585,18 @@
     "scope": "world"
   },
   {
-    "id": "postgresql--caused-->pgvector",
+    "id": "postgresql--enabled-->pgvector",
     "fromEvent": "postgresql",
     "toEvent": "pgvector",
-    "relationship": "caused",
-    "confidence": 0.95,
-    "evidence": "pgvector is a PostgreSQL extension that adds a VECTOR data type and similarity operators. It exists only inside PostgreSQL's extension ecosystem.",
+    "relationship": "enabled",
+    "confidence": 0.85,
+    "evidence": "pgvector is an extension that adds vector similarity search to Postgres.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — databases"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "pgvector, README: \"Open-source vector similarity search for Postgres\"",
+        "url": "https://github.com/pgvector/pgvector"
       }
     ],
     "contributedBy": "system",
@@ -4735,17 +4604,18 @@
     "scope": "world"
   },
   {
-    "id": "postgresql--caused-->neon",
+    "id": "postgresql--enabled-->neon",
     "fromEvent": "postgresql",
     "toEvent": "neon",
-    "relationship": "caused",
-    "confidence": 0.9,
-    "evidence": "Neon is serverless PostgreSQL — it uses Postgres's WAL protocol and storage API as the foundation, adding compute-storage separation on top.",
+    "relationship": "enabled",
+    "confidence": 0.85,
+    "evidence": "Neon offers Postgres as a serverless database by separating storage from compute.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — databases"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Neon blog, Hello World: \"experience serverless Postgres enabled by the separation of storage and compute\"",
+        "url": "https://neon.com/blog/hello-world"
       }
     ],
     "contributedBy": "system",
@@ -4789,53 +4659,18 @@
     "scope": "world"
   },
   {
-    "id": "nosql_movement--caused-->mongodb",
-    "fromEvent": "nosql_movement",
-    "toEvent": "mongodb",
-    "relationship": "caused",
-    "confidence": 0.88,
-    "evidence": "MongoDB is one of the flagship NoSQL databases — JSON documents, no schema, horizontal sharding. It was a central participant in defining what \"NoSQL\" meant practically.",
-    "sources": [
-      {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — databases"
-      }
-    ],
-    "contributedBy": "system",
-    "validated": true,
-    "scope": "world"
-  },
-  {
-    "id": "nosql_movement--caused-->dynamodb",
+    "id": "nosql_movement--accelerated-->dynamodb",
     "fromEvent": "nosql_movement",
     "toEvent": "dynamodb",
-    "relationship": "caused",
-    "confidence": 0.85,
-    "evidence": "DynamoDB is Amazon's NoSQL offering. Werner Vogels (Amazon CTO) cited the NoSQL movement and the \"Dynamo\" paper as the intellectual ancestors of DynamoDB.",
+    "relationship": "accelerated",
+    "confidence": 0.6,
+    "evidence": "Amazon's customers wanted a NoSQL database that could keep growing with them. Its earlier SimpleDB could not, so Amazon designed DynamoDB.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — databases"
-      }
-    ],
-    "contributedBy": "system",
-    "validated": true,
-    "scope": "world"
-  },
-  {
-    "id": "nosql_movement--caused-->firebase_rtdb",
-    "fromEvent": "nosql_movement",
-    "toEvent": "firebase_rtdb",
-    "relationship": "caused",
-    "confidence": 0.82,
-    "evidence": "Firebase Realtime Database is a NoSQL JSON tree synced via WebSockets. Its schema-less, document-oriented model is the NoSQL philosophy applied to real-time mobile apps.",
-    "sources": [
-      {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — databases"
+        "type": "primary",
+        "reliability": 0.95,
+        "citation": "Werner Vogels, 18 January 2012, Amazon DynamoDB: \"1) the most scalable NoSQL solution available and 2) predictable high performance, we realized our goals could not be met with the SimpleDB APIs\"",
+        "url": "https://www.allthingsdistributed.com/2012/01/amazon-dynamodb.html"
       }
     ],
     "contributedBy": "system",
@@ -4879,11 +4714,11 @@
     "scope": "world"
   },
   {
-    "id": "aws--caused-->dynamodb",
+    "id": "aws--enabled-->dynamodb",
     "fromEvent": "aws",
     "toEvent": "dynamodb",
-    "relationship": "caused",
-    "confidence": 0.92,
+    "relationship": "enabled",
+    "confidence": 0.82,
     "evidence": "Amazon launched DynamoDB in 2012 as a fully managed AWS NoSQL database service replicated synchronously across AWS Availability Zones.",
     "sources": [
       {
@@ -5080,60 +4915,6 @@
     "scope": "world"
   },
   {
-    "id": "transformer--caused-->pinecone",
-    "fromEvent": "transformer",
-    "toEvent": "pinecone",
-    "relationship": "caused",
-    "confidence": 0.88,
-    "evidence": "Pinecone exists because of Transformer embeddings. BERT, OpenAI text-embedding-ada-002, and every embedding model produces vectors that need a vector database. No transformers → no meaningful embedding use case → no vector DB market.",
-    "sources": [
-      {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — databases"
-      }
-    ],
-    "contributedBy": "system",
-    "validated": true,
-    "scope": "world"
-  },
-  {
-    "id": "transformer--caused-->weaviate",
-    "fromEvent": "transformer",
-    "toEvent": "weaviate",
-    "relationship": "caused",
-    "confidence": 0.88,
-    "evidence": "Same as transformer → pinecone. Weaviate was purpose-built for semantic search using Transformer-generated embeddings.",
-    "sources": [
-      {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — databases"
-      }
-    ],
-    "contributedBy": "system",
-    "validated": true,
-    "scope": "world"
-  },
-  {
-    "id": "transformer--caused-->pgvector",
-    "fromEvent": "transformer",
-    "toEvent": "pgvector",
-    "relationship": "caused",
-    "confidence": 0.9,
-    "evidence": "pgvector was created in 2021 specifically to store OpenAI and BERT embeddings inside PostgreSQL. The Transformer-powered embedding ecosystem created the demand.",
-    "sources": [
-      {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — databases"
-      }
-    ],
-    "contributedBy": "system",
-    "validated": true,
-    "scope": "world"
-  },
-  {
     "id": "pinecone--enabled-->langchain",
     "fromEvent": "pinecone",
     "toEvent": "langchain",
@@ -5189,17 +4970,18 @@
     "scope": "world"
   },
   {
-    "id": "python--caused-->sqlalchemy",
+    "id": "python--enabled-->sqlalchemy",
     "fromEvent": "python",
     "toEvent": "sqlalchemy",
-    "relationship": "caused",
-    "confidence": 0.95,
-    "evidence": "SQLAlchemy is a Python library — it requires Python as the host language. The tool exists to make SQL database access Pythonic.",
+    "relationship": "enabled",
+    "confidence": 0.85,
+    "evidence": "SQLAlchemy is a library that lets Python programs work with SQL databases.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — databases"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "SQLAlchemy: \"SQLAlchemy is the Python SQL toolkit and Object Relational Mapper\"",
+        "url": "https://www.sqlalchemy.org/"
       }
     ],
     "contributedBy": "system",
@@ -5315,17 +5097,18 @@
     "scope": "world"
   },
   {
-    "id": "relational_db--caused-->flyway",
+    "id": "relational_db--enabled-->flyway",
     "fromEvent": "relational_db",
     "toEvent": "flyway",
-    "relationship": "caused",
-    "confidence": 0.88,
-    "evidence": "Flyway exists to manage relational database schema migrations. The relational model's schema-ful nature (tables, columns, constraints) is what needs versioning and migration.",
+    "relationship": "enabled",
+    "confidence": 0.78,
+    "evidence": "Flyway manages changes to the structure of relational databases such as MySQL and PostgreSQL.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — databases"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Flyway, README: \"Evolve your database schema easily and reliably across all your instances. […] Supports 50+ DBMS, including: Oracle, SQL Server, MySQL, PostgreSQL\"",
+        "url": "https://github.com/flyway/flyway"
       }
     ],
     "contributedBy": "system",
@@ -5369,18 +5152,24 @@
     "scope": "world"
   },
   {
-    "id": "firebase_rtdb--caused-->firebase",
+    "id": "firebase_rtdb--enabled-->firebase",
     "fromEvent": "firebase_rtdb",
     "toEvent": "firebase",
-    "relationship": "caused",
-    "confidence": 0.88,
-    "evidence": "Firebase's first product was the Realtime Database. Google bought the company in 2014, and Firebase continued as a set of backend services and app development platforms.",
+    "relationship": "enabled",
+    "confidence": 0.8,
+    "evidence": "Firebase's first product was the Realtime Database, opened to the public in April 2012. Google bought the company in 2014, and in 2016 Firebase expanded into a unified app platform.",
     "sources": [
       {
         "type": "wikipedia",
         "reliability": 0.85,
         "citation": "Wikipedia, Firebase: \"Firebase's first product was the Firebase Realtime Database, an API that synchronizes application data across iOS, Android, and Web devices\"",
         "url": "https://en.wikipedia.org/wiki/Firebase"
+      },
+      {
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "James Tamplin, The Firebase Blog, 18 May 2016: \"Firebase is expanding to become a unified app platform for Android, iOS and mobile web development.\"",
+        "url": "https://firebase.blog/posts/2016/05/firebase-expands-to-become-unified-app-platform/"
       }
     ],
     "contributedBy": "system",
@@ -5522,6 +5311,7 @@
     "relationship": "enabled",
     "confidence": 0.82,
     "evidence": "AlexNet was trained on two NVIDIA GPUs using CUDA and won the 2012 ImageNet competition.",
+    "evidence_vi": "AlexNet được huấn luyện trên hai GPU NVIDIA bằng CUDA và thắng cuộc thi ImageNet năm 2012.",
     "sources": [
       {
         "type": "official",
@@ -5541,6 +5331,7 @@
     "relationship": "enabled",
     "confidence": 0.78,
     "evidence": "TensorFlow runs its computations on NVIDIA graphics processors through CUDA extensions.",
+    "evidence_vi": "TensorFlow chạy các phép tính trên bộ xử lý đồ hoạ NVIDIA nhờ các phần mở rộng CUDA.",
     "sources": [
       {
         "type": "wikipedia",
@@ -5560,6 +5351,7 @@
     "relationship": "enabled",
     "confidence": 0.82,
     "evidence": "PyTorch runs tensor operations on NVIDIA graphics processors through its torch.cuda package.",
+    "evidence_vi": "PyTorch chạy các phép tính tensor trên bộ xử lý đồ hoạ NVIDIA qua gói torch.cuda.",
     "sources": [
       {
         "type": "official",
@@ -5609,17 +5401,18 @@
     "scope": "world"
   },
   {
-    "id": "python--caused-->scikit_learn",
+    "id": "python--enabled-->scikit_learn",
     "fromEvent": "python",
     "toEvent": "scikit_learn",
-    "relationship": "caused",
-    "confidence": 0.95,
-    "evidence": "scikit-learn is a Python library — it requires Python as its host. Python's scientific computing ecosystem (NumPy, SciPy) provided the numerical foundation scikit-learn builds on.",
+    "relationship": "enabled",
+    "confidence": 0.85,
+    "evidence": "scikit-learn is a machine learning library for Python.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — AI tooling"
+        "type": "academic",
+        "reliability": 0.95,
+        "citation": "Pedregosa et al., Scikit-learn: Machine Learning in Python, JMLR 12, 2011: \"Scikit-learn is a Python module integrating a wide range of state-of-the-art machine learning algorithms\"",
+        "url": "https://jmlr.org/papers/v12/pedregosa11a.html"
       }
     ],
     "contributedBy": "system",
@@ -5681,58 +5474,24 @@
     "scope": "world"
   },
   {
-    "id": "pytorch--accelerated-->tensorflow",
-    "fromEvent": "pytorch",
-    "toEvent": "tensorflow",
-    "relationship": "accelerated",
-    "confidence": 0.64,
-    "evidence": "TensorFlow lost ground to PyTorch among researchers, and in 2019 its team answered with TensorFlow 2.0, a new major version.",
-    "sources": [
-      {
-        "type": "wikipedia",
-        "reliability": 0.85,
-        "citation": "Wikipedia, TensorFlow: \"As TensorFlow's market share […] was declining to the advantage of PyTorch […] the TensorFlow Team announced a release of a new major version\"",
-        "url": "https://en.wikipedia.org/wiki/TensorFlow"
-      }
-    ],
-    "contributedBy": "system",
-    "validated": true,
-    "scope": "world",
-    "targetFacet": "evolution"
-  },
-  {
-    "id": "transformer--accelerated-->pytorch",
-    "fromEvent": "transformer",
-    "toEvent": "pytorch",
-    "relationship": "accelerated",
-    "confidence": 0.68,
-    "evidence": "PyTorch 2.0, released in March 2023, added a faster implementation of its Transformer API to make training and deploying Transformer models more affordable.",
-    "sources": [
-      {
-        "type": "official",
-        "reliability": 0.95,
-        "citation": "PyTorch Blog, 15 March 2023, PyTorch 2.0 release: \"our goal is to make training and deployment of state-of-the-art Transformer models affordable across the industry\"",
-        "url": "https://pytorch.org/blog/pytorch-2-0-release/"
-      }
-    ],
-    "contributedBy": "system",
-    "validated": true,
-    "scope": "world",
-    "targetFacet": "capability"
-  },
-  {
     "id": "bert--caused-->transformers_lib",
     "fromEvent": "bert",
     "toEvent": "transformers_lib",
     "relationship": "caused",
-    "confidence": 0.92,
-    "evidence": "Hugging Face's Transformers library began in 2018 as pytorch-pretrained-bert, a PyTorch reimplementation of Google's BERT, and then grew to cover other Transformer models.",
+    "confidence": 0.9,
+    "evidence": "Hugging Face's Transformers library began in 2018 as pytorch-pretrained-bert, a PyTorch reimplementation of Google's BERT. By version 2.0 in September 2019 it was called Transformers and covered other models such as GPT-2 and RoBERTa.",
     "sources": [
       {
         "type": "official",
         "reliability": 0.95,
         "citation": "PyPI, pytorch-pretrained-bert 0.6.2: \"This repository contains op-for-op PyTorch reimplementations, pre-trained models and fine-tuning examples for: Google's BERT model\"",
         "url": "https://pypi.org/project/pytorch-pretrained-bert/"
+      },
+      {
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Hugging Face, Transformers 2.0.0 README: \"Transformers (formerly known as pytorch-transformers and pytorch-pretrained-bert) provides state-of-the-art general-purpose architectures\"",
+        "url": "https://github.com/huggingface/transformers/blob/v2.0.0/README.md"
       }
     ],
     "contributedBy": "system",
@@ -5782,12 +5541,13 @@
     "scope": "world"
   },
   {
-    "id": "gpt3--caused-->openai_api",
+    "id": "gpt3--enabled-->openai_api",
     "fromEvent": "gpt3",
     "toEvent": "openai_api",
-    "relationship": "caused",
-    "confidence": 0.92,
+    "relationship": "enabled",
+    "confidence": 0.82,
     "evidence": "OpenAI launched the OpenAI API in 2020 as a general-purpose interface to its new AI models, powered initially by models from the GPT-3 family.",
+    "evidence_vi": "Năm 2020, OpenAI ra mắt OpenAI API, một giao diện chung để các ứng dụng dùng những mô hình AI mới của hãng. Ban đầu API chạy bằng các mô hình thuộc dòng GPT-3.",
     "sources": [
       {
         "type": "primary",
@@ -5801,17 +5561,18 @@
     "scope": "world"
   },
   {
-    "id": "openai_api--caused-->langchain",
+    "id": "openai_api--enabled-->langchain",
     "fromEvent": "openai_api",
     "toEvent": "langchain",
-    "relationship": "caused",
-    "confidence": 0.9,
-    "evidence": "LangChain was created to orchestrate OpenAI API calls. Harrison Chase built it to chain GPT-3 calls with tools and memory. No OpenAI API → no original LangChain use case.",
+    "relationship": "enabled",
+    "confidence": 0.75,
+    "evidence": "LangChain's first README, from October 2022, already used OpenAI's models in its examples.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — AI tooling"
+        "type": "primary",
+        "reliability": 0.95,
+        "citation": "LangChain, README of the first commit, 24 October 2022: \"from langchain import OpenAI, LLMMathChain\"",
+        "url": "https://raw.githubusercontent.com/langchain-ai/langchain/18aeb720126a68201c7e3b5a617139c27c779496/README.md"
       }
     ],
     "contributedBy": "system",
@@ -5825,6 +5586,7 @@
     "relationship": "enabled",
     "confidence": 0.75,
     "evidence": "Prompts that customers sent to the OpenAI API were used to train InstructGPT, and ChatGPT was then trained with the same method, reinforcement learning from human feedback.",
+    "evidence_vi": "OpenAI dùng những yêu cầu khách hàng gửi qua API để huấn luyện InstructGPT. Sau đó ChatGPT được huấn luyện bằng cùng phương pháp: học tăng cường từ phản hồi của con người.",
     "sources": [
       {
         "type": "primary",
@@ -5887,6 +5649,7 @@
     "relationship": "enabled",
     "confidence": 0.82,
     "evidence": "Meta's original RAG architecture combines a dense neural retriever with a Transformer sequence-to-sequence generator (BART).",
+    "evidence_vi": "Hệ thống RAG ban đầu của Meta có hai phần: một mạng nơ-ron tìm tài liệu liên quan, và BART, một mô hình Transformer, dựa vào tài liệu tìm được để tạo văn bản.",
     "sources": [
       {
         "type": "official",
@@ -5930,25 +5693,6 @@
         "type": "demo-seed",
         "reliability": 0.9,
         "citation": "Causari curated baseline — AI tooling"
-      }
-    ],
-    "contributedBy": "system",
-    "validated": true,
-    "scope": "world"
-  },
-  {
-    "id": "dalle--inspired-->stable_diffusion",
-    "fromEvent": "dalle",
-    "toEvent": "stable_diffusion",
-    "relationship": "inspired",
-    "confidence": 0.55,
-    "evidence": "Stability AI's launch post says Stable Diffusion combines latent diffusion with insights from other models, including DALL·E 2, the successor to the 2021 DALL·E.",
-    "sources": [
-      {
-        "type": "primary",
-        "reliability": 0.95,
-        "citation": "Stability AI, August 2022, Stable Diffusion launch announcement: \"widely used latent diffusion model combined with insights from the conditional diffusion models by […] Dall-E 2 by Open AI\"",
-        "url": "https://stability.ai/news/stable-diffusion-announcement"
       }
     ],
     "contributedBy": "system",
@@ -6089,6 +5833,7 @@
     "relationship": "enabled",
     "confidence": 0.82,
     "evidence": "vLLM implements its LLM model executor on top of PyTorch and Hugging Face Transformers.",
+    "evidence_vi": "vLLM dùng PyTorch và thư viện Transformers của Hugging Face để chạy các mô hình ngôn ngữ lớn.",
     "sources": [
       {
         "type": "academic",
@@ -6102,38 +5847,18 @@
     "scope": "world"
   },
   {
-    "id": "llama_meta--accelerated-->vllm",
-    "fromEvent": "llama_meta",
-    "toEvent": "vllm",
-    "relationship": "accelerated",
-    "confidence": 0.62,
-    "evidence": "vLLM's launch post says that from April 2023 it served the most popular open models in LMSYS's public chatbot demos, LLaMA among them, as their traffic outgrew the earlier backend.",
-    "sources": [
-      {
-        "type": "official",
-        "reliability": 0.95,
-        "citation": "vLLM Blog, 20 June 2023, vLLM: Easy, Fast, and Cheap LLM Serving with PagedAttention: \"the most popular models such as Vicuna, Koala, and LLaMA, have all been successfully served using the FastChat-vLLM integration\"",
-        "url": "https://vllm.ai/blog/2023-06-20-vllm"
-      }
-    ],
-    "contributedBy": "system",
-    "validated": true,
-    "scope": "world",
-    "targetFacet": "adoption"
-  },
-  {
     "id": "llama_meta--enabled-->ollama",
     "fromEvent": "llama_meta",
     "toEvent": "ollama",
     "relationship": "enabled",
-    "confidence": 0.78,
-    "evidence": "Ollama lets people download open-weight language models, such as Meta's Llama, and run them on their own computers.",
+    "confidence": 0.75,
+    "evidence": "In July 2023, Ollama's quickstart showed how to run Llama 2, Meta's newly released open model, on the user's own computer.",
     "sources": [
       {
-        "type": "wikipedia",
-        "reliability": 0.85,
-        "citation": "Wikipedia, Ollama: \"The project became associated with the growth of local large language model software, allowing users to download and run models such as Llama\"",
-        "url": "https://en.wikipedia.org/wiki/Ollama"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Ollama, version 0.0.10 README, quickstart: \"To run and chat with Llama 2, the new model by Meta\"",
+        "url": "https://github.com/ollama/ollama/blob/v0.0.10/README.md"
       }
     ],
     "contributedBy": "system",
@@ -6165,6 +5890,7 @@
     "relationship": "enabled",
     "confidence": 0.78,
     "evidence": "Meta's Llama models use an autoregressive, decoder-only Transformer architecture, like GPT-3.",
+    "evidence_vi": "Các mô hình Llama của Meta dùng kiến trúc Transformer tự hồi quy, chỉ có phần giải mã, giống GPT-3.",
     "sources": [
       {
         "type": "wikipedia",
@@ -6178,17 +5904,18 @@
     "scope": "world"
   },
   {
-    "id": "vscode--caused-->cursor_ide",
+    "id": "vscode--enabled-->cursor_ide",
     "fromEvent": "vscode",
     "toEvent": "cursor_ide",
-    "relationship": "caused",
-    "confidence": 0.92,
-    "evidence": "Cursor is a VS Code fork — it shares VS Code's extension ecosystem, settings, and keybindings. The fork was chosen to inherit VS Code's 70% market share and extension library.",
+    "relationship": "enabled",
+    "confidence": 0.85,
+    "evidence": "Cursor is based on the code of VS Code, Microsoft's open-source editor, with AI tools added.",
     "sources": [
       {
-        "type": "demo-seed",
+        "type": "news",
         "reliability": 0.9,
-        "citation": "Causari curated baseline — AI tooling"
+        "citation": "TechCrunch, 11 October 2023, Anysphere raises $8M from OpenAI to build an AI-powered IDE: \"Cursor, which is a fork of VS Code, Microsoft's open source code editor, packs AI-powered tools\"",
+        "url": "https://techcrunch.com/2023/10/11/anysphere-raises-8m-from-openai-to-build-an-ai-powered-ide/"
       }
     ],
     "contributedBy": "system",
@@ -6201,12 +5928,13 @@
     "toEvent": "cursor_ide",
     "relationship": "inspired",
     "confidence": 0.68,
-    "evidence": "Cursor's founders say that trying the early beta of GitHub Copilot in 2021 was the first moment that drew them to building AI tools for programmers.",
+    "evidence": "Cursor's founders say the early beta of GitHub Copilot, out in 2021, was the first moment AI's gains felt concrete to them, and one of the reasons they began tinkering with tools for programmers.",
+    "evidence_vi": "Nhóm sáng lập Cursor kể rằng lần đầu họ thấy rõ AI đã tiến bộ đến đâu là khi dùng thử bản beta của GitHub Copilot năm 2021. Trải nghiệm đó là một trong những lý do họ bắt đầu thử làm công cụ cho lập trình viên.",
     "sources": [
       {
         "type": "primary",
         "reliability": 0.95,
-        "citation": "Michael Truell, co-founder of Cursor, in Lex Fridman Podcast #447 (transcript): \"Because of Copilot […] we had been tinkering around with tools for programmers\"",
+        "citation": "Michael Truell, co-founder of Cursor, in Lex Fridman Podcast #447 (transcript): \"Because of Copilot, because of scaling odds, because of our prior interest in the technology, we had been tinkering around with tools for programmers\"",
         "url": "https://lexfridman.com/cursor-team-transcript/"
       }
     ],
@@ -6220,8 +5948,15 @@
     "toEvent": "cursor_ide",
     "relationship": "enabled",
     "confidence": 0.7,
-    "evidence": "Cursor's founders say that early access to OpenAI's GPT-4 at the end of 2022 was the moment that convinced them to build a new kind of programming environment.",
+    "evidence": "Trying GPT-4 at the end of 2022 helped convince Cursor's founders to build a new kind of programming tool. By October 2023 Cursor used OpenAI's models to write code from a prompt.",
+    "evidence_vi": "Việc được dùng thử GPT-4 cuối năm 2022 góp phần khiến nhóm sáng lập Cursor quyết định làm một công cụ lập trình kiểu mới. Tới tháng 10/2023, Cursor dùng mô hình của OpenAI để viết mã theo yêu cầu.",
     "sources": [
+      {
+        "type": "news",
+        "reliability": 0.9,
+        "citation": "TechCrunch, 11 October 2023, Anysphere raises $8M from OpenAI to build an AI-powered IDE: \"Cursor also features generative AI capabilities powered by OpenAI models, namely the ability to generate code from a prompt.\"",
+        "url": "https://techcrunch.com/2023/10/11/anysphere-raises-8m-from-openai-to-build-an-ai-powered-ide/"
+      },
       {
         "type": "primary",
         "reliability": 0.95,
@@ -6234,17 +5969,18 @@
     "scope": "world"
   },
   {
-    "id": "transformer--caused-->whisper",
+    "id": "transformer--enabled-->whisper",
     "fromEvent": "transformer",
     "toEvent": "whisper",
-    "relationship": "caused",
-    "confidence": 0.92,
-    "evidence": "Whisper is a Transformer encoder-decoder model — Transformer applied to audio spectrograms. The architecture is identical to the text Transformer; the input modality changed.",
+    "relationship": "enabled",
+    "confidence": 0.85,
+    "evidence": "OpenAI's speech recognition model Whisper is an encoder-decoder Transformer.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — AI tooling"
+        "type": "primary",
+        "reliability": 0.95,
+        "citation": "OpenAI, Introducing Whisper: \"The Whisper architecture is a simple end-to-end approach, implemented as an encoder-decoder Transformer.\"",
+        "url": "https://openai.com/index/whisper/"
       }
     ],
     "contributedBy": "system",
@@ -6252,17 +5988,18 @@
     "scope": "world"
   },
   {
-    "id": "python--caused-->ray",
+    "id": "python--enabled-->ray",
     "fromEvent": "python",
     "toEvent": "ray",
-    "relationship": "caused",
-    "confidence": 0.88,
-    "evidence": "Ray is a Python library. Distributed Python functions with `@ray.remote`. The entire Ray API is Python-first; other language bindings came later as thin wrappers.",
+    "relationship": "enabled",
+    "confidence": 0.82,
+    "evidence": "Ray lets Python and AI programs run across many machines.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — AI tooling"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Ray, README: \"Ray is a unified framework for scaling AI and Python applications.\"",
+        "url": "https://github.com/ray-project/ray"
       }
     ],
     "contributedBy": "system",
@@ -6294,6 +6031,7 @@
     "relationship": "accelerated",
     "confidence": 0.68,
     "evidence": "In 2020 AWS and Facebook released TorchServe, a model server that lets developers put trained PyTorch models into production without writing custom code.",
+    "evidence_vi": "Năm 2020, AWS và Facebook phát hành TorchServe, máy chủ mô hình giúp lập trình viên đưa mô hình PyTorch đã huấn luyện vào vận hành mà không phải viết mã riêng.",
     "sources": [
       {
         "type": "official",
@@ -6306,6 +6044,27 @@
     "validated": true,
     "scope": "world",
     "targetFacet": "ecosystem"
+  },
+  {
+    "id": "pytorch--accelerated-->transformer",
+    "fromEvent": "pytorch",
+    "toEvent": "transformer",
+    "relationship": "accelerated",
+    "confidence": 0.65,
+    "evidence": "PyTorch 2.0, released in March 2023, greatly sped up training for Transformer models.",
+    "evidence_vi": "PyTorch 2.0, ra mắt tháng 3/2023, giúp huấn luyện các mô hình Transformer nhanh hơn nhiều.",
+    "sources": [
+      {
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "PyTorch Blog, 15 March 2023, PyTorch 2.0 release: \"We have achieved major speedups for training transformer models and in particular large language models\"",
+        "url": "https://pytorch.org/blog/pytorch-2-0-release/"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "targetFacet": "capability"
   },
   {
     "id": "langchain--inspired-->mcp_protocol",
@@ -6381,17 +6140,18 @@
     "targetFacet": "adoption"
   },
   {
-    "id": "ssl_tls--caused-->letsencrypt",
+    "id": "ssl_tls--enabled-->letsencrypt",
     "fromEvent": "ssl_tls",
     "toEvent": "letsencrypt",
-    "relationship": "caused",
-    "confidence": 0.95,
-    "evidence": "Let's Encrypt issues TLS certificates. The whole premise is providing SSL/TLS more easily. No TLS protocol → no Let's Encrypt.",
+    "relationship": "enabled",
+    "confidence": 0.85,
+    "evidence": "Let's Encrypt gives websites free certificates so that they can turn on HTTPS, which runs on TLS.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — security"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Let's Encrypt, About: \"We give people the digital certificates they need in order to enable HTTPS (SSL/TLS) for websites, for free\"",
+        "url": "https://letsencrypt.org/about/"
       }
     ],
     "contributedBy": "system",
@@ -6471,17 +6231,18 @@
     "scope": "world"
   },
   {
-    "id": "oauth--caused-->oidc",
+    "id": "oauth--enabled-->oidc",
     "fromEvent": "oauth",
     "toEvent": "oidc",
-    "relationship": "caused",
-    "confidence": 0.95,
-    "evidence": "OIDC is an identity layer built on top of OAuth 2.0. OAuth handles authorization; OIDC adds the \"who is this user?\" layer. No OAuth 2.0 → no OIDC.",
+    "relationship": "enabled",
+    "confidence": 0.85,
+    "evidence": "OpenID Connect is built on OAuth 2.0 and adds a way for an app to know who has signed in.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — security"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "OpenID Foundation, How OpenID Connect Works: \"OpenID Connect is an interoperable authentication protocol based on the OAuth 2.0 framework of specifications\"",
+        "url": "https://openid.net/developers/how-connect-works/"
       }
     ],
     "contributedBy": "system",
@@ -6543,17 +6304,18 @@
     "scope": "world"
   },
   {
-    "id": "saml--caused-->okta",
+    "id": "saml--enabled-->okta",
     "fromEvent": "saml",
     "toEvent": "okta",
-    "relationship": "caused",
-    "confidence": 0.85,
-    "evidence": "Okta was built to make SAML SSO manageable. Enterprise apps all required SAML integration; Okta became the hub that handled SAML for every SaaS vendor without individual IT configuration.",
+    "relationship": "enabled",
+    "confidence": 0.7,
+    "evidence": "Okta signs people in to their company apps, and SAML is one of the standards it uses to do so.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — security"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Okta Help Center, Single Sign-On: \"For apps that support federated SSO through SAML, OIDC, or any other proprietary authentication protocol, Okta establishes a secure connection with a user's browser\"",
+        "url": "https://help.okta.com/en-us/content/topics/apps/apps-about-sso.htm"
       }
     ],
     "contributedBy": "system",
@@ -6599,13 +6361,20 @@
     "targetFacet": "capability"
   },
   {
-    "id": "internet--caused-->gdpr",
+    "id": "internet--accelerated-->gdpr",
     "fromEvent": "internet",
     "toEvent": "gdpr",
-    "relationship": "caused",
-    "confidence": 0.85,
-    "evidence": "Rapid technological developments and globalization enabled private companies and public authorities to collect and share personal data at unprecedented scale, motivating the EU to enact GDPR.",
+    "relationship": "accelerated",
+    "confidence": 0.65,
+    "evidence": "The GDPR replaced a 1995 directive. Among its reasons it names public worry about the risks of online activity and the unprecedented scale at which technology lets personal data be used.",
+    "evidence_vi": "GDPR thay cho một chỉ thị năm 1995. Trong các lý do, luật nêu nỗi lo của người dân về rủi ro khi hoạt động trên mạng, và việc công nghệ cho phép dùng dữ liệu cá nhân ở quy mô chưa từng có.",
     "sources": [
+      {
+        "type": "primary",
+        "reliability": 0.95,
+        "citation": "GDPR, Recital 9: \"a widespread public perception that there are significant risks to the protection of natural persons, in particular with regard to online activity\"",
+        "url": "https://gdpr-info.eu/recitals/no-9/"
+      },
       {
         "type": "primary",
         "reliability": 0.95,
@@ -6734,8 +6503,14 @@
     "toEvent": "dependabot",
     "relationship": "enabled",
     "confidence": 0.75,
-    "evidence": "Dependabot alerts are based on the GitHub Advisory Database, which imports advisories from the National Vulnerability Database together with their CVE records.",
+    "evidence": "Dependabot sends alerts from the GitHub Advisory Database. That database takes in advisories from the National Vulnerability Database, and those link to their CVE records.",
     "sources": [
+      {
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "GitHub Docs, Dependabot alerts: \"Dependabot scans your repository's default branch and sends alerts when: A new vulnerability is added to the GitHub Advisory Database\"",
+        "url": "https://docs.github.com/en/code-security/dependabot/dependabot-alerts/about-dependabot-alerts"
+      },
       {
         "type": "official",
         "reliability": 0.95,
@@ -6862,36 +6637,40 @@
     "fromEvent": "kubernetes",
     "toEvent": "hashicorp_sentinel",
     "relationship": "enabled",
-    "confidence": 0.85,
-    "evidence": "OPA Gatekeeper runs as a Kubernetes admission controller — it enforces policies on every resource creation request. Kubernetes's admission webhook API is what makes policy-as-code enforceable at the cluster level.",
+    "confidence": 0.75,
+    "evidence": "In Kubernetes, Open Policy Agent can check company rules at the moment something is deployed and reject what breaks them.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — security"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Open Policy Agent documentation, OPA for Kubernetes Admission Control: \"In Kubernetes, Admission Controllers enforce policies on objects during create, update, and delete operations. […] by deploying OPA as an admission controller you can\"",
+        "url": "https://www.openpolicyagent.org/docs/kubernetes"
       }
     ],
     "contributedBy": "system",
     "validated": true,
-    "scope": "world"
+    "scope": "world",
+    "targetFacet": "capability"
   },
   {
-    "id": "terraform--caused-->hashicorp_sentinel",
+    "id": "terraform--enabled-->hashicorp_sentinel",
     "fromEvent": "terraform",
     "toEvent": "hashicorp_sentinel",
-    "relationship": "caused",
-    "confidence": 0.9,
-    "evidence": "HashiCorp Sentinel is the policy engine for Terraform Enterprise/Cloud. Sentinel policies enforce compliance on Terraform plans before `apply`. HashiCorp built Sentinel specifically for Terraform governance.",
+    "relationship": "enabled",
+    "confidence": 0.82,
+    "evidence": "Sentinel checks Terraform's plans against company rules before any infrastructure is changed.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — security"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "HashiCorp Sentinel documentation, Terraform: \"HCP Terraform and Terraform Enterprise use Sentinel to enforce policy on Terraform configurations, states, and plans.\"",
+        "url": "https://developer.hashicorp.com/sentinel/docs/terraform"
       }
     ],
     "contributedBy": "system",
     "validated": true,
-    "scope": "world"
+    "scope": "world",
+    "targetFacet": "capability"
   },
   {
     "id": "vault--accelerated-->kubernetes",
@@ -6991,7 +6770,8 @@
     "toEvent": "owasp",
     "relationship": "enabled",
     "confidence": 0.75,
-    "evidence": "The Web made browser-based applications widespread, and OWASP's Top 10 ranks the most critical security risks to those applications.",
+    "evidence": "OWASP's Top 10 is a standard list of the most critical security risks to applications built for the Web.",
+    "evidence_vi": "OWASP Top 10 là danh sách chuẩn về những rủi ro bảo mật nghiêm trọng nhất đối với ứng dụng web.",
     "sources": [
       {
         "type": "official",
@@ -7005,17 +6785,18 @@
     "scope": "world"
   },
   {
-    "id": "web--caused-->cors",
+    "id": "web--enabled-->cors",
     "fromEvent": "web",
     "toEvent": "cors",
-    "relationship": "caused",
-    "confidence": 0.92,
-    "evidence": "CORS is a browser mechanism for web cross-origin requests. It exists because the web's same-origin policy needed a controlled relaxation mechanism for legitimate cross-origin APIs.",
+    "relationship": "enabled",
+    "confidence": 0.82,
+    "evidence": "CORS lets a server tell browsers which other sites may read its responses.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — security"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "MDN Web Docs, Cross-Origin Resource Sharing (CORS): \"The CORS mechanism supports secure cross-origin requests and data transfers between browsers and servers.\"",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CORS"
       }
     ],
     "contributedBy": "system",
@@ -7113,17 +6894,18 @@
     "scope": "world"
   },
   {
-    "id": "iphone--caused-->app_store",
+    "id": "iphone--enabled-->app_store",
     "fromEvent": "iphone",
     "toEvent": "app_store",
-    "relationship": "caused",
-    "confidence": 0.92,
-    "evidence": "Apple launched the App Store in July 2008 as a platform for distributing third-party applications wirelessly onto the iPhone.",
+    "relationship": "enabled",
+    "confidence": 0.82,
+    "evidence": "Apple opened the App Store in July 2008 so that developers could sell and send their apps wirelessly to iPhones running the new iPhone 2.0 software.",
+    "evidence_vi": "Tháng 7/2008, Apple mở App Store để lập trình viên bán ứng dụng và gửi thẳng qua mạng không dây tới những chiếc iPhone chạy phần mềm iPhone 2.0.",
     "sources": [
       {
         "type": "official",
         "reliability": 0.95,
-        "citation": "Apple Newsroom, iPhone 3G on Sale Tomorrow (2008): \"These apps will be available on Apple's revolutionary new App Store, enabling customers to wirelessly download them directly onto their iPhones\"",
+        "citation": "Apple Newsroom, 10 July 2008, iPhone 3G on Sale Tomorrow: \"iPhone represents a new software platform for developers, combining […] a breakthrough way for developers to wirelessly sell and distribute their applications right onto every iPhone\"",
         "url": "https://www.apple.com/newsroom/2008/07/10iPhone-3G-on-Sale-Tomorrow/"
       }
     ],
@@ -7137,7 +6919,8 @@
     "toEvent": "android",
     "relationship": "inspired",
     "confidence": 0.62,
-    "evidence": "An early Android prototype looked like a BlackBerry, with no touchscreen. After Apple's iPhone arrived in 2007, the team redesigned it around touchscreens.",
+    "evidence": "An early Android prototype looked like a BlackBerry, with no touchscreen. The arrival of the iPhone in 2007 sent the team back to the drawing board, and Google changed Android's specification to support touchscreens.",
+    "evidence_vi": "Một nguyên mẫu Android ban đầu trông giống BlackBerry và không có màn hình cảm ứng. Khi iPhone ra mắt năm 2007, nhóm làm Android phải thiết kế lại, và Google sửa bản đặc tả của Android để hỗ trợ màn hình cảm ứng.",
     "sources": [
       {
         "type": "wikipedia",
@@ -7188,18 +6971,24 @@
     "scope": "world"
   },
   {
-    "id": "android--caused-->google_play",
+    "id": "android--enabled-->google_play",
     "fromEvent": "android",
     "toEvent": "google_play",
-    "relationship": "caused",
-    "confidence": 0.92,
-    "evidence": "Google created Android Market (later rebranded as Google Play) as the content and app distribution system for Android-powered devices.",
+    "relationship": "enabled",
+    "confidence": 0.82,
+    "evidence": "Google announced Android Market in August 2008 to help people find and install apps on Android devices. In March 2012 it became part of Google Play.",
     "sources": [
       {
         "type": "official",
         "reliability": 0.95,
         "citation": "Android Developers Blog, Android Market (2008): \"Android Market—an open content distribution system that will help end users find, purchase, download and install various types of content on their Android-powered devices.\"",
         "url": "https://android-developers.googleblog.com/2008/08/android-market-user-driven-content.html"
+      },
+      {
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Official Google Blog, 6 March 2012, Introducing Google Play: \"Starting today, Android Market, Google Music and the Google eBookstore will become part of Google Play.\"",
+        "url": "https://googleblog.blogspot.com/2012/03/introducing-google-play-all-your.html"
       }
     ],
     "contributedBy": "system",
@@ -7344,17 +7133,18 @@
     "scope": "world"
   },
   {
-    "id": "react_native--caused-->expo",
+    "id": "react_native--enabled-->expo",
     "fromEvent": "react_native",
     "toEvent": "expo",
-    "relationship": "caused",
-    "confidence": 0.95,
-    "evidence": "Expo is a platform built on React Native. No React Native → no Expo. Expo's entire purpose is to make React Native easier.",
+    "relationship": "enabled",
+    "confidence": 0.85,
+    "evidence": "Expo is a framework that makes React Native apps easier to build.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — mobile"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Expo documentation, Introduction: \"Expo is a React Native framework that makes developing Android and iOS apps easier.\"",
+        "url": "https://docs.expo.dev/get-started/introduction/"
       }
     ],
     "contributedBy": "system",
@@ -7416,17 +7206,18 @@
     "scope": "world"
   },
   {
-    "id": "rust_1_0--caused-->tauri",
+    "id": "rust_1_0--enabled-->tauri",
     "fromEvent": "rust_1_0",
     "toEvent": "tauri",
-    "relationship": "caused",
-    "confidence": 0.88,
-    "evidence": "Tauri uses Rust for its native backend layer. Rust's memory safety and performance characteristics made it ideal for a secure, lightweight desktop app runtime without the overhead of Node.js.",
+    "relationship": "enabled",
+    "confidence": 0.82,
+    "evidence": "Tauri, a framework for desktop apps, is built on Rust and relies on Rust's memory and thread safety.",
     "sources": [
       {
-        "type": "demo-seed",
-        "reliability": 0.9,
-        "citation": "Causari curated baseline — mobile"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Tauri documentation, What is Tauri?: \"By being built on Rust, Tauri is able to take advantage of the memory safety, thread safety, and type-safety offered by Rust.\"",
+        "url": "https://v2.tauri.app/start/"
       }
     ],
     "contributedBy": "system",
@@ -7693,6 +7484,7 @@
     "relationship": "enabled",
     "confidence": 0.92,
     "evidence": "Historical accounts of neural networks describe Rosenblatt's perceptron as based on the simplified single-neuron model introduced by McCulloch and Pitts, with Rosenblatt adding a trainable pattern-recognition learning rule.",
+    "evidence_vi": "Theo các tài liệu về lịch sử mạng nơ-ron, Rosenblatt phát triển perceptron từ mô hình nơ-ron đơn giản của McCulloch và Pitts, rồi thêm quy tắc giúp nó học cách nhận dạng mẫu.",
     "sources": [
       {
         "type": "academic",
@@ -7748,6 +7540,7 @@
     "relationship": "inspired",
     "confidence": 0.68,
     "evidence": "Google DeepMind says AlphaGo showed that AI could search spaces as vast as those in science, so the lab turned to protein folding, which led to AlphaFold 2.",
+    "evidence_vi": "Theo Google DeepMind, AlphaGo cho thấy AI có thể tìm lời giải giữa vô số khả năng, như trong nhiều bài toán khoa học. Vì vậy họ chuyển sang bài toán protein gấp cuộn, dẫn tới AlphaFold 2.",
     "sources": [
       {
         "type": "primary",
@@ -7767,6 +7560,7 @@
     "relationship": "enabled",
     "confidence": 0.82,
     "evidence": "GitHub Copilot was powered by OpenAI Codex, a GPT-3 descendant fine-tuned on public source code.",
+    "evidence_vi": "GitHub Copilot chạy bằng OpenAI Codex, một mô hình kế thừa GPT-3 được tinh chỉnh trên mã nguồn công khai.",
     "sources": [
       {
         "type": "official",
@@ -7823,6 +7617,7 @@
     "relationship": "enabled",
     "confidence": 0.82,
     "evidence": "Android ships SQLite database APIs in its android.database.sqlite package, so apps can store structured data on the device.",
+    "evidence_vi": "Android có sẵn các API cơ sở dữ liệu SQLite trong gói android.database.sqlite, nên ứng dụng lưu được dữ liệu có cấu trúc ngay trên máy.",
     "sources": [
       {
         "type": "official",
@@ -7842,6 +7637,7 @@
     "relationship": "enabled",
     "confidence": 0.82,
     "evidence": "Many of the native applications Apple ships on iOS devices such as the iPhone use SQLite.",
+    "evidence_vi": "Nhiều ứng dụng Apple cài sẵn trên các máy iOS như iPhone dùng SQLite.",
     "sources": [
       {
         "type": "official",
@@ -7915,6 +7711,7 @@
     "relationship": "enabled",
     "confidence": 0.8,
     "evidence": "ImageNet's 14M images were harvested from web image-search engines and labeled via crowdsourcing on Amazon Mechanical Turk. Without a populated public web of images there was no corpus to collect — the dataset is a product of the web at scale.",
+    "evidence_vi": "Khoảng 14 triệu ảnh của ImageNet được lấy từ các công cụ tìm ảnh trên web, rồi được nhiều người gắn nhãn qua Amazon Mechanical Turk. Nếu web công khai không có sẵn lượng ảnh lớn như vậy thì không có gì để thu thập.",
     "sources": [
       {
         "type": "academic",
@@ -7971,6 +7768,7 @@
     "relationship": "enabled",
     "confidence": 0.82,
     "evidence": "DALL·E (2021) is a 12-billion-parameter autoregressive transformer (architecturally akin to GPT-3, but a separate model) trained over sequences of text and image tokens drawn from a discrete VAE codebook. The transformer architecture made DALL·E's specific design practical; it did not invent text-to-image generation (GANs and VQ-VAE-2 preceded it).",
+    "evidence_vi": "DALL·E (2021) là một mô hình Transformer có 12 tỷ tham số, kiến trúc gần với GPT-3 nhưng là mô hình riêng. Mô hình học đoán ký hiệu tiếp theo trong chuỗi gồm cả chữ lẫn ảnh. Transformer giúp thiết kế này khả thi, còn việc tạo ảnh từ chữ thì đã có từ trước.",
     "sources": [
       {
         "type": "academic",
@@ -8315,6 +8113,7 @@
     "relationship": "enabled",
     "confidence": 0.78,
     "evidence": "The 'Attention Is All You Need' Transformer was trained on NVIDIA GPUs (8× P100), and the architecture's appeal was that its matrix-multiply-heavy attention parallelizes far better on GPUs than the sequential RNNs it replaced. GPU/CUDA compute is a direct training precondition.",
+    "evidence_vi": "Transformer trong bài “Attention Is All You Need” được huấn luyện trên 8 GPU NVIDIA P100. Cơ chế chú ý của nó dùng nhiều phép nhân ma trận nên tận dụng khả năng tính song song của GPU tốt hơn hẳn mạng RNN vốn xử lý tuần tự. GPU cùng nền tảng CUDA là điều kiện trực tiếp để huấn luyện.",
     "sources": [
       {
         "type": "academic",
@@ -8334,6 +8133,7 @@
     "relationship": "enabled",
     "confidence": 0.97,
     "evidence": "GPT-3 uses the GPT-2 model architecture at much larger scale, and that architecture is decoder-only Transformer. The Transformer is therefore a direct architectural prerequisite, not a sufficient cause by itself.",
+    "evidence_vi": "GPT-3 dùng kiến trúc của GPT-2 ở quy mô lớn hơn nhiều, và kiến trúc đó là Transformer chỉ có phần giải mã. Vì vậy Transformer là điều kiện trực tiếp về kiến trúc, nhưng tự nó chưa đủ để có GPT-3.",
     "sources": [
       {
         "type": "academic",
@@ -8863,6 +8663,7 @@
     "relationship": "enabled",
     "confidence": 0.98,
     "evidence": "The post-Big-Bang universe supplied the matter, time and physical conditions from which the first stars formed.",
+    "evidence_vi": "Vũ trụ sau Vụ Nổ Lớn cung cấp vật chất, thời gian và điều kiện vật lý để những ngôi sao đầu tiên hình thành.",
     "sources": [
       {
         "type": "curated-baseline",
@@ -8881,6 +8682,7 @@
     "relationship": "enabled",
     "confidence": 0.9,
     "evidence": "Stellar generations synthesized heavier elements required for rocky planets and later solar systems.",
+    "evidence_vi": "Qua nhiều thế hệ, các ngôi sao tạo ra những nguyên tố nặng cần để hình thành hành tinh đá và các hệ hành tinh về sau.",
     "sources": [
       {
         "type": "curated-baseline",
@@ -8899,6 +8701,7 @@
     "relationship": "enabled",
     "confidence": 0.9,
     "evidence": "Formation of Earth within the Solar System created the planetary environment in which terrestrial life emerged.",
+    "evidence_vi": "Trái Đất hình thành trong Hệ Mặt Trời, tạo nên môi trường để sự sống xuất hiện trên hành tinh này.",
     "sources": [
       {
         "type": "curated-baseline",
@@ -8917,6 +8720,7 @@
     "relationship": "enabled",
     "confidence": 0.85,
     "evidence": "Billions of years of biological evolution from early life were a prerequisite for the later diversification of complex animals.",
+    "evidence_vi": "Hàng tỷ năm tiến hoá từ sự sống sơ khai là điều kiện để về sau các loài động vật phức tạp trở nên đa dạng.",
     "sources": [
       {
         "type": "curated-baseline",
@@ -8935,6 +8739,7 @@
     "relationship": "enabled",
     "confidence": 0.65,
     "evidence": "The long evolutionary path from complex animal life ultimately enabled nervous systems, hominins and symbolic language; this is a deep-time enabling relation rather than direct causation.",
+    "evidence_vi": "Chặng đường tiến hoá dài từ những động vật phức tạp cuối cùng dẫn tới hệ thần kinh, các loài thuộc nhánh người và ngôn ngữ biểu tượng. Đây là quan hệ tạo điều kiện qua một khoảng thời gian rất dài, không phải nguyên nhân trực tiếp.",
     "sources": [
       {
         "type": "curated-baseline",
@@ -8999,6 +8804,7 @@
     "relationship": "enabled",
     "confidence": 0.82,
     "evidence": "The Transformer's authors trained and evaluated their models with Tensor2Tensor, a library that Google built on TensorFlow.",
+    "evidence_vi": "Nhóm tác giả Transformer huấn luyện và đánh giá các mô hình bằng Tensor2Tensor, một thư viện Google xây trên TensorFlow.",
     "sources": [
       {
         "type": "academic",
@@ -9018,37 +8824,12 @@
     "scope": "world"
   },
   {
-    "id": "aws--enabled-->imagenet",
-    "fromEvent": "aws",
-    "toEvent": "imagenet",
-    "relationship": "enabled",
-    "confidence": 0.75,
-    "evidence": "ImageNet's images were sorted and labelled by workers hired through Amazon Mechanical Turk, a marketplace that ran under Amazon Web Services.",
-    "sources": [
-      {
-        "type": "wikipedia",
-        "reliability": 0.85,
-        "citation": "Wikipedia, ImageNet: \"They used Amazon Mechanical Turk to help with the classification of images.\"",
-        "url": "https://en.wikipedia.org/wiki/ImageNet"
-      },
-      {
-        "type": "wikipedia",
-        "reliability": 0.85,
-        "citation": "Wikipedia, Amazon Mechanical Turk: \"It was operated under Amazon Web Services and owned by Amazon\"",
-        "url": "https://en.wikipedia.org/wiki/Amazon_Mechanical_Turk"
-      }
-    ],
-    "contributedBy": "system",
-    "validated": true,
-    "scope": "world"
-  },
-  {
     "id": "vscode--inspired-->mcp_protocol",
     "fromEvent": "vscode",
     "toEvent": "mcp_protocol",
     "relationship": "inspired",
-    "confidence": 0.68,
-    "evidence": "MCP's specification says it takes some inspiration from the Language Server Protocol, which was first developed for Visual Studio Code.",
+    "confidence": 0.5,
+    "evidence": "MCP's specification says it takes some inspiration from the Language Server Protocol, which was first developed for Visual Studio Code. The influence is indirect.",
     "sources": [
       {
         "type": "official",
@@ -9066,5 +8847,116 @@
     "contributedBy": "system",
     "validated": true,
     "scope": "world"
+  },
+  {
+    "id": "transformer--enabled-->stable_diffusion",
+    "fromEvent": "transformer",
+    "toEvent": "stable_diffusion",
+    "relationship": "enabled",
+    "confidence": 0.78,
+    "evidence": "Stable Diffusion reads the text prompt with CLIP's text encoder, which is a Transformer, and feeds the result into its image model through cross-attention.",
+    "evidence_vi": "Stable Diffusion đọc câu mô tả bằng bộ mã hoá văn bản của CLIP, vốn là một Transformer, rồi đưa kết quả vào mô hình sinh ảnh qua cơ chế chú ý chéo.",
+    "sources": [
+      {
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "CompVis, Stable Diffusion v1-4 model card: \"It is a Latent Diffusion Model that uses a fixed, pretrained text encoder (CLIP ViT-L/14)\"",
+        "url": "https://huggingface.co/CompVis/stable-diffusion-v1-4"
+      },
+      {
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "OpenAI, CLIP ViT-L/14 model card: \"The base model uses a ViT-L/14 Transformer architecture as an image encoder and uses a masked self-attention Transformer as a text encoder.\"",
+        "url": "https://huggingface.co/openai/clip-vit-large-patch14"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world"
+  },
+  {
+    "id": "dna_disc--enabled-->genome",
+    "fromEvent": "dna_disc",
+    "toEvent": "genome",
+    "relationship": "enabled",
+    "confidence": 0.85,
+    "evidence": "Most methods of reading DNA rely on the fixed way bases pair up in the double helix. In 2003 the Human Genome Project finished a sequence covering about 92% of the human genome.",
+    "evidence_vi": "Trong chuỗi xoắn kép của DNA, mỗi loại bazơ bắt cặp với một loại nhất định, và hầu hết phương pháp đọc trình tự DNA dựa vào quy luật này. Năm 2003, Dự án Hệ gen Người hoàn thành bản trình tự bao phủ khoảng 92% hệ gen người.",
+    "sources": [
+      {
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "National Human Genome Research Institute, DNA Sequencing Fact Sheet: \"the pairing also underlies the methods by which most DNA sequencing experiments are done\"",
+        "url": "https://www.genome.gov/about-genomics/fact-sheets/DNA-Sequencing-Fact-Sheet"
+      },
+      {
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "National Human Genome Research Institute, Human Genome Project Fact Sheet: \"it accounted for 92% of the human genome\"",
+        "url": "https://www.genome.gov/about-genomics/educational-resources/fact-sheets/human-genome-project"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world"
+  },
+  {
+    "id": "internet--enabled-->bitcoin",
+    "fromEvent": "internet",
+    "toEvent": "bitcoin",
+    "relationship": "enabled",
+    "confidence": 0.8,
+    "evidence": "Buying and selling on the Internet relied almost entirely on banks and other middlemen. Bitcoin was proposed so that people could pay each other online directly.",
+    "evidence_vi": "Mua bán qua Internet hầu như luôn phải dựa vào ngân hàng hoặc bên trung gian khác. Bitcoin được đề xuất để mọi người trả tiền trực tiếp cho nhau qua mạng.",
+    "sources": [
+      {
+        "type": "primary",
+        "reliability": 0.95,
+        "citation": "Satoshi Nakamoto, 2008, Bitcoin: A Peer-to-Peer Electronic Cash System: \"Commerce on the Internet has come to rely almost exclusively on financial institutions serving as trusted third parties to process electronic payments.\"",
+        "url": "https://nakamotoinstitute.org/library/bitcoin/"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world"
+  },
+  {
+    "id": "reactjs--enabled-->redux_flux_lineage",
+    "fromEvent": "reactjs",
+    "toEvent": "redux_flux_lineage",
+    "relationship": "enabled",
+    "confidence": 0.82,
+    "evidence": "Flux is the pattern Facebook used to organise its React apps. It adds a one-way flow of data to React's components.",
+    "sources": [
+      {
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "Flux documentation, In-Depth Overview: \"It complements React's composable view components by utilizing a unidirectional data flow.\"",
+        "url": "https://facebookarchive.github.io/flux/docs/in-depth-overview/"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world"
+  },
+  {
+    "id": "openai_api--accelerated-->pinecone",
+    "fromEvent": "openai_api",
+    "toEvent": "pinecone",
+    "relationship": "accelerated",
+    "confidence": 0.7,
+    "evidence": "By early 2023 many people used the two together: OpenAI's models turned text into embeddings, and Pinecone stored and searched them.",
+    "sources": [
+      {
+        "type": "primary",
+        "reliability": 0.95,
+        "citation": "Sacra, 13 February 2023, interview with Edo Liberty, founder of Pinecone: \"people really see OpenAI and Pinecone as peanut butter and jelly\"",
+        "url": "https://sacra.com/research/edo-liberty-pinecone-openai-vector-databases/"
+      }
+    ],
+    "contributedBy": "system",
+    "validated": true,
+    "scope": "world",
+    "targetFacet": "adoption"
   }
 ]
