@@ -15,7 +15,7 @@ Version: 1.0
 | `domains` | Domain[] | yes | Knowledge domains (see Domain enum below) |
 | `impactScore` | number | yes | 0-1, curator-estimated significance |
 | `tags` | string[] | yes | Free-form search tags |
-| `wikidataId` | string | no | Wikidata Q-id for entity linking (e.g. `Q22661306`). When adding or changing a `wikidataId`, run `node scripts/refresh-wikidata-labels.mjs` and verify the fetched label and description in `data/quality/wikidata-labels.json` before running `node scripts/audit-canonical-quality.mjs`. |
+| `wikidataId` | string | no | Wikidata Q-id for entity linking (e.g. `Q22661306`). When adding or changing a `wikidataId`, run `node scripts/refresh-wikidata-labels.mjs` and verify the fetched label, aliases, and description in `data/quality/wikidata-labels.json` (adding an explicit `note` only if a verified entity shares no non-generic term with the event title/id) before running `node scripts/audit-canonical-quality.mjs`. |
 | `forecastConfidence` | number | no | 0-1, only for future/speculative events |
 | `forecastReasoning` | string | no | Explanation for forecast confidence |
 | `forecastQuality` | object | no | Forecast provenance/calibration state; legacy demo scenarios must be explicitly marked rather than presented as research-backed predictions |

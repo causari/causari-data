@@ -6,1320 +6,2138 @@
       "eventId": "internet",
       "label": "Internet",
       "description": "global system of connected computer networks based on IP addressing and routing protocols",
+      "aliases": [
+        "the Internet",
+        "Net",
+        "the Net",
+        "global Internet",
+        "internetwork",
+        "interconnected network",
+        "net",
+        "Internet"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q94": {
       "eventId": "android",
       "label": "Android",
       "description": "operating system created by Google for use on mobile devices",
+      "aliases": [
+        "Android OS",
+        "Google Android",
+        "安卓"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q251": {
       "eventId": "java",
       "label": "Java",
       "description": "object-oriented programming language",
+      "aliases": [
+        "java programming language"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q364": {
       "eventId": "github",
       "label": "GitHub",
       "description": "hosting service for software projects using Git",
+      "aliases": [
+        "github.com"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q435": {
       "eventId": "alex",
       "label": "Library of Alexandria",
       "description": "one of the largest libraries in the ancient world, located in Alexandria, Egypt",
+      "aliases": [
+        "Royal Library of Alexandria",
+        "Ancient Library of Alexandria",
+        "Alexandrian Library",
+        "Great Library of Alexandria"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q466": {
       "eventId": "web",
       "label": "World Wide Web",
       "description": "global system of interlinked hypertext documents accessed via the Internet",
+      "aliases": [
+        "the Web",
+        "the World Wide Web",
+        "WWW",
+        "W3",
+        "Web",
+        "web"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q850": {
       "eventId": "mysql",
       "label": "MySQL",
       "description": "Open-source relational database management system",
+      "aliases": [
+        "mysql"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q2005": {
       "eventId": "javascript",
       "label": "JavaScript",
       "description": "high-level programming language",
+      "aliases": [
+        "JS",
+        "javascript",
+        "ECMAScript",
+        "Javascript",
+        "Java Script",
+        "js"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q2269": {
       "eventId": "indus",
       "label": "Industrial Revolution",
       "description": "transition to new manufacturing processes in Europe and the United States, in the 18th-19th centuries",
+      "aliases": [],
       "verifiedAt": "2026-12-26"
     },
     "Q2766": {
       "eventId": "iphone",
       "label": "iPhone",
       "description": "line of smartphones developed and marketed by Apple Inc.",
+      "aliases": [
+        "iPhone series",
+        "iPhone line",
+        "iPhone family",
+        "IPhone",
+        "Apple iPhone"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q4692": {
       "eventId": "rena",
       "label": "Renaissance",
       "description": "cultural movement that spanned the period roughly from the 14th to the 17th century",
+      "aliases": [],
       "verifiedAt": "2026-12-26"
     },
     "Q5339": {
       "eventId": "transistor",
       "label": "transistor",
       "description": "electronic (semiconductor) device used to amplify or act as a switch for an electrical signal",
+      "aliases": [
+        "transistors"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q7430": {
       "eventId": "dna_disc",
       "label": "deoxyribonucleic acid",
       "description": "molecule that encodes the genetic instructions used in the development and functioning of all known living organisms and many viruses",
+      "aliases": [
+        "DNA spiral",
+        "deoxyribose nucleic acid",
+        "DNA"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q7598": {
       "eventId": "gnu_project",
       "label": "GNU Project",
       "description": "free software project",
+      "aliases": [
+        "GNU FSDG",
+        "GNU"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q8767": {
       "eventId": "dns",
       "label": "Domain Name System",
       "description": "system to identify resources on a network",
+      "aliases": [
+        "DNS"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q9366": {
       "eventId": "google_pagerank",
       "label": "Google Search",
       "description": "search engine by Google LLC",
+      "aliases": [
+        "www.google.com",
+        "Google Web Search",
+        "Google search engine",
+        "Google homepage",
+        "goo.gle",
+        "BackRub",
+        "google.com",
+        "Search",
+        "Google"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q11354": {
       "eventId": "apache_http",
       "label": "Apache HTTP Server",
       "description": "open-source web server software",
+      "aliases": [
+        "Apache webserver",
+        "Apache web server",
+        "Apache",
+        "httpd"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q11368": {
       "eventId": "unix",
       "label": "Unix",
       "description": "family of computer operating systems that derive from the original AT&T Unix from 1969",
+      "aliases": [
+        "UnICS",
+        "Uniplexed Information and Computing System",
+        "Uniplexed Information and Computing Service",
+        "UNIX"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q11452": {
       "eventId": "relativity",
       "label": "general relativity",
       "description": "standard and classical physics theory of gravity and space",
+      "aliases": [
+        "general theory of relativity",
+        "GR",
+        "GTR",
+        "Einstein's general theory of relativity"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q14579": {
       "eventId": "linux",
       "label": "Linux kernel",
       "description": "Unix-like operating system kernel, basis for all Linux operating systems",
+      "aliases": [
+        "Linux",
+        "linux",
+        "the Linux kernel"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q15777": {
       "eventId": "c_language",
       "label": "C",
       "description": "general-purpose programming language",
+      "aliases": [
+        "C programming language",
+        "C language"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q28865": {
       "eventId": "python",
       "label": "Python",
       "description": "general-purpose programming language",
+      "aliases": [
+        "Python programming language",
+        "Python language",
+        "Python (language)",
+        "Python computer language",
+        "Python Programming Language",
+        "Python (scripting language)",
+        "Python (lang)",
+        "Python (programming)",
+        "Python (computer language)",
+        "Python (software)",
+        "Python (Programming Language)",
+        "Python (computing)",
+        "Python.org",
+        "py"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q37227": {
       "eventId": "golang",
       "label": "Go",
       "description": "programming language developed by Google and the open-source community",
+      "aliases": [
+        "Go programming language",
+        "golang",
+        "Google Go",
+        "Golang"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q75687": {
       "eventId": "macintosh",
       "label": "Mac",
       "description": "family of personal computers designed, manufactured, and sold by Apple Inc.",
+      "aliases": [
+        "Macintosh",
+        "Apple Mac",
+        "MacInTosh",
+        "Mac Computers",
+        "Macintosh Computer",
+        "Apple Macintosh"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q79576": {
       "eventId": "google_play",
       "label": "Google Play",
       "description": "digital software distribution platform from Google",
+      "aliases": [
+        "Android App Store",
+        "Google Play Store",
+        "Play Store"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q79984": {
       "eventId": "ethernet",
       "label": "Ethernet",
       "description": "family of wired computer networking technologies commonly used in local area networks (LAN), metropolitan area networks (MAN) and wide area networks (WAN)",
+      "aliases": [
+        "Ethernets",
+        "Ethernet protocol"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q80831": {
       "eventId": "integrated_circuit",
       "label": "integrated circuit",
       "description": "electronic circuit formed on a small, flat piece of semiconductor material",
+      "aliases": [
+        "IC",
+        "chip",
+        "computer chip",
+        "monolithic integrated circuit",
+        "microchip",
+        "ic"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q81414": {
       "eventId": "tcp_ip_standard",
       "label": "Internet protocol suite",
       "description": "framework for communication protocols used in IP networking",
+      "aliases": [
+        "IP suite",
+        "TCP/IP",
+        "TCP/IP protocol suite"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q82231": {
       "eventId": "nosql_movement",
       "label": "NoSQL database management system",
       "description": "class of database systems for storage and retrieval of modeled data other than relational databases",
+      "aliases": [
+        "Not only SQL",
+        "NoSQL database",
+        "NoSQL"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q83303": {
       "eventId": "fortran",
       "label": "Fortran",
       "description": "general-purpose programming language",
+      "aliases": [
+        "FORTRAN"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q131140": {
       "eventId": "cobol",
       "label": "COBOL",
       "description": "programming language with English-like syntax",
+      "aliases": [
+        "Common Business-Oriented Language",
+        "Cobol"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q131222": {
       "eventId": "shannon_info_theory",
       "label": "information theory",
       "description": "mathematical theory from the field of probability theory and statistics",
+      "aliases": [
+        "Information theory",
+        "communication theory"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q131723": {
       "eventId": "bitcoin",
       "label": "Bitcoin",
       "description": "digital cash system and associated currency",
+      "aliases": [
+        "BTC",
+        "XBT",
+        "₿",
+        "Bitcoins"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q134471": {
       "eventId": "ajax",
       "label": "AJAX",
       "description": "group of interrelated Web development techniques",
+      "aliases": [
+        "open AJAX",
+        "asynchronous JavaScript and XML",
+        "ajax",
+        "Ajax",
+        "AJAJ",
+        "Asynchronous JavaScript and XML"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q144334": {
       "eventId": "printing",
       "label": "printing press",
       "description": "device for evenly printing ink onto a print medium",
+      "aliases": [],
       "verifiedAt": "2026-12-26"
     },
     "Q163310": {
       "eventId": "turing_m",
       "label": "Turing machine",
       "description": "abstract computation model; mathematical model of computation that defines an abstract machine which manipulates symbols on a strip of tape according to a table of rules",
+      "aliases": [
+        "deterministic Turing machine"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q169399": {
       "eventId": "eniac",
       "label": "ENIAC",
       "description": "First electronic general-purpose computer",
+      "aliases": [
+        "Electronic Numerical Integrator And Computer"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q173183": {
       "eventId": "boolean_algebra",
       "label": "Boolean algebra",
       "description": "branch of algebra abstracting logical operations",
+      "aliases": [
+        "Boolean logic",
+        "switching algebra",
+        "digital logic"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q178655": {
       "eventId": "moores_law",
       "label": "Moore's law",
       "description": "observation on the growth of integrated circuit capacity",
+      "aliases": [
+        "Moore's first law",
+        "Moore's 1st law"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q183493": {
       "eventId": "darwin_ev",
       "label": "Darwinism",
       "description": "theory of biological evolution driven by natural selection",
+      "aliases": [
+        "Darwinian evolution",
+        "Darwin's theory",
+        "Darwin's theory of evolution",
+        "evolution by natural selection",
+        "Darwinian theory"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q186055": {
       "eventId": "git",
       "label": "Git",
       "description": "distributed version control system",
+      "aliases": [
+        "the stupid content tracker",
+        "content tracker"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q189088": {
       "eventId": "von_neumann_arch",
       "label": "von Neumann architecture",
       "description": "computer architecture using a common memory bus and address space for instructions and data",
+      "aliases": [
+        "von Neumann model",
+        "Princeton architecture",
+        "VNA"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q192446": {
       "eventId": "genome",
       "label": "Human Genome Project",
       "description": "research program for sequencing the human genome",
+      "aliases": [
+        "HGP"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q192490": {
       "eventId": "postgresql",
       "label": "PostgreSQL",
       "description": "free and open-source relational database management system",
+      "aliases": [
+        "Postgres"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q202712": {
       "eventId": "ibm_pc",
       "label": "IBM Personal Computer",
       "description": "personal computer model released in 1981",
+      "aliases": [
+        "IBM PC",
+        "IBM-PC",
+        "IBM 5150",
+        "IBM PC Model 5150",
+        "IBM Personal Computer Model 5150"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q206494": {
       "eventId": "ssl_tls",
       "label": "Transport Layer Security",
       "description": "cryptographic protocols for securing data in transit",
+      "aliases": [
+        "TLS",
+        "SSL",
+        "STARTTLS"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q230036": {
       "eventId": "jquery",
       "label": "jQuery",
       "description": "JavaScript library",
+      "aliases": [
+        "$",
+        "jquery"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q250328": {
       "eventId": "xcode",
       "label": "Xcode",
       "description": "IDE containing tools for developing for iOS, iPadOS, macOS, watchOS, tvOS, and visionOS",
+      "aliases": [],
       "verifiedAt": "2026-12-26"
     },
     "Q306144": {
       "eventId": "nginx",
       "label": "nginx",
       "description": "open source web server and a reverse proxy server",
+      "aliases": [],
       "verifiedAt": "2026-12-26"
     },
     "Q319417": {
       "eventId": "sqlite",
       "label": "SQLite",
       "description": "serverless relational database management system (RDBMS)",
+      "aliases": [
+        "sqlite3",
+        "sqlite.org",
+        "SQLite3"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q368215": {
       "eventId": "app_store",
       "label": "App Store",
       "description": "digital app distribution platform for iOS/iPadOS",
+      "aliases": [
+        "App Store (iPadOS)",
+        "com.apple.AppStore",
+        "Apple App Store",
+        "App Store (iOS)"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q456157": {
       "eventId": "aws",
       "label": "Amazon Web Services",
       "description": "subsidiary of Amazon that provides on-demand cloud computing platforms on a metered pay-as-you-go basis",
+      "aliases": [
+        "aws.amazon.com",
+        "AWS",
+        "Amazon Web Services, Inc."
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q477690": {
       "eventId": "cuda",
       "label": "CUDA",
       "description": "parallel computing platform and programming model",
+      "aliases": [
+        "Compute Unified Device Architecture",
+        "Nvidia CUDA",
+        "Nvidia Compute Unified Device Architecture",
+        "NVIDIA CUDA",
+        "NVIDIA Compute Unified Device Architecture",
+        "Cuda",
+        "Nvidia Cuda",
+        "NVIDIA Cuda"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q485257": {
       "eventId": "babbage_engine",
       "label": "analytical engine",
       "description": "proposed mechanical general-purpose computer, designed by Charles Babbage",
+      "aliases": [
+        "Babbage engine"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q549037": {
       "eventId": "stackoverflow",
       "label": "Stack Overflow",
       "description": "website for professional and enthusiast programmers",
+      "aliases": [
+        "stackoverflow.com",
+        "SO"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q575650": {
       "eventId": "rust_1_0",
       "label": "Rust",
       "description": "memory-safe programming language without garbage collection",
+      "aliases": [
+        "Rust language",
+        "Rust programming language",
+        "Rustlang"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q608613": {
       "eventId": "rome",
       "label": "fall of the western Roman Empire",
       "description": "loss of central political control in the Western Roman Empire in late antiquity",
+      "aliases": [
+        "historiography of the fall of the western Roman Empire",
+        "decline of the Roman Empire",
+        "fall of Rome",
+        "fall of the Roman Empire"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q616639": {
       "eventId": "cassandra",
       "label": "Apache Cassandra",
       "description": "Free and open-source, distributed, wide column store, NoSQL database management system.",
+      "aliases": [
+        "Cassandra"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q690207": {
       "eventId": "perceptron",
       "label": "perceptron",
       "description": "algorithm for supervised learning of binary classifiers",
+      "aliases": [],
       "verifiedAt": "2026-12-26"
     },
     "Q739120": {
       "eventId": "http2",
       "label": "HTTP/2",
       "description": "version 2 of the Hypertext Transfer Protocol used by the World Wide Web",
+      "aliases": [
+        "HTTP 2.0",
+        "HTTP/2.0",
+        "HTTP 2",
+        "H2"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q749568": {
       "eventId": "rest_api",
       "label": "REST",
       "description": "architectural style for distributed hypermedia systems",
+      "aliases": [
+        "ReST"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q755662": {
       "eventId": "relational_db",
       "label": "relational model",
       "description": "database model",
+      "aliases": [
+        "RM"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q756100": {
       "eventId": "nodejs",
       "label": "Node.js",
       "description": "JavaScript runtime environment",
+      "aliases": [
+        "Node",
+        "NodeJS"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q798503": {
       "eventId": "backprop",
       "label": "backpropagation",
       "description": "optimization algorithm for artificial neural networks",
+      "aliases": [
+        "backward propagation of errors",
+        "backprop",
+        "BP",
+        "back propagation"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q859938": {
       "eventId": "websockets",
       "label": "WebSocket",
       "description": "computer network protocol",
+      "aliases": [
+        "WebSockets"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q893195": {
       "eventId": "bootstrap",
       "label": "Bootstrap",
       "description": "web design front-end framework",
+      "aliases": [],
       "verifiedAt": "2026-12-26"
     },
     "Q913876": {
       "eventId": "timesharing",
       "label": "time-sharing",
       "description": "method of sharing a computing resource among multiple users",
+      "aliases": [
+        "time-sharing system",
+        "time sharing"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q978185": {
       "eventId": "typescript",
       "label": "TypeScript",
       "description": "programming language, superset of JavaScript that compiles to JavaScript",
+      "aliases": [
+        ".ts",
+        "TS"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q997716": {
       "eventId": "mcculloch_pitts",
       "label": "McCulloch–Pitts neuron",
       "description": "mathematical model of a neuron proposed in 1943",
+      "aliases": [
+        "McCulloch-Pitts Model",
+        "McCulloch-Pitts Neuron",
+        "McCulloch-Pitts′ neuron model"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q1026367": {
       "eventId": "scikit_learn",
       "label": "scikit-learn",
       "description": "machine learning library for the Python programming language",
+      "aliases": [
+        "scikits.learn",
+        "sklearn",
+        "scikit"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q1092514": {
       "eventId": "sqlalchemy",
       "label": "SQLAlchemy",
       "description": "free software SQL toolkit and object-relational mapper",
+      "aliases": [
+        "sqlalchemy"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q1140061": {
       "eventId": "xerox_alto",
       "label": "Xerox Alto",
       "description": "computer made by Xerox",
+      "aliases": [
+        "Alto"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q1141085": {
       "eventId": "cors",
       "label": "cross-origin resource sharing",
       "description": "mechanism that allows restricted resources on a web page to be requested from another domain outside the domain from which the first resource was served",
+      "aliases": [
+        "CORS"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q1165204": {
       "eventId": "mongodb",
       "label": "MongoDB",
       "description": "cross-platform document-oriented database management system",
+      "aliases": [],
       "verifiedAt": "2026-12-26"
     },
     "Q1172506": {
       "eventId": "gdpr",
       "label": "General Data Protection Regulation",
       "description": "European Union regulation on the processing of personal data",
+      "aliases": [
+        "GDPR",
+        "Regulation (EU) 2016/679 of the European Parliament and of the Council",
+        "European General Data Protection Regulation",
+        "Regulation 2016/679"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q1227452": {
       "eventId": "pgp",
       "label": "Pretty Good Privacy",
       "description": "computer program for data encryption, primarily in email (PGP)",
+      "aliases": [
+        "PGP",
+        "Symantec Encryption Desktop",
+        "Symantec Encryption Server",
+        "Symantec Encryption Management Server",
+        "PGP Desktop",
+        "PGP Universal Server",
+        "Symantec Endpoint Encryption",
+        "Symantec Encryption"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q1413513": {
       "eventId": "hollerith_tabulator",
       "label": "Tabulating machine",
       "description": "electromechanical machine used to summarise information and perform accounting calculations",
+      "aliases": [],
       "verifiedAt": "2026-12-26"
     },
     "Q1572865": {
       "eventId": "sass",
       "label": "Sass",
       "description": "Syntactically Awesome StyleSheets stylesheet language",
+      "aliases": [
+        ".sass",
+        "syntactically awesome style sheets"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q1628290": {
       "eventId": "neo4j",
       "label": "Neo4j",
       "description": "graph database management system implemented in Java",
+      "aliases": [],
       "verifiedAt": "2026-12-26"
     },
     "Q1758048": {
       "eventId": "saml",
       "label": "Security Assertion Markup Language",
       "description": "XML-based format and protocol for exchanging authentication and authorization data between parties",
+      "aliases": [
+        "SAML"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q2081413": {
       "eventId": "rabbitmq",
       "label": "RabbitMQ",
       "description": "open source message broker, sometimes referred to as \"Rabbit\"",
+      "aliases": [],
       "verifiedAt": "2026-12-26"
     },
     "Q2136322": {
       "eventId": "redis",
       "label": "Redis",
       "description": "NoSQL database management software",
+      "aliases": [],
       "verifiedAt": "2026-12-26"
     },
     "Q2453355": {
       "eventId": "dartmouth_conf",
       "label": "Dartmouth workshop",
       "description": "1956 AI workshop",
+      "aliases": [
+        "Dartmouth Summer Research Project on Artificial Intelligence"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q2746660": {
       "eventId": "agile_manifesto",
       "label": "Agile Manifesto",
       "description": "2001 manifesto written at Snowbird, Utah, prioritizing individuals and interactions over processes and tools; popularized agile software development including Scrum and Kanban",
+      "aliases": [
+        "Manifesto for Agile Software Development"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q2849803": {
       "eventId": "angularjs",
       "label": "AngularJS",
       "description": "open source web application framework",
+      "aliases": [
+        "Angular.js",
+        "Angular JS",
+        "Angular 1."
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q2852503": {
       "eventId": "ansible",
       "label": "Ansible",
       "description": "open-source software platform for remote configuring and managing computers",
+      "aliases": [
+        "ansible",
+        "ansible software"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q3050461": {
       "eventId": "elasticsearch",
       "label": "Elasticsearch",
       "description": "distributed, scalable, and highly available real-time search platform with a RESTful API",
+      "aliases": [
+        "es"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q3235334": {
       "eventId": "deep_blue",
       "label": "Deep Blue versus Garry Kasparov",
       "description": "pair of chess matches between Deep Blue and Kasparov",
+      "aliases": [
+        "Deep Blue versus Kasparov",
+        "Deep Blue vs Garry Kasparov",
+        "Deep Blue vs Kasparov",
+        "Deep Blue vs. Kasparov",
+        "Deep Blue vs. Garry Kasparov"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q3611580": {
       "eventId": "lovelace_algorithm",
       "label": "Ada Lovelace’ algorithm for computing Bernoulli numbers",
       "description": "algorithm",
+      "aliases": [],
       "verifiedAt": "2026-12-26"
     },
     "Q3816639": {
       "eventId": "kotlin",
       "label": "Kotlin",
       "description": "general-purpose programming language derived from Java",
+      "aliases": [],
       "verifiedAt": "2026-12-26"
     },
     "Q4778915": {
       "eventId": "cloudflare",
       "label": "Cloudflare",
       "description": "American internet infrastructure and website security company",
+      "aliases": [
+        "CF",
+        "Cloudflare, Inc.",
+        "Cloudflare.com",
+        "NET"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q4904867": {
       "eventId": "bigquery",
       "label": "BigQuery",
       "description": "fully managed, scalable data warehouse with built-in machine learning",
+      "aliases": [
+        "Google BigQuery"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q5628948": {
       "eventId": "haproxy",
       "label": "HAProxy",
       "description": "free software",
+      "aliases": [],
       "verifiedAt": "2026-12-26"
     },
     "Q7067518": {
       "eventId": "npm",
       "label": "npm",
       "description": "package manager for the Node.js JavaScript runtime environment",
+      "aliases": [
+        "Node Package Manager"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q7491312": {
       "eventId": "jenkins",
       "label": "Jenkins",
       "description": "continuous integration tool",
+      "aliases": [
+        "Hudson"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q7573619": {
       "eventId": "apache_spark",
       "label": "Apache Spark",
       "description": "open-source data analytics cluster computing framework",
+      "aliases": [
+        "Spark"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q13233410": {
       "eventId": "android_studio",
       "label": "Android Studio",
       "description": "integrated development environment for the Android platform",
+      "aliases": [
+        "AS"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q15206305": {
       "eventId": "docker",
       "label": "Docker",
       "description": "open-source software for deploying and running of containerized applications",
+      "aliases": [
+        "Docker software",
+        "Docker Engine"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q15731832": {
       "eventId": "dynamodb",
       "label": "Amazon DynamoDB",
       "description": "cloud database provided as a service",
+      "aliases": [
+        "DynamoDB"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q16235208": {
       "eventId": "kafka",
       "label": "Apache Kafka",
       "description": "open source data stream processing platform",
+      "aliases": [
+        "Kafka"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q16248637": {
       "eventId": "datadog",
       "label": "Datadog",
       "description": "US IT company",
+      "aliases": [
+        "Datadog, Inc."
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q16639197": {
       "eventId": "gitlab",
       "label": "GitLab",
       "description": "online git source code repository host",
+      "aliases": [
+        "Git Lab",
+        "Zoom",
+        "gitlab",
+        "gitlab.com"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q16848759": {
       "eventId": "bug_bounty",
       "label": "bug bounty program",
       "description": "deals offered for reporting software bugs",
+      "aliases": [],
       "verifiedAt": "2026-12-26"
     },
     "Q16863097": {
       "eventId": "svelte",
       "label": "Svelte",
       "description": "JavaScript framework",
+      "aliases": [
+        "sveltejs",
+        "SVELTE"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q17058065": {
       "eventId": "owasp",
       "label": "OWASP Top 10",
       "description": "",
+      "aliases": [
+        "OWASP Top Ten Web Application Security Risks"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q17118377": {
       "eventId": "swift",
       "label": "Swift",
       "description": "general-purpose, multi-paradigm, compiled programming language",
+      "aliases": [
+        "Apple Swift",
+        "Swift programming language",
+        "Swift language",
+        "Swift (Apple programming language)",
+        "Swiftlang",
+        "Swift.org"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q18150728": {
       "eventId": "firebase",
       "label": "Firebase",
       "description": "cloud services provider and app development platform",
+      "aliases": [
+        "Google Firebase",
+        "Firebase, Inc."
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q18217380": {
       "eventId": "web_components",
       "label": "Web Components",
       "description": "set of features (Custom Elements, Shadow DOM, HTML Templates) that provide a standard component model for the Web for encapsulation and interoperability of individual HTML elements",
+      "aliases": [],
       "verifiedAt": "2026-12-26"
     },
     "Q18344624": {
       "eventId": "microservices",
       "label": "microservices",
       "description": "collection of loosely coupled services used to build computer applications",
+      "aliases": [
+        "microservice architecture",
+        "Microservices"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q18385539": {
       "eventId": "oidc",
       "label": "OpenID Connect",
       "description": "authentication layer on top of OAuth 2.0",
+      "aliases": [
+        "OIDC"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q18786919": {
       "eventId": "letsencrypt",
       "label": "Let's Encrypt",
       "description": "certificate authority launched in 2015",
+      "aliases": [
+        "LE",
+        "Let'sEncrypt",
+        "Lets Encrypt",
+        "LetsEncrypt",
+        "Let’s Encrypt"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q19399674": {
       "eventId": "reactjs",
       "label": "React",
       "description": "JavaScript library for building user interfaces",
+      "aliases": [
+        "React.js",
+        "Reactjs",
+        "ReactJS",
+        "reactjs"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q19841877": {
       "eventId": "vscode",
       "label": "Visual Studio Code",
       "description": "source code editor developed by Microsoft",
+      "aliases": [
+        "VS Code",
+        "vscode",
+        "VSC",
+        "VSCode",
+        "Visual Studio Code",
+        "vsc"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q20155677": {
       "eventId": "webassembly",
       "label": "WebAssembly",
       "description": "portable, efficient virtual machine and bytecode format for compiled code on the Web",
+      "aliases": [
+        "wasm",
+        "WebASM",
+        "Wasm",
+        "WASM"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q20714460": {
       "eventId": "flink",
       "label": "Apache Flink",
       "description": "framework and distributed processing engine for stateful computations over unbounded and bounded data streams",
+      "aliases": [],
       "verifiedAt": "2026-12-26"
     },
     "Q21113187": {
       "eventId": "flyway",
       "label": "Flyway",
       "description": "database migration tool",
+      "aliases": [],
       "verifiedAt": "2026-12-26"
     },
     "Q21447895": {
       "eventId": "tensorflow",
       "label": "TensorFlow",
       "description": "machine learning software framework",
+      "aliases": [],
       "verifiedAt": "2026-12-26"
     },
     "Q21614124": {
       "eventId": "electron",
       "label": "Electron",
       "description": "framework that enables cross-platform desktop applications",
+      "aliases": [
+        "Atom Shell"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q22022648": {
       "eventId": "hackerone",
       "label": "HackerOne",
       "description": "cybersecurity company",
+      "aliases": [],
       "verifiedAt": "2026-12-26"
     },
     "Q22078063": {
       "eventId": "snowflake",
       "label": "Snowflake Inc.",
       "description": "cloud-based data-warehousing company",
+      "aliases": [
+        "Snowflake",
+        "Snowflake Computing"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q22284678": {
       "eventId": "jwt",
       "label": "JSON Web Token",
       "description": "JSON-based open standard (RFC 7519) for passing claims between parties in web application environment",
+      "aliases": [
+        "JWT"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q22328598": {
       "eventId": "presto",
       "label": "Presto",
       "description": "distributed SQL query engine",
+      "aliases": [],
       "verifiedAt": "2026-12-26"
     },
     "Q22661306": {
       "eventId": "kubernetes",
       "label": "Kubernetes",
       "description": "software to manage containers on a server-cluster",
+      "aliases": [
+        "K8s",
+        "container orchestrator"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q22909730": {
       "eventId": "webpack",
       "label": "webpack",
       "description": "open-source JavaScript module bundler",
+      "aliases": [],
       "verifiedAt": "2026-12-26"
     },
     "Q23016184": {
       "eventId": "alphago",
       "label": "AlphaGo versus Lee Sedol",
       "description": "Go match between AlphaGo and Lee Sedol",
+      "aliases": [
+        "AlphaGo vs Lee Se-dol",
+        "AlphaGo vs Lee Sedol",
+        "Lee Sedol vs AlphaGo",
+        "AlphaGo Lee",
+        "Lee Sedol versus AlphaGo",
+        "AlphaGo v Lee Se-dol",
+        "AlphaGo versus Lee Se-dol",
+        "Google DeepMind Challenge Match",
+        "AlphaGo vs. Lee Sedol",
+        "AlphaGo vs. Lee",
+        "DeepMind Challenge Match"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q23679990": {
       "eventId": "pwa",
       "label": "progressive web app",
       "description": "type of web application that can be cached through network and works as a standard native app",
+      "aliases": [
+        "PWA",
+        "progressive web application"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q24589705": {
       "eventId": "vuejs",
       "label": "Vue.js",
       "description": "JavaScript framework",
+      "aliases": [
+        "Vue",
+        "VueJS",
+        "vue"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q24901201": {
       "eventId": "imagenet",
       "label": "ImageNet",
       "description": "image dataset organized according to the WordNet hierarchy",
+      "aliases": [],
       "verifiedAt": "2026-12-26"
     },
     "Q25104949": {
       "eventId": "graphql",
       "label": "GraphQL",
       "description": "data query language developed by Facebook",
+      "aliases": [],
       "verifiedAt": "2026-12-26"
     },
     "Q26356541": {
       "eventId": "grpc",
       "label": "gRPC",
       "description": "cross-platform binary RPC protocol",
+      "aliases": [],
       "verifiedAt": "2026-12-26"
     },
     "Q27825826": {
       "eventId": "clickhouse",
       "label": "ClickHouse",
       "description": "open-source Column-oriented DBMS (columnar database management system) for online analytical processing (OLAP)",
+      "aliases": [
+        "Clickhouse"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q28127110": {
       "eventId": "influxdb",
       "label": "InfluxDB",
       "description": "open source software, a time series db platform",
+      "aliases": [],
       "verifiedAt": "2026-12-26"
     },
     "Q28325009": {
       "eventId": "alexnet",
       "label": "AlexNet",
       "description": "type of convolutional neural network",
+      "aliases": [],
       "verifiedAt": "2026-12-26"
     },
     "Q28470421": {
       "eventId": "keras",
       "label": "Keras",
       "description": "neural network library",
+      "aliases": [
+        "Keras (Python package)"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q28518314": {
       "eventId": "yarn_pkg",
       "label": "Yarn",
       "description": "JavaScript package manager",
+      "aliases": [
+        "yarn"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q28709844": {
       "eventId": "consul",
       "label": "Consul",
       "description": "software to connect and configure applications across dynamic, distributed infrastructure",
+      "aliases": [
+        "Consul"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q28915062": {
       "eventId": "airflow",
       "label": "Apache Airflow",
       "description": "open-source workflow management platform written in Python, where workflows are created via Python scripts",
+      "aliases": [
+        "Apache Airflow software project",
+        "Airflow",
+        "apache-airflow"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q28925578": {
       "eventId": "angular2",
       "label": "Angular",
       "description": "web application framework",
+      "aliases": [
+        "Angular 2+"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q28957057": {
       "eventId": "redux",
       "label": "Redux",
       "description": "JavaScript state container software library",
+      "aliases": [],
       "verifiedAt": "2026-12-26"
     },
     "Q28957072": {
       "eventId": "terraform",
       "label": "Terraform",
       "description": "software for defining and provisioning a datacenter infrastructure using configuration files",
+      "aliases": [
+        "tf",
+        "HashiCorp Terraform"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q30147525": {
       "eventId": "prettier",
       "label": "Prettier",
       "description": "JavaScript code formatter",
+      "aliases": [],
       "verifiedAt": "2026-12-26"
     },
     "Q31836133": {
       "eventId": "service_workers",
       "label": "Service Worker",
       "description": "method that enables applications to take advantage of persistent background processing, including hooks to enable bootstrapping of web applications while offline",
+      "aliases": [
+        "Service Workers"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q39072787": {
       "eventId": "flutter",
       "label": "Flutter",
       "description": "open-source UI software development kit for cross-platform applications",
+      "aliases": [
+        "flutter SDK"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q43399271": {
       "eventId": "grafana",
       "label": "Grafana",
       "description": "platform for data analytics and monitoring",
+      "aliases": [],
       "verifiedAt": "2026-12-26"
     },
     "Q47509047": {
       "eventId": "pytorch",
       "label": "PyTorch",
       "description": "open source machine learning library for Python, based on Torch",
+      "aliases": [
+        "torch"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q48989804": {
       "eventId": "pagerduty",
       "label": "PagerDuty",
       "description": "company",
+      "aliases": [
+        "PagerDuty, Inc.",
+        "pagerduty.com"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q52534999": {
       "eventId": "prometheus",
       "label": "Prometheus",
       "description": "event monitoring and alerting software",
+      "aliases": [
+        "Prometheus Time Series Collection and Processing Server"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q55080116": {
       "eventId": "onnx",
       "label": "ONNX",
       "description": "Open Neural Network Exchange",
+      "aliases": [
+        "Open Neural Network Exchange",
+        "Toffee",
+        "onnx"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q55452824": {
       "eventId": "eslint",
       "label": "ESLint",
       "description": "JavaScript code analysis software",
+      "aliases": [],
       "verifiedAt": "2026-12-26"
     },
     "Q55604651": {
       "eventId": "babel",
       "label": "Babel",
       "description": "JavaScript compiler that compiles ES2015+ code into backwards compatible JavaScript for older versions of browsers",
+      "aliases": [
+        "6to5"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q55627388": {
       "eventId": "okta",
       "label": "Okta",
       "description": "American information technology company",
+      "aliases": [
+        "Okta, Inc.",
+        "OKTA",
+        "okta.com",
+        "SaaSure Inc."
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q55630549": {
       "eventId": "jupyter",
       "label": "Project Jupyter",
       "description": "nonprofit organization that developed and supported the interactive computing products Jupyter Notebook, JupyterHub, and JupyterLab",
+      "aliases": [
+        "Jupyter"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q55637499": {
       "eventId": "webauthn",
       "label": "WebAuthn",
       "description": "public-key authentication standard",
+      "aliases": [
+        "WebAuthentication",
+        "Web Authentication",
+        "Web Authn"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q55774523": {
       "eventId": "react_native",
       "label": "React Native",
       "description": "JavaScript framework to create cross-platform mobile applications",
+      "aliases": [
+        "react-native"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q56062435": {
       "eventId": "nextjs",
       "label": "Next.js",
       "description": "JavaScript framework to create web applications",
+      "aliases": [
+        "NextJS",
+        "Next"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q56069184": {
       "eventId": "vercel",
       "label": "Vercel Inc.",
       "description": "San Francisco based cloud computing company",
+      "aliases": [
+        "Zeit",
+        "Vercel"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q56102498": {
       "eventId": "netlify",
       "label": "Netlify",
       "description": "American cloud computing company",
+      "aliases": [
+        "Netlify, Inc.",
+        "MakerLoop",
+        "MakerLoop, Inc."
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q57204236": {
       "eventId": "jamstack",
       "label": "Jamstack",
       "description": "web development architecture based on client-side JavaScript, APIs, and markup",
+      "aliases": [
+        "JavaScript, APIs, and Markup",
+        "JAMstack"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q59909615": {
       "eventId": "firebase_rtdb",
       "label": "Firebase Realtime Database",
       "description": "real time database part of the Firebase platform",
+      "aliases": [],
       "verifiedAt": "2026-12-26"
     },
     "Q61726893": {
       "eventId": "bert",
       "label": "bidirectional encoder representations from transformers",
       "description": "deep learning artificial neural network language model",
+      "aliases": [
+        "BERT",
+        "bidirectional encoder representations from transformer"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q65070939": {
       "eventId": "deno",
       "label": "Deno",
       "description": "secure runtime for JavaScript and TypeScript based on the V8 JavaScript engine and the Rust programming language",
+      "aliases": [
+        "Deno Land",
+        "deno.land",
+        "denoland"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q65121527": {
       "eventId": "jest",
       "label": "Jest",
       "description": "Delightful JavaScript Testing",
+      "aliases": [],
       "verifiedAt": "2026-12-26"
     },
     "Q88464464": {
       "eventId": "istio",
       "label": "Istio",
       "description": "open platform service mesh",
+      "aliases": [],
       "verifiedAt": "2026-12-26"
     },
     "Q88664426": {
       "eventId": "vault",
       "label": "Vault",
       "description": "cross-platform password manager and authentication tool",
+      "aliases": [
+        "HashiCorp Vault"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q94950995": {
       "eventId": "cve_system",
       "label": "Common Vulnerabilities and Exposures",
       "description": "a list of publicly known cybersecurity vulnerabilities",
+      "aliases": [
+        "CVE",
+        "CVE List",
+        "List of CVEs",
+        "CVE Database",
+        "MITRE CVE Database",
+        "MITRE CVE List",
+        "cve.mitre.org"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q95726727": {
       "eventId": "gpt2",
       "label": "GPT-2",
       "description": "series of large language models developed by OpenAI",
+      "aliases": [
+        "Generative Pre-trained Transformer 2",
+        "Generative Pretrained Transformer 2",
+        "GPT2"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q95726734": {
       "eventId": "gpt3",
       "label": "GPT-3",
       "description": "series of large language models developed by OpenAI",
+      "aliases": [
+        "Generative Pre-trained Transformer 3",
+        "Generative Pretrained Transformer 3",
+        "GPT3"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q95972615": {
       "eventId": "gatsby",
       "label": "Gatsby",
       "description": "JavaScript-based site generator for React",
+      "aliases": [
+        "gatsbyjs"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q96237091": {
       "eventId": "openai_api",
       "label": "OpenAI API",
       "description": "various AI APIs, products of OpenAI",
+      "aliases": [],
       "verifiedAt": "2026-12-26"
     },
     "Q96324273": {
       "eventId": "etcd",
       "label": "etcd",
       "description": "a distributed key-value database system",
+      "aliases": [
+        "etcdctl",
+        "etcdutl"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q96474452": {
       "eventId": "fastlane",
       "label": "fastlane",
       "description": "automation platform for Android and iOS development",
+      "aliases": [],
       "verifiedAt": "2026-12-26"
     },
     "Q96869835": {
       "eventId": "helm",
       "label": "Helm",
       "description": "package manager for Kubernetes",
+      "aliases": [],
       "verifiedAt": "2026-12-26"
     },
     "Q97185096": {
       "eventId": "github_actions",
       "label": "GitHub Actions",
       "description": "software workflow automation from GitHub",
+      "aliases": [],
       "verifiedAt": "2026-12-26"
     },
     "Q97371579": {
       "eventId": "oauth",
       "label": "OAuth 2",
       "description": "version of the open standard for authorization",
+      "aliases": [
+        "OAuth 2.0",
+        "OAuth 2.1",
+        "OAuth2"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q97455771": {
       "eventId": "swiftui",
       "label": "SwiftUI",
       "description": "software framework developed by Apple",
+      "aliases": [],
       "verifiedAt": "2026-12-26"
     },
     "Q98731903": {
       "eventId": "cockroachdb",
       "label": "CockroachDB",
       "description": "distributed database management system",
+      "aliases": [],
       "verifiedAt": "2026-12-26"
     },
     "Q102171343": {
       "eventId": "containerd",
       "label": "containerd",
       "description": "container runtime",
+      "aliases": [],
       "verifiedAt": "2026-12-26"
     },
     "Q102173844": {
       "eventId": "tailwind",
       "label": "Tailwind CSS",
       "description": "utility-first CSS framework",
+      "aliases": [
+        "Tailwind",
+        "TailwindCSS"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q104852562": {
       "eventId": "zero_trust",
       "label": "zero trust architecture",
       "description": "design and implementation strategy of IT systems where users and devices should not be trusted by default, even if they are connected to a privileged network such as a corporate LAN and even if they were previously verified",
+      "aliases": [
+        "zero trust network architecture",
+        "zero trust network",
+        "ZTA",
+        "ZTNA",
+        "ZT",
+        "perimeterless security",
+        "zero trust network access",
+        "zero trust security"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q105078662": {
       "eventId": "dalle",
       "label": "DALL-E",
       "description": "image-generating deep-learning model",
+      "aliases": [
+        "DALL·E",
+        "DALL E"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q105276783": {
       "eventId": "ray",
       "label": "Ray",
       "description": "distributed computing framework",
+      "aliases": [
+        "ray"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q106201926": {
       "eventId": "weaviate",
       "label": "Weaviate",
       "description": "cloud-native, modular, real-time vector search engine",
+      "aliases": [
+        "vector search engine",
+        "vector database"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q107381745": {
       "eventId": "mlflow",
       "label": "mlflow",
       "description": "Python library",
+      "aliases": [],
       "verifiedAt": "2026-12-26"
     },
     "Q107382298": {
       "eventId": "transformers_lib",
       "label": "transformers",
       "description": "Python library from Hugging Face containing Transformers",
+      "aliases": [
+        "Huggingface Transformers",
+        "Huggingface Transformers Library",
+        "Hugging Face Transformers"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q107435063": {
       "eventId": "github_copilot",
       "label": "GitHub Copilot",
       "description": "artificial intelligence tool for code autocompletion",
+      "aliases": [
+        "Copilot"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q107610347": {
       "eventId": "dbt",
       "label": "data build tool",
       "description": "data analytics transformation tool",
+      "aliases": [
+        "dbt"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q107711739": {
       "eventId": "alphafold2",
       "label": "AlphaFold2",
       "description": "computer software to predict 3D protein structures",
+      "aliases": [
+        "AlphaFold 2"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q108282404": {
       "eventId": "snyk",
       "label": "Snyk",
       "description": "Snyk (pronounced sneak) is a developer-first platform for securing code, dependencies, containers, and infrastructure as code",
+      "aliases": [],
       "verifiedAt": "2026-12-26"
     },
     "Q111012643": {
       "eventId": "timescaledb",
       "label": "TimescaleDB",
       "description": "open-source time series database",
+      "aliases": [],
       "verifiedAt": "2026-12-26"
     },
     "Q111590996": {
       "eventId": "vite",
       "label": "Vite",
       "description": "open-source JavaScript module bundler",
+      "aliases": [
+        "Vite.js",
+        "vite",
+        "ViteJS"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q113048518": {
       "eventId": "bun",
       "label": "Bun",
       "description": "JavaScript runtime",
+      "aliases": [],
       "verifiedAt": "2026-12-26"
     },
     "Q113660857": {
       "eventId": "stable_diffusion",
       "label": "Stable Diffusion",
       "description": "image-generating machine learning model",
+      "aliases": [
+        "SD"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q114646061": {
       "eventId": "jetpack_compose",
       "label": "Jetpack Compose",
       "description": "Android UI development framework in Kotlin",
+      "aliases": [
+        "Compose"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q114769542": {
       "eventId": "astro",
       "label": "Astro",
       "description": "JavaScript framework",
+      "aliases": [
+        "Astro.build",
+        "Astro framework",
+        "AstroJS",
+        "Astro.js"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q115564437": {
       "eventId": "chatgpt",
       "label": "ChatGPT",
       "description": "artificial intelligence chatbot developed by OpenAI",
+      "aliases": [
+        "Chat Generative Pre-trained Transformer",
+        "Chatbot Generative Pre-trained Transformer",
+        "Chat generative pre-trained transformer",
+        "Chat GPT",
+        "Chatgpt",
+        "Chat.openai.com/chat",
+        "GPTChat",
+        "Chatbot GPT",
+        "Chat.openai.com",
+        "chatgpt.com",
+        "Generative Pre-trained Transformer"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q116197108": {
       "eventId": "ebpf",
       "label": "eBPF",
       "description": "Sandbox technology within the Linux kernel",
+      "aliases": [
+        "extended Berkeley Packet Filter"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q116894231": {
       "eventId": "llama_meta",
       "label": "LLaMA",
       "description": "large language model by Meta AI",
+      "aliases": [
+        "Llama",
+        "Large Language Model Meta AI"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q117340550": {
       "eventId": "langchain",
       "label": "LangChain",
       "description": "language model application development framework",
+      "aliases": [],
       "verifiedAt": "2026-12-26"
     },
     "Q120759195": {
       "eventId": "whisper",
       "label": "Whisper",
       "description": "machine learning model for speech recognition and transcription",
+      "aliases": [
+        "openai-whisper",
+        "OpenAI Whisper"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q121362277": {
       "eventId": "rag_pattern",
       "label": "retrieval-augmented generation",
       "description": "Type of information retrieval using LLMs",
+      "aliases": [
+        "RAG",
+        "retrieval augmented generation (RAG)",
+        "retrieval-based generation",
+        "retrieval augmented generation"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q121746046": {
       "eventId": "opentelemetry",
       "label": "OpenTelemetry",
       "description": "",
+      "aliases": [],
       "verifiedAt": "2026-12-26"
     },
     "Q124047549": {
       "eventId": "tauri",
       "label": "Tauri",
       "description": "open-source software framework designed to create cross-platform desktop applications",
+      "aliases": [],
       "verifiedAt": "2026-12-26"
     },
     "Q124636097": {
       "eventId": "ollama",
       "label": "Ollama",
       "description": "software for running large language models (LLMs) on a local computer or in the cloud",
+      "aliases": [],
       "verifiedAt": "2026-12-26"
     },
     "Q124705023": {
       "eventId": "prisma",
       "label": "Prisma ORM",
       "description": "ORM for Node.js & TypeScript",
+      "aliases": [
+        "Prisma"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q124842894": {
       "eventId": "envoy_proxy",
       "label": "Envoy",
       "description": "service proxy",
+      "aliases": [
+        "Envoy proxy"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q125635483": {
       "eventId": "remix",
       "label": "React Router",
       "description": "web development framework",
+      "aliases": [
+        "react-router",
+        "Remix"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q130258199": {
       "eventId": "ai_winter_1",
       "label": "AI winter 1974–1980",
       "description": "first AI winter caused by failed goals and funding cuts",
+      "aliases": [
+        "first AI winter"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q131417404": {
       "eventId": "cloudflare_workers",
       "label": "Cloudflare Workers",
       "description": "JavaScript edge runtime environment",
+      "aliases": [],
       "verifiedAt": "2026-12-26"
     },
     "Q131939003": {
       "eventId": "huggingface_hub",
       "label": "Hugging Face Hub",
       "description": "large language model community and hosting provider",
+      "aliases": [],
       "verifiedAt": "2026-12-26"
     },
     "Q131980386": {
       "eventId": "cursor_ide",
       "label": "Cursor",
       "description": "source code editor developed by Anysphere",
+      "aliases": [
+        "Cursor IDE"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q133436854": {
       "eventId": "mcp_protocol",
       "label": "Model Context Protocol",
       "description": "protocol for applications to provide context to LLMs",
+      "aliases": [
+        "MCP"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q135228370": {
       "eventId": "pgvector",
       "label": "pgvector",
       "description": "search software for PostgreSQL",
+      "aliases": [],
       "verifiedAt": "2026-12-26"
     },
     "Q136309472": {
       "eventId": "soc2",
       "label": "SOC 2",
       "description": "AICPA report on controls at a service organization relevant to security, availability, processing integrity, confidentiality, or privacy.",
+      "aliases": [
+        "SOC for Service Organizations: Trust Services Criteria",
+        "System and Organization Controls 2"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q136309791": {
       "eventId": "pinecone",
       "label": "Pinecone",
       "description": "vector database management system developed by Pinecone Systems, Inc.",
+      "aliases": [
+        "Pinecone Vector Database",
+        "Pinecode Database"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q136776342": {
       "eventId": "supabase",
       "label": "Supabase",
       "description": "open-source Postgres development platform",
+      "aliases": [
+        "open source Firebase alternative"
+      ],
       "verifiedAt": "2026-12-26"
     },
     "Q137368720": {
       "eventId": "dependabot",
       "label": "Dependabot",
       "description": "automation for dependency updates on Github",
+      "aliases": [],
       "verifiedAt": "2026-12-26"
     },
     "Q137793309": {
       "eventId": "vllm",
       "label": "vLLM",
       "description": "open-source software for large language model inference",
+      "aliases": [],
       "verifiedAt": "2026-12-26"
     },
     "Q138634162": {
       "eventId": "pulumi",
       "label": "Pulumi",
       "description": "infrastructure automation software",
+      "aliases": [],
       "verifiedAt": "2026-12-26"
     },
     "Q138660462": {
       "eventId": "argocd",
       "label": "Argo CD",
       "description": "declarative, GitOps continuous delivery tool for Kubernetes",
+      "aliases": [],
       "verifiedAt": "2026-12-26"
     },
     "Q141863116": {
       "eventId": "storybook",
       "label": "Storybook",
       "description": "open-source tool for building user interface components",
+      "aliases": [
+        "storybookjs"
+      ],
       "verifiedAt": "2026-12-26"
     }
   }

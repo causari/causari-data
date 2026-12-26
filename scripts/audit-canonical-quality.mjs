@@ -16,8 +16,60 @@
 
 import { readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
-import { fileURLToPath } from 'node:url';
+import { fileURLToPath, pathToFileURL } from 'node:url';
 
+const WIKIDATA_STOPWORDS = new Set([
+  'the', 'of', 'and', 'in', 'to', 'for', 'on', 'at', 'by', 'with', 'from', 'as', 'an', 'is', 'are', 'be', 'or', 'its', 'it', 'vs', 'via',
+  'system', 'systems', 'model', 'models', 'language', 'languages', 'programming', 'software', 'tool', 'tools',
+  'framework', 'frameworks', 'library', 'libraries', 'platform', 'platforms', 'service', 'services',
+  'network', 'networks', 'data', 'database', 'databases', 'web', 'app', 'apps', 'application', 'applications',
+  'code', 'open', 'source', 'project', 'standard', 'standards', 'protocol', 'protocols',
+  'architecture', 'engine', 'server', 'cloud', 'api', 'apis', 'computing', 'computer',
+  'first', 'new', 'v2', 'js', 'db', 'ai', 'ml', 'lib', 'pkg', 'ide', 'orm', 'os',
+]);
+
+function normalizeWikidataText(value) {
+  return String(value || '')
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, ' ')
+    .trim();
+}
+
+function significantTokens(value) {
+  const norm = normalizeWikidataText(value);
+  if (!norm) return new Set();
+  return new Set(norm.split(' ').filter((tok) => tok.length >= 2 && !WIKIDATA_STOPWORDS.has(tok)));
+}
+
+/**
+ * Offline sanity check that a Wikidata entity's label or aliases share at least
+ * one non-generic term (or exact multi-word phrase, allowing 1-char names such
+ * as "C" via aliases like "C programming language") with the event's title/id.
+ */
+export function wikidataEntryMatchesEvent(event, entry) {
+  const eventPhrases = [normalizeWikidataText(event?.title), normalizeWikidataText(event?.id)].filter(Boolean);
+  const eventTokens = new Set([...significantTokens(event?.title), ...significantTokens(event?.id)]);
+  const wdTexts = [entry?.label || '', ...(Array.isArray(entry?.aliases) ? entry.aliases : [])].filter(Boolean);
+
+  for (const text of wdTexts) {
+    for (const tok of significantTokens(text)) {
+      if (eventTokens.has(tok)) return true;
+    }
+    const normWd = normalizeWikidataText(text);
+    const words = normWd.split(' ').filter(Boolean);
+    if (words.length >= 2) {
+      const padded = ' ' + normWd + ' ';
+      if (eventPhrases.some((phrase) => (' ' + phrase + ' ').includes(padded))) {
+        return true;
+      }
+    }
+  }
+  return false;
+}
+
+function main() {
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const read = (path) => JSON.parse(readFileSync(join(ROOT, path), 'utf8'));
 
@@ -187,6 +239,17 @@ for (const event of wikidataEvents) {
   if (!DATE_RE.test(String(entry.verifiedAt || ''))) {
     errors.push('wikidata-labels.json entry ' + qid + ' (' + event.id + ') missing YYYY-MM-DD verifiedAt');
   }
+  if (!Array.isArray(entry.aliases) || entry.aliases.some((alias) => typeof alias !== 'string')) {
+    errors.push('wikidata-labels.json entry ' + qid + ' (' + event.id + ') missing aliases array');
+  } else if (!wikidataEntryMatchesEvent(event, entry) && !String(entry.note || '').trim()) {
+    const aliasPreview = entry.aliases.slice(0, 4).join(', ');
+    errors.push(
+      'wikidataId ' + qid + ' on event ' + event.id + ' (' + JSON.stringify(event.title) + ')'
+      + ' has no term in common with Wikidata label ' + JSON.stringify(entry.label)
+      + (aliasPreview ? ' or aliases [' + aliasPreview + ']' : '')
+      + ' — verify the Q-id or add an explicit "note" in data/quality/wikidata-labels.json'
+    );
+  }
 }
 if (wikidataItems) {
   for (const [qid, entry] of Object.entries(wikidataItems)) {
@@ -221,3 +284,8 @@ if (errors.length) {
 }
 
 console.log('\n✓ Canonical quality gate passed');
+}
+
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  main();
+}
