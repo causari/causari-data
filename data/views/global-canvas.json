@@ -1,6 +1,6 @@
 {
   "id": "global-canvas-v1",
-  "version": "1.6.2",
+  "version": "1.6.5",
   "title": "Causari Global Canvas",
   "description": "Curated projection of canonical Causari events for the default /app timeline. This is not the union of all packs.",
   "source": "data/events.json",
@@ -119,7 +119,11 @@
     "lehman-brothers-bankruptcy-2008",
     "paris-agreement-adoption-2015",
     "who-covid19-pandemic-assessment-2020",
-    "oecd-global-ai-adoption-survey-2026"
+    "oecd-global-ai-adoption-survey-2026",
+    "anthropic-ai-research-safeguards-2026",
+    "anthropic-claude-conjectures-2026",
+    "google-gemini-helium-2026",
+    "anthropic-claude-opus-sonnet-56-2026"
   ],
   "presentation": {
     "big-bang": {
@@ -551,6 +555,26 @@
       "lod": 2,
       "tag": "AI-Career",
       "lane": "career"
+    },
+    "anthropic-ai-research-safeguards-2026": {
+      "lod": 2,
+      "lane": "modern-world",
+      "tag": "AI"
+    },
+    "anthropic-claude-conjectures-2026": {
+      "lod": 2,
+      "lane": "modern-world",
+      "tag": "AI"
+    },
+    "google-gemini-helium-2026": {
+      "lod": 2,
+      "lane": "modern-world",
+      "tag": "AI"
+    },
+    "anthropic-claude-opus-sonnet-56-2026": {
+      "lod": 2,
+      "lane": "modern-world",
+      "tag": "AI"
     }
   },
   "promotedFromPacks": {
@@ -677,6 +701,166 @@
       "toEvent": "write",
       "relationship": "context",
       "reason": "Writing is structurally related to language, but its emergence also depends on notation systems, cognition and sociohistorical institutions; represent this as context rather than a single direct cause."
+    },
+    {
+      "id": "us-ai-cryptography-disclosure-response-2026--context-->anthropic-claude-opus-sonnet-56-2026",
+      "fromEvent": "us-ai-cryptography-disclosure-response-2026",
+      "toEvent": "anthropic-claude-opus-sonnet-56-2026",
+      "relationship": "context",
+      "reason": "Anthropic's 5.6 launch post says Opus 5.6 and Sonnet 5.6 ship classifiers that redirect some queries, including most cryptography research, to earlier models, citing the AI-found cryptographic weaknesses that the December 2 US statement referred to. Both respond to those discoveries; neither causes the other.",
+      "sources": [
+        {
+          "type": "official",
+          "citation": "Anthropic — Introducing Claude Opus 5.6 and Claude Sonnet 5.6, 21 Dec 2026",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+        },
+        {
+          "type": "official",
+          "citation": "Anthropic and OpenAI — Joint statement on recent advances in cryptography, 5 Dec 2026",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+        }
+      ]
+    },
+    {
+      "id": "chatgpt--context-->openai-gpt63-astra-2026",
+      "fromEvent": "chatgpt",
+      "toEvent": "openai-gpt63-astra-2026",
+      "relationship": "context",
+      "reason": "GPT-6.3 Astra is OpenAI's new flagship model, rolled out in ChatGPT. This marks the same OpenAI product line, not a direct technical step from the 2022 ChatGPT release.",
+      "sources": [
+        {
+          "type": "official",
+          "citation": "OpenAI — Introducing GPT-6.3 Astra, 11 Dec 2026",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+        }
+      ]
+    },
+    {
+      "id": "openai-gpt63-astra-2026--context-->anthropic-claude-opus-sonnet-56-2026",
+      "fromEvent": "openai-gpt63-astra-2026",
+      "toEvent": "anthropic-claude-opus-sonnet-56-2026",
+      "relationship": "context",
+      "reason": "Peer comparison, not lineage: Anthropic's 5.6 launch post benchmarks Opus 5.6 directly against GPT-6.3 Astra. Results are vendor-reported.",
+      "sources": [
+        {
+          "type": "official",
+          "citation": "Anthropic — Introducing Claude Opus 5.6 and Claude Sonnet 5.6, 21 Dec 2026",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+        }
+      ]
+    },
+    {
+      "id": "google-gemini-helium-2026--context-->anthropic-claude-opus-sonnet-56-2026",
+      "fromEvent": "google-gemini-helium-2026",
+      "toEvent": "anthropic-claude-opus-sonnet-56-2026",
+      "relationship": "context",
+      "reason": "Peer comparison, not lineage: Anthropic's 5.6 launch post lists Gemini Helium among the other industry models in its benchmark tables. Results are vendor-reported.",
+      "sources": [
+        {
+          "type": "official",
+          "citation": "Anthropic — Introducing Claude Opus 5.6 and Claude Sonnet 5.6, 21 Dec 2026",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+        }
+      ]
+    },
+    {
+      "id": "huggingface_hub--context-->alibaba-qwen4-release-2026",
+      "fromEvent": "huggingface_hub",
+      "toEvent": "alibaba-qwen4-release-2026",
+      "relationship": "context",
+      "reason": "The Qwen team released the Qwen4-35B-A3B open weights on Hugging Face Hub (and ModelScope), the open-model distribution hub. Distribution context, not causation.",
+      "sources": [
+        {
+          "type": "official",
+          "citation": "Qwen team — Qwen4 repository, release news",
+          "url": "https://github.com/QwenLM/qwen4"
+        }
+      ]
+    },
+    {
+      "id": "huggingface_hub--context-->google-medgemma2-release-2026",
+      "fromEvent": "huggingface_hub",
+      "toEvent": "google-medgemma2-release-2026",
+      "relationship": "context",
+      "reason": "Google distributes MedGemma 2's open checkpoints on Hugging Face (google/medgemma-2-*), the same open-model distribution hub. Distribution context, not causation.",
+      "sources": [
+        {
+          "type": "official",
+          "citation": "Google Research — Introducing MedGemma 2",
+          "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/"
+        }
+      ]
+    },
+    {
+      "id": "anthropic-ai-research-safeguards-2026--context-->anthropic-claude-opus-sonnet-56-2026",
+      "fromEvent": "anthropic-ai-research-safeguards-2026",
+      "toEvent": "anthropic-claude-opus-sonnet-56-2026",
+      "relationship": "context",
+      "reason": "Opus 5.6 is the first model shipped with the LLM-pretraining research classifier announced on December 18; Sonnet 5.6 does not have this classifier. This records the policy being implemented, not a cause of the release.",
+      "sources": [
+        {
+          "type": "official",
+          "citation": "Anthropic — Expanding our safeguards on AI research, 18 Dec 2026",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+        },
+        {
+          "type": "official",
+          "citation": "Anthropic — Introducing Claude Opus 5.6 and Claude Sonnet 5.6, 21 Dec 2026",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+        }
+      ]
+    },
+    {
+      "id": "anthropic-automated-rd-risk-update-2026--context-->anthropic-ai-research-safeguards-2026",
+      "fromEvent": "anthropic-automated-rd-risk-update-2026",
+      "toEvent": "anthropic-ai-research-safeguards-2026",
+      "relationship": "context",
+      "reason": "Both posts address risk from AI-accelerated AI R&D and describe the same pacing measures: a delayed next pretraining run and a trial 14-day waiting period before using new frontier models for capabilities research. The safeguards post links the December AI R&D Risk Update. Shared rationale, not a stated cause.",
+      "sources": [
+        {
+          "type": "official",
+          "citation": "Anthropic — Updating the alignment and AI R&D risk assessments from our August Risk Report, 10 Dec 2026",
+          "url": "https://www.anthropic.com/news/risk-report-updates"
+        },
+        {
+          "type": "official",
+          "citation": "Anthropic — Expanding our safeguards on AI research, 18 Dec 2026",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+        }
+      ]
+    },
+    {
+      "id": "alphafold2--context-->anthropic-claude-conjectures-2026",
+      "fromEvent": "alphafold2",
+      "toEvent": "anthropic-claude-conjectures-2026",
+      "relationship": "context",
+      "reason": "Anthropic's Claude Conjectures announcement says its agents ran models that predict how molecules fold, and one figure caption cites an AlphaFold model (version not stated). AI-for-biology context, not a prerequisite.",
+      "sources": [
+        {
+          "type": "official",
+          "citation": "Anthropic — Claude Conjectures announcement, 17 Dec 2026",
+          "url": "https://www.anthropic.com/conjectures"
+        }
+      ]
+    },
+    {
+      "id": "nist-first-pqc-standards-2024--context-->us-ai-cryptography-disclosure-response-2026",
+      "fromEvent": "nist-first-pqc-standards-2024",
+      "toEvent": "us-ai-cryptography-disclosure-response-2026",
+      "relationship": "context",
+      "reason": "The December 2 US statement says the Administration has further accelerated the national transition to post-quantum cryptography, for which NIST's FIPS 203–205 are the US standards. The statement does not name NIST, so this is context only.",
+      "sources": [
+        {
+          "type": "official",
+          "citation": "ONCD / NSA / CISA — Joint statement on recent advances in cryptographic and cybersecurity capabilities",
+          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/"
+        },
+        {
+          "type": "official",
+          "citation": "NIST — NIST releases first three final PQC standards",
+          "url": "https://csrc.nist.gov/news/2024/postquantum-cryptography-fips-approved"
+        }
+      ]
     }
   ],
   "filterPolicy": {

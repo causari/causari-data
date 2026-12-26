@@ -8699,5 +8699,160 @@
     "scope": "world",
     "globalVisibility": "contextual",
     "canonicalOrigin": "ai-career-radar-2026"
+  },
+  {
+    "id": "anthropic-ai-research-safeguards-2026",
+    "date": "2026-12-18",
+    "yearNum": 2026,
+    "yearLabel": "2026-12-18",
+    "dateLabel": "2026-12-18",
+    "precision": "day",
+    "impactScore": 0.6,
+    "globalVisibility": "contextual",
+    "scope": "world",
+    "status": "completed",
+    "canonicalOrigin": "core",
+    "title": "Anthropic announces expanded AI research safeguards",
+    "title_vi": "Anthropic công bố mở rộng giới hạn nghiên cứu AI",
+    "description": "Anthropic announced restrictions on LLM pretraining assistance beginning with its next Opus model and disclosed training changes already made to public models. The announced restrictions are not evidence that the next model has shipped or that the measures eliminate risk.",
+    "description_vi": "Anthropic công bố giới hạn hỗ trợ nghiên cứu tiền huấn luyện LLM từ phiên bản Opus tiếp theo và mô tả thay đổi huấn luyện đã áp dụng cho model công khai. Công bố không chứng minh model tiếp theo đã phát hành hay rủi ro đã được loại bỏ.",
+    "domains": [
+      "technology",
+      "systems"
+    ],
+    "tags": [
+      "ai",
+      "ai-safety",
+      "governance"
+    ],
+    "knowledgeLayer": "world",
+    "sources": [
+      {
+        "type": "official",
+        "citation": "Anthropic announces expanded AI research safeguards — 2026-12-18",
+        "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+      }
+    ],
+    "provenance": {
+      "publicationDate": "2026-12-18",
+      "curationNote": "Provisional editorial score 0.60, lower bound of SCHEMA.md notable category, consistent with PR #40; not a measured statistic or confidence estimate.",
+      "impactRationale": "A frontier developer publicly commits to limiting a specific class of research assistance; relevant to governance and access."
+    }
+  },
+  {
+    "id": "anthropic-claude-conjectures-2026",
+    "date": "2026-12-17",
+    "yearNum": 2026,
+    "yearLabel": "2026-12-17",
+    "dateLabel": "2026-12-17",
+    "precision": "day",
+    "impactScore": 0.6,
+    "globalVisibility": "contextual",
+    "scope": "world",
+    "status": "completed",
+    "canonicalOrigin": "core",
+    "title": "Anthropic launches Claude Conjectures catalog",
+    "title_vi": "Anthropic ra mắt danh mục Claude Conjectures",
+    "description": "Anthropic published a curated catalog of AI-assisted biological research conjectures and announced a grant program of up to $100 million for experimental follow-up. The conjectures are not established discoveries; the funding ceiling is a commitment, not disbursement.",
+    "description_vi": "Anthropic công bố danh mục giả thuyết nghiên cứu sinh học có AI hỗ trợ và chương trình tài trợ kiểm chứng thực nghiệm tối đa 100 triệu USD. Các giả thuyết chưa phải phát hiện đã xác nhận; mức tài trợ tối đa không phải tiền đã giải ngân.",
+    "domains": [
+      "technology",
+      "science"
+    ],
+    "tags": [
+      "ai",
+      "science",
+      "research"
+    ],
+    "knowledgeLayer": "world",
+    "sources": [
+      {
+        "type": "official",
+        "citation": "Anthropic launches Claude Conjectures catalog — 2026-12-17",
+        "url": "https://www.anthropic.com/conjectures"
+      }
+    ],
+    "provenance": {
+      "publicationDate": "2026-12-17",
+      "curationNote": "Provisional editorial score 0.60, lower bound of SCHEMA.md notable category, consistent with PR #40; not a measured statistic or confidence estimate.",
+      "impactRationale": "Creates a public mechanism for experimental follow-up of AI-generated research ideas."
+    }
+  },
+  {
+    "id": "google-gemini-helium-2026",
+    "date": "2026-12-18",
+    "yearNum": 2026,
+    "yearLabel": "2026-12-18",
+    "dateLabel": "2026-12-18",
+    "precision": "day",
+    "impactScore": 0.6,
+    "globalVisibility": "contextual",
+    "scope": "world",
+    "status": "completed",
+    "canonicalOrigin": "core",
+    "title": "Google publishes Gemini Helium model card",
+    "title_vi": "Google công bố model card Gemini Helium",
+    "description": "Google DeepMind published the Gemini Helium model card describing a model for high-volume tasks and parallel subagents. Its claimed efficiency and performance improvements are vendor evaluations, not independently established operating costs.",
+    "description_vi": "Google DeepMind công bố model card Gemini Helium cho tác vụ khối lượng lớn và các subagent song song. Cải thiện hiệu suất do hãng báo cáo, chưa phải chi phí vận hành được xác minh độc lập.",
+    "domains": [
+      "technology",
+      "systems"
+    ],
+    "tags": [
+      "ai",
+      "agents",
+      "inference"
+    ],
+    "knowledgeLayer": "world",
+    "sources": [
+      {
+        "type": "official",
+        "citation": "Google publishes Gemini Helium model card — 2026-12-18",
+        "url": "https://deepmind.google/models/model-cards/gemini-helium/"
+      }
+    ],
+    "provenance": {
+      "publicationDate": "2026-12-18",
+      "curationNote": "Provisional editorial score 0.60, lower bound of SCHEMA.md notable category, consistent with PR #40; not a measured statistic or confidence estimate.",
+      "impactRationale": "Targets inference efficiency for high-volume agent workloads; contextual rather than civilization-level milestone."
+    }
+  },
+  {
+    "id": "anthropic-claude-opus-sonnet-56-2026",
+    "date": "2026-12-21",
+    "yearNum": 2026,
+    "yearLabel": "2026-12-21",
+    "dateLabel": "2026-12-21",
+    "precision": "day",
+    "impactScore": 0.6,
+    "globalVisibility": "contextual",
+    "scope": "world",
+    "status": "completed",
+    "canonicalOrigin": "core",
+    "title": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6",
+    "title_vi": "Anthropic ra mắt Claude Opus 5.6 và Sonnet 5.6",
+    "description": "Anthropic announced Claude Opus 5.6 and Sonnet 5.6 for coding, analysis and design, retaining their predecessors’ per-token prices. The company reported gains in vision and spatial reasoning; benchmark results are vendor-reported.",
+    "description_vi": "Anthropic công bố Claude Opus 5.6 và Sonnet 5.6 cho lập trình, phân tích và thiết kế, giữ giá mỗi token như phiên bản trước. Các cải thiện về thị giác và suy luận không gian do hãng báo cáo.",
+    "domains": [
+      "technology",
+      "systems"
+    ],
+    "tags": [
+      "ai",
+      "models"
+    ],
+    "knowledgeLayer": "world",
+    "sources": [
+      {
+        "type": "official",
+        "citation": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 — 2026-12-21",
+        "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+      }
+    ],
+    "provenance": {
+      "publicationDate": "2026-12-21",
+      "curationNote": "Provisional editorial score 0.60, not an empirical measurement.",
+      "impactRationale": "Contextual release milestone for general-purpose AI models used in applied software and design workflows."
+    }
   }
 ]

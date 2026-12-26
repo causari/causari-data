@@ -10,7 +10,8 @@
 //   node scripts/ingest-openfootball.mjs           # fetch live + merge into pack
 //   node scripts/ingest-openfootball.mjs <file.json>   # use a local snapshot
 //
-// Run daily (see .github/workflows/ingest.yml) so the pack tracks the tournament.
+// Run manually via workflow_dispatch (see .github/workflows/ingest.yml).
+// Use --out <dir> to write to an alternate pack directory (e.g. a temp copy).
 //
 // ── MERGE CONTRACT (why this stopped clobbering the causal graph) ────────────
 // For an event the ingest already knows (same id), it refreshes ONLY the fields
@@ -29,20 +30,49 @@ import { validatePackData } from './validate-pack.mjs';
 import { assessCausalQuality } from './causal-quality.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
-const OUT = join(ROOT, 'packs', 'worldcup-2026');
+const DEFAULT_OUT = join(ROOT, 'packs', 'worldcup-2026');
 const SRC = 'https://raw.githubusercontent.com/openfootball/worldcup.json/master/2026/worldcup.json';
 const SOURCE = { type: 'open-data', citation: 'openfootball/worldcup.json (public domain)', url: 'https://github.com/openfootball/worldcup.json' };
 const MONTHS = ['January','February','March','April','May','June','July','August','September','October','November','December'];
 
+function parseArgs(argv) {
+  let file = null;
+  let outDir = DEFAULT_OUT;
+  for (let i = 0; i < argv.length; i++) {
+    if (argv[i] === '--out' && argv[i + 1]) {
+      outDir = argv[++i];
+    } else if (!argv[i].startsWith('--') && !file) {
+      file = argv[i];
+    }
+  }
+  return { file, outDir };
+}
+
+const { file: INPUT_FILE, outDir: OUT } = parseArgs(process.argv.slice(2));
+
 // Fields openfootball is authoritative for and may refresh on an existing event.
 // Everything else already on disk (curated whyItMatters, nextWatchpoints, extra
-// entities/tags, kickoff) is PRESERVED — that is the whole point of the merge.
-const INGEST_OWNED = new Set(['title', 'date', 'dateLabel', 'status', 'yearNum', 'yearLabel', 'precision', 'sources']);
+// entities/tags, curated sources, kickoff) is PRESERVED — that is the whole point of the merge.
+const INGEST_OWNED = new Set(['title', 'date', 'dateLabel', 'status', 'yearNum', 'yearLabel', 'precision']);
 // A whyItMatters that matches these is mechanical — safe for the ingest to replace
 // with its own fallback (or leave for the editorial pass to enrich). A NON-templated
 // whyItMatters is curated and must never be overwritten.
 const TEMPLATED_WHY = [/^scorers:/i, /^full-time\s+\d/i, /^upcoming\s+.*match/i];
 const isTemplatedWhy = (w) => TEMPLATED_WHY.some((re) => re.test(String(w ?? '')));
+const PLACEHOLDER_TEAM_RE = /^(?:[WL]\d{2,3}|[123][A-L](?:\/[A-L])*|Winner\b|Loser\b|Runner-up\b|TBD\b|TBC\b)/i;
+const isPlaceholderTeam = (name) => PLACEHOLDER_TEAM_RE.test(String(name ?? '').trim());
+const isPlaceholderEvent = (ev) => {
+  if (!ev || ev.status !== 'scheduled' || !/^wc2026-/.test(String(ev.id ?? ''))) return false;
+  const teamsFromTitle = String(ev.title ?? '').split(/\s+vs\s+/i).map((s) => s.trim()).filter(Boolean);
+  if (teamsFromTitle.length === 2 && teamsFromTitle.some(isPlaceholderTeam)) return true;
+  return Array.isArray(ev.entities) && ev.entities.some(isPlaceholderTeam);
+};
+const laneKeyOf = (ev) => {
+  const entities = Array.isArray(ev?.entities) ? ev.entities : [];
+  const lane = entities.find((x) => /^(?:group [a-l]|round of \d+|quarter-final|semi-final|match for third place|final)$/i.test(String(x).trim()));
+  return lane ? lane.trim().toLowerCase() : '';
+};
+const finalScore = (score) => (score && (score.et || score.ft)) || null;
 
 function readJsonIfExists(path, fallback) {
   if (!existsSync(path)) return fallback;
@@ -54,8 +84,7 @@ const slug = (s) => String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,
 const dateLabel = (iso) => { const [y, m, d] = iso.split('-').map(Number); return `${MONTHS[m - 1]} ${d}, ${y}`; };
 
 async function loadMatches() {
-  const arg = process.argv[2];
-  if (arg) return JSON.parse(readFileSync(arg, 'utf8')).matches;
+  if (INPUT_FILE) return JSON.parse(readFileSync(INPUT_FILE, 'utf8')).matches;
   const res = await fetch(SRC);
   if (!res.ok) throw new Error(`fetch ${SRC} -> ${res.status}`);
   return (await res.json()).matches;
@@ -69,17 +98,29 @@ function buildEvents(matches) {
     let id = `wc2026-${slug(t1)}-${slug(t2)}-${m.date.slice(5).replace('-', '')}`;
     while (seen.has(id)) id += 'x';
     seen.add(id);
-    const played = !!(m.score && m.score.ft);
+    const score = finalScore(m.score);
+    const played = !!score;
     const dd = dateLabel(m.date);
     let title, description, whyItMatters, impactScore;
     if (played) {
-      const [a, b] = m.score.ft;
+      const [a, b] = score;
+      const hasEt = !!(m.score && m.score.et);
+      const pen = m.score && Array.isArray(m.score.p) && m.score.p.length === 2 ? m.score.p : null;
       title = `${t1} ${a}–${b} ${t2}`;
-      const verb = a > b ? 'beat' : (b > a ? 'lost to' : 'drew');
-      description = `${t1} ${verb} ${t2} ${a}–${b} in ${lane}.`;
+      if (pen) {
+        const [p1, p2] = pen;
+        const penWinner = p1 > p2 ? t1 : (p2 > p1 ? t2 : null);
+        const penHi = Math.max(p1, p2), penLo = Math.min(p1, p2);
+        description = penWinner
+          ? `${t1} drew ${t2} ${a}–${b}${hasEt ? ' after extra time' : ''} in ${lane}; ${penWinner} won ${penHi}–${penLo} on penalties and advanced.`
+          : `${t1} drew ${t2} ${a}–${b}${hasEt ? ' after extra time' : ''} in ${lane} (${p1}–${p2} on penalties).`;
+      } else {
+        const verb = a > b ? 'beat' : (b > a ? 'lost to' : 'drew');
+        description = `${t1} ${verb} ${t2} ${a}–${b}${hasEt ? ' after extra time' : ''} in ${lane}.`;
+      }
       const scorers = [...(m.goals1 || []), ...(m.goals2 || [])].map((g) => g.name).filter(Boolean);
       whyItMatters = scorers.length ? `Scorers: ${scorers.join(', ')}.` : `Full-time ${a}–${b}${m.ground ? ` at ${m.ground}` : ''}.`;
-      impactScore = Math.min(0.78, 0.52 + Math.abs(a - b) * 0.05);
+      impactScore = Number(Math.min(0.78, 0.52 + Math.abs(a - b) * 0.05).toFixed(2));
     } else {
       title = `${t1} vs ${t2}`;
       description = `${lane} fixture: ${t1} vs ${t2}, ${dd}${m.ground ? ` at ${m.ground}` : ''}.`;
@@ -105,8 +146,9 @@ function buildLinks(pairs) {
   for (const t in byTeam) byTeam[t].sort((a, b) => a.m.date.localeCompare(b.m.date));
   const links = []; const ids = new Set();
   for (const p of pairs) {
-    if (!(p.m.score && p.m.score.ft)) continue;
-    const [a, b] = p.m.score.ft; const margin = Math.abs(a - b);
+    const score = finalScore(p.m.score);
+    if (!score) continue;
+    const [a, b] = score; const margin = Math.abs(a - b);
     if (margin < 3) continue;
     const winner = a > b ? p.m.team1 : p.m.team2;
     // Report the WINNER's own margin (higher–lower), never the raw team1–team2
@@ -149,8 +191,12 @@ function mergeEvent(existing, fresh) {
   const merged = { ...existing };
   for (const k of INGEST_OWNED) if (fresh[k] !== undefined) merged[k] = fresh[k];
   // description: only refresh if the curated one is missing or still the ingest stub.
-  if (!existing.description || /^\w[\w '&-]* (?:beat|lost to|drew) /.test(existing.description) || /fixture:/.test(existing.description)) {
+  if (!existing.description || /^[\p{L}\p{N}][\p{L}\p{N} '&.-]* (?:beat|lost to|drew) /u.test(existing.description) || /fixture:/.test(existing.description)) {
     merged.description = fresh.description;
+  }
+  // sources: preserve curated citations already on disk; fill with openfootball only if missing.
+  if (!Array.isArray(existing.sources) || existing.sources.length === 0) {
+    merged.sources = fresh.sources;
   }
   // whyItMatters: replace ONLY if the existing one is templated/empty. When we DO
   // overwrite a stale EN line with the ingest fallback, drop the now-orphaned VI
@@ -171,7 +217,9 @@ function mergeEvent(existing, fresh) {
     merged.entities = fresh.entities;
   }
   // impactScore: keep a curated (non-default) score, else take the ingest's margin-based one.
-  merged.impactScore = typeof existing.impactScore === 'number' && existing.impactScore !== 0.5 && existing.impactScore !== 0.6
+  const isDefaultScore = existing.impactScore === 0.5 || existing.impactScore === 0.6
+    || (existing.impactScore === 0.52 && fresh.impactScore !== 0.52);
+  merged.impactScore = typeof existing.impactScore === 'number' && !isDefaultScore
     ? existing.impactScore : fresh.impactScore;
   return merged;
 }
@@ -187,11 +235,30 @@ const priorLinks = readJsonIfExists(join(OUT, 'links.json'), []);
 const priorInsights = readJsonIfExists(join(OUT, 'insights.json'), []);
 
 // 1) Events: merge fresh onto prior by id; keep every prior event the ingest
-//    didn't touch (history-spine lineage + editorially-added events).
+//    didn't touch (history-spine lineage + editorially-added events), EXCEPT
+//    scheduled bracket placeholders (e.g. W93 vs W94) whose slot is now resolved
+//    to named teams in the fresh feed.
 const freshById = new Map(freshEvents.map((e) => [e.id, e]));
 const priorById = new Map(priorEvents.map((e) => [e.id, e]));
+const resolvedFreshSlots = new Set(
+  freshEvents.filter((e) => !isPlaceholderEvent(e) && e.date).map((e) => `${e.date}|${laneKeyOf(e)}`),
+);
+const resolvedFreshDates = new Set(
+  freshEvents.filter((e) => !isPlaceholderEvent(e) && e.date).map((e) => e.date),
+);
 const mergedEventsById = new Map();
-for (const e of priorEvents) mergedEventsById.set(e.id, e);       // preserve all prior
+let prunedPlaceholders = 0;
+for (const e of priorEvents) {
+  if (!freshById.has(e.id) && isPlaceholderEvent(e)) {
+    const lane = laneKeyOf(e);
+    const slotResolved = lane ? resolvedFreshSlots.has(`${e.date}|${lane}`) : resolvedFreshDates.has(e.date);
+    if (slotResolved) {
+      prunedPlaceholders++;
+      continue;
+    }
+  }
+  mergedEventsById.set(e.id, e);
+}
 for (const e of freshEvents) mergedEventsById.set(e.id, mergeEvent(priorById.get(e.id), e));
 const events = [...mergedEventsById.values()];
 
@@ -237,5 +304,6 @@ for (const w of qWarnings.slice(0, 4)) console.warn('  ! ' + w);
 const write = (n, d) => writeFileSync(join(OUT, n), JSON.stringify(d, null, 2) + '\n');
 write('events.json', events); write('links.json', finalLinks); write('insights.json', finalInsights);
 const played = events.filter((e) => e.status === 'completed').length;
-console.log(`✓ worldcup-2026 (merged): ${events.length} events (${played} played, ${events.length - played} upcoming, ${stats.lineage} lineage), ${finalLinks.length} links (${addedLinks.length} added by ingest), ${finalInsights.length} insights`);
+const upcoming = events.filter((e) => e.status === 'scheduled' || e.status === 'live').length;
+console.log(`✓ worldcup-2026 (merged): ${events.length} events (${played} played, ${upcoming} upcoming, ${stats.lineage} lineage, ${prunedPlaceholders} placeholder(s) pruned), ${finalLinks.length} links (${addedLinks.length} added by ingest), ${finalInsights.length} insights`);
 console.log(`  preserved from prior: ${priorEvents.length} events, ${priorLinks.length} links, ${priorInsights.length} insights`);
