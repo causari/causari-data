@@ -3408,7 +3408,7 @@
       {
         "type": "official",
         "reliability": 0.95,
-        "citation": "Apache Kafka, KIP-1150: Diskless Topics: \"the most substantial infrastructure cost for Apache Kafka operators on hyperscalers today […] AWS charges 0.02$ per GiB […] Eliminate inter-zone data transfer costs from replication\"",
+        "citation": "Apache Kafka, KIP-1150: Diskless Topics: \"AWS charges 0.02$ per GiB […] Eliminate inter-zone data transfer costs from replication\"",
         "url": "https://cwiki.apache.org/confluence/spaces/KAFKA/pages/345377898/KIP-1150+Diskless+Topics"
       }
     ],
@@ -6160,20 +6160,14 @@
     "fromEvent": "gnu_project",
     "toEvent": "git",
     "relationship": "enabled",
-    "confidence": 0.62,
-    "evidence": "Git is released under the GNU General Public License, the free software license the GNU project uses for most of its own programs.",
+    "confidence": 0.65,
+    "evidence": "The install guide for Git 1.0 listed GNU diff as the tool for generating patches. It said versions of diff from outside GNU did not generally support the patch format Git uses.",
     "sources": [
       {
         "type": "official",
         "reliability": 0.95,
-        "citation": "Git README: \"Git is an Open Source project covered by the GNU General Public License version 2\"",
-        "url": "https://raw.githubusercontent.com/git/git/master/README.md"
-      },
-      {
-        "type": "official",
-        "reliability": 0.95,
-        "citation": "Richard Stallman, The GNU Project: \"The specific implementation of copyleft that we use for most GNU software is the GNU General Public License\"",
-        "url": "https://www.gnu.org/gnu/thegnuproject.html"
+        "citation": "Git 1.0 installation guide (2005): \"Non-GNU versions of the diff/patch programs don't generally support the unified patch format (which is the one git uses)\"",
+        "url": "https://raw.githubusercontent.com/git/git/v1.0.0/INSTALL"
       }
     ],
     "contributedBy": "system",
@@ -7585,7 +7579,7 @@
     "relationship": "enabled",
     "confidence": 0.65,
     "evidence": "When Stability AI announced early access to Stable Diffusion for researchers, it said Hugging Face would host the model weights.",
-    "evidence_vi": "Khi giới thiệu Stable Diffusion với giới nghiên cứu, Stability AI cho biết những người được cấp quyền sẽ tải mô hình từ Hugging Face.",
+    "evidence_vi": "Khi giới thiệu Stable Diffusion với giới nghiên cứu, Stability AI cho biết mô hình sẽ được lưu trên Hugging Face.",
     "sources": [
       {
         "type": "official",
