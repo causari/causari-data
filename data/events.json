@@ -205,7 +205,7 @@
   {
     "id": "darwin_ev",
     "title": "Darwinian Evolution",
-    "description": "Darwin's 1859 book set out natural selection and common descent. Scientists were slow to give natural selection that significance; it became central to modern evolutionary theory with the modern synthesis of the 1930s and 1940s. Reframed humanity as one species among many — a biological algorithm, not a designed peak.",
+    "description": "Darwin's 1859 book set out natural selection and common descent. Scientists were slow to accept the role of natural selection, which became central to modern evolutionary theory only with the modern synthesis of the 1930s and 1940s. Reframed humanity as one species among many — a biological algorithm, not a designed peak.",
     "yearNum": 1859,
     "yearLabel": "1859",
     "precision": "year",
@@ -5886,8 +5886,8 @@
     "id": "huggingface_hub",
     "title": "Hugging Face Model Hub",
     "description": "Public model uploads on the Hugging Face Hub opened in December 2019, and in November 2020 each model got its own Git repository — the start of the Hub as it works today. 500K+ models, 100K+ datasets, public and private. Made sharing pre-trained weights trivial: `from transformers import pipeline`. Became the distribution layer of the open-source AI ecosystem.",
-    "yearNum": 2018,
-    "yearLabel": "2018",
+    "yearNum": 2020,
+    "yearLabel": "2020",
     "precision": "year",
     "domains": [
       "technology",
