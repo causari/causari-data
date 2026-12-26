@@ -68,7 +68,7 @@
   },
   {
     "id": "claim-pqc-coalition",
-    "text": "Eight companies publicly endorse faster NIST PQC adoption.",
+    "text": "Nine companies publicly endorse faster NIST PQC adoption.",
     "kind": "fact",
     "status": "observed",
     "confidence": 0.99,

@@ -113,7 +113,7 @@
   {
     "id": "printing",
     "title": "Gutenberg Printing Press",
-    "description": "Mechanical replication broke the church/state monopoly on knowledge distribution. Mass-produced text democratized information, directly enabling the Reformation, Renaissance, and Scientific Revolution.",
+    "description": "Mechanical replication broke the church/state monopoly on knowledge distribution. Mass-produced text democratized information, accelerating the spread of the Renaissance and enabling the Reformation and Scientific Revolution.",
     "yearNum": 1440,
     "yearLabel": "1440",
     "precision": "decade",
@@ -315,7 +315,7 @@
   {
     "id": "internet",
     "title": "ARPANET / Internet",
-    "description": "The first packet-switched network — a unified protocol that turned the planet into a single information substrate. Echoes the printing press at 100x scale and 1000x speed.",
+    "description": "The first wide-area packet-switched network — a unified protocol that turned the planet into a single information substrate, echoing the printing press at global scale and speed.",
     "yearNum": 1969,
     "yearLabel": "1969",
     "precision": "year",
@@ -502,7 +502,7 @@
   {
     "id": "ai",
     "title": "AI Era (Present)",
-    "description": "Generative AI crosses from research to mass deployment. Self-referential intelligence: AI helps build AI, AI helps design biology, AI mediates most knowledge work.",
+    "description": "Generative AI crosses from research to mass deployment. Self-referential intelligence: AI helps build AI, AI helps design biology, and AI increasingly mediates knowledge work.",
     "yearNum": 2026,
     "yearLabel": "2026",
     "precision": "year",
@@ -2227,7 +2227,7 @@
   {
     "id": "linux",
     "title": "Linux Kernel",
-    "description": "Linus Torvalds released Linux 0.01. Combined with GNU tools, it created a free Unix-like OS. Now runs Android, 96% of cloud servers, most supercomputers, and the infrastructure behind every major web service.",
+    "description": "Linus Torvalds released Linux 0.01. Combined with GNU tools, it created a free Unix-like OS. Now powers Android, most supercomputers, and the majority of cloud servers and web infrastructure.",
     "yearNum": 1991,
     "yearLabel": "1991",
     "precision": "year",
@@ -7694,7 +7694,19 @@
         "source-bls-programmers-2026"
       ]
     },
-    "knowledgeLayer": "evidence"
+    "knowledgeLayer": "evidence",
+    "sources": [
+      {
+        "type": "primary",
+        "citation": "U.S. Bureau of Labor Statistics — Software Developers, Quality Assurance Analysts, and Testers — Occupational Outlook Handbook",
+        "url": "https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm"
+      },
+      {
+        "type": "primary",
+        "citation": "U.S. Bureau of Labor Statistics — Computer Programmers — Occupational Outlook Handbook",
+        "url": "https://www.bls.gov/ooh/computer-and-information-technology/computer-programmers.htm"
+      }
+    ]
   },
   {
     "id": "ilo-genai-empirical-review-2026",
@@ -7745,7 +7757,7 @@
       "claim-ilo-younger-worker-risk"
     ],
     "title_vi": "ILO tổng quan bằng chứng thực nghiệm về GenAI và việc làm",
-    "description_vi": "ILO tổng hợp thí nghiệm, dữ liệu cấp doanh nghiệp, nghiên cứu nền tảng và khảo sát người lao động. Kết quả cho thấy năng suất có tăng nhưng không đồng đều, chưa có bằng chứng về thay thế việc làm quy mô lớn, đồng thời rủi ro bất bình đẳng và cơ hội của lao động trẻ đang tăng.",
+    "description_vi": "ILO tổng hợp thí nghiệm, dữ liệu cấp doanh nghiệp, nghiên cứu nền tảng và khảo sát người lao động. Kết quả cho thấy năng suất có tăng nhưng không đồng đều, mức thay thế việc làm quy mô lớn vẫn còn hạn chế, đồng thời rủi ro bất bình đẳng và cơ hội của lao động trẻ đang tăng.",
     "whyItMatters_vi": "Bằng chứng chống lại cả hai cực đoan: AI đã thay đổi tác vụ, nhưng mức thay thế việc làm tổng thể vẫn còn hạn chế trong dữ liệu được rà soát.",
     "scope": "world",
     "globalVisibility": "contextual",
@@ -7756,7 +7768,14 @@
         "source-ilo-empirical-review-2026"
       ]
     },
-    "knowledgeLayer": "evidence"
+    "knowledgeLayer": "evidence",
+    "sources": [
+      {
+        "type": "primary",
+        "citation": "International Labour Organization — The impact of GenAI on jobs, productivity and work organization: a review of the empirical evidence",
+        "url": "https://www.ilo.org/publications/impact-genai-jobs-productivity-and-work-organization-review-empirical"
+      }
+    ]
   },
   {
     "id": "ilo-vietnam-genai-exposure-2026",
@@ -7817,7 +7836,14 @@
         "source-ilo-vietnam-2026"
       ]
     },
-    "knowledgeLayer": "evidence"
+    "knowledgeLayer": "evidence",
+    "sources": [
+      {
+        "type": "primary",
+        "citation": "International Labour Organization — Generative AI and jobs in Viet Nam: Labour market exposure and policy considerations",
+        "url": "https://www.ilo.org/publications/generative-ai-and-jobs-viet-nam-labour-market-exposure-and-policy"
+      }
+    ]
   },
   {
     "id": "imf-asia-ai-labor-market-2026",
@@ -7882,7 +7908,14 @@
         "source-imf-asia-reo-2026"
       ]
     },
-    "knowledgeLayer": "evidence"
+    "knowledgeLayer": "evidence",
+    "sources": [
+      {
+        "type": "primary",
+        "citation": "International Monetary Fund — Regional Economic Outlook: Asia and Pacific, October 2026 — Chapter 2: Labor Markets in Asia",
+        "url": "https://www.imf.org/en/publications/reo/apac/issues/2026/10/15/regional-economic-outlook-for-asia-and-pacific-october-2026"
+      }
+    ]
   },
   {
     "id": "oecd-skill-shortages-2026",
@@ -7945,7 +7978,14 @@
         "source-oecd-skill-shortages-2026"
       ]
     },
-    "knowledgeLayer": "evidence"
+    "knowledgeLayer": "evidence",
+    "sources": [
+      {
+        "type": "primary",
+        "citation": "OECD — Mapping Skill Shortages in OECD Countries: New Evidence from the Updated Skills for Jobs Database",
+        "url": "https://www.oecd.org/en/publications/mapping-skill-shortages-in-oecd-countries_735f9485-en.html"
+      }
+    ]
   },
   {
     "yearNum": 2026,
@@ -7979,7 +8019,14 @@
     },
     "scope": "world",
     "globalVisibility": "contextual",
-    "canonicalOrigin": "ai-career-radar-2026"
+    "canonicalOrigin": "ai-career-radar-2026",
+    "sources": [
+      {
+        "type": "primary",
+        "citation": "Borri, Cheremukhin, Liu and Tsyvinski (arXiv preprint) — The Rise of Agents and the Human Labor Market",
+        "url": "https://arxiv.org/abs/2611.27210"
+      }
+    ]
   },
   {
     "yearNum": 2026,
@@ -8013,7 +8060,14 @@
     },
     "scope": "world",
     "globalVisibility": "contextual",
-    "canonicalOrigin": "ai-career-radar-2026"
+    "canonicalOrigin": "ai-career-radar-2026",
+    "sources": [
+      {
+        "type": "primary",
+        "citation": "Anthropic Institute (Wilmers, Massenkoff, McCrory) — Working with AI",
+        "url": "https://www.anthropic.com/research/working-with-ai"
+      }
+    ]
   },
   {
     "id": "nist-first-pqc-standards-2024",
@@ -8060,7 +8114,7 @@
   {
     "id": "us-ai-cryptography-disclosure-response-2026",
     "title": "US agencies respond to AI cryptography discoveries",
-    "title_vi": "Mỹ cảnh báo về khám phá mật mã của AI",
+    "title_vi": "Các cơ quan Mỹ phản hồi về khám phá mật mã của AI",
     "description": "ONCD, NSA and CISA reported disclosures from US frontier AI companies affecting some cryptography in use. Their public assessment was that recent advances did not pose an immediate widespread threat; the affected algorithms and practical attack capabilities were not specified. They urged accelerated infrastructure upgrades.",
     "description_vi": "ONCD, NSA và CISA thông báo đã nhận các khám phá từ công ty AI ảnh hưởng đến một số hệ thống mật mã. Theo đánh giá công khai của họ, chưa có đe dọa tức thời trên diện rộng; thuật toán cụ thể và khả năng tấn công thực tế chưa được nêu. Các cơ quan kêu gọi đẩy nhanh nâng cấp hạ tầng.",
     "yearNum": 2026,
@@ -8100,10 +8154,10 @@
   },
   {
     "id": "big-tech-joint-pqc-transition-2026",
-    "title": "Eight tech companies urge accelerated PQC migration",
-    "title_vi": "Tám tập đoàn công nghệ thúc đẩy chuyển đổi PQC",
-    "description": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle endorsed US guidance to accelerate adoption of NIST PQC standards. The coordinated statement marks a major security-policy response to advancing AI and quantum threats, not confirmation of a practical RSA break. Published December 2 US date; widely reported December 3.",
-    "description_vi": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI và Oracle ủng hộ hướng dẫn Mỹ đẩy nhanh áp dụng chuẩn PQC của NIST. Đây là mốc phối hợp an ninh trước rủi ro AI và lượng tử, không phải xác nhận RSA đã bị phá. Công bố ngày 2/12 theo ngày tại Mỹ, đưa tin rộng rãi ngày 3/12.",
+    "title": "Nine tech companies urge accelerated PQC migration",
+    "title_vi": "Chín tập đoàn công nghệ thúc đẩy chuyển đổi PQC",
+    "description": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI and Oracle endorsed US guidance to accelerate adoption of NIST PQC standards. The coordinated statement marks a major security-policy response to advancing AI and quantum threats, not confirmation of a practical RSA break. Published December 2 US date; widely reported December 3.",
+    "description_vi": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI và Oracle ủng hộ hướng dẫn Mỹ đẩy nhanh áp dụng chuẩn PQC của NIST. Đây là mốc phối hợp an ninh trước rủi ro AI và lượng tử, không phải xác nhận RSA đã bị phá. Công bố ngày 2/12 theo ngày tại Mỹ, đưa tin rộng rãi ngày 3/12.",
     "yearNum": 2026,
     "yearLabel": "2026-12-02",
     "date": "2026-12-02",
@@ -8130,6 +8184,7 @@
       "Apple",
       "Cloudflare",
       "Google",
+      "Meta",
       "Microsoft",
       "OpenAI",
       "Oracle"
@@ -8687,7 +8742,14 @@
     },
     "scope": "world",
     "globalVisibility": "contextual",
-    "canonicalOrigin": "ai-career-radar-2026"
+    "canonicalOrigin": "ai-career-radar-2026",
+    "sources": [
+      {
+        "type": "primary",
+        "citation": "OECD — AI adoption is widespread but still shallow: Evidence from the new Global Economic Survey on AI",
+        "url": "https://www.oecd.org/en/publications/ai-adoption-is-widespread-but-still-shallow_ab2795bf-en.html"
+      }
+    ]
   },
   {
     "id": "anthropic-ai-research-safeguards-2026",
