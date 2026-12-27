@@ -2,7 +2,7 @@
   {
     "id": "ilo-vietnam-genai-exposure-2026",
     "title": "ILO maps GenAI exposure across Viet Nam",
-    "description": "ILO applies its occupational exposure index to Viet Nam's 2024 Labour Force Survey. Around 11.5 million workers are in occupations with potentially exposed tasks, while fewer than 2% of workers are in occupations where tasks are both highly susceptible to AI and standardized.",
+    "description": "The International Labour Organization estimates that 11.5 million jobs in Viet Nam, about one in five, include tasks generative AI could affect. Only 1.8% of all jobs are in the most exposed group. The estimate uses the 2024 Labour Force Survey and does not measure actual job losses.",
     "yearNum": 2026,
     "yearLabel": "16 Apr 2026",
     "precision": "day",
@@ -37,7 +37,7 @@
     ],
     "evidenceType": "observed",
     "geography": "Viet Nam",
-    "whyItMatters": "It gives a local baseline: exposure is broad, but exposure is not equivalent to full job automation.",
+    "whyItMatters": "The ILO expects AI to change tasks within jobs more than to remove whole occupations. Clerical support workers hold most of the jobs in the most exposed group.",
     "nextWatchpoints": [
       "Whether exposed occupations show measurable employment or wage changes in Viet Nam",
       "Whether entry-level hiring weakens faster than total employment"
@@ -46,9 +46,9 @@
       "claim-vn-one-in-five-exposed",
       "claim-vn-high-automation-under-two-percent"
     ],
-    "title_vi": "ILO lập bản đồ mức phơi nhiễm GenAI tại Việt Nam",
-    "description_vi": "ILO áp dụng chỉ số phơi nhiễm nghề nghiệp lên Điều tra Lao động Việc làm Việt Nam 2024. Khoảng 11,5 triệu lao động thuộc các nghề có tác vụ có thể bị GenAI tác động, trong khi dưới 2% lao động nằm trong nhóm nghề có tác vụ vừa rất dễ bị AI tác động vừa đủ chuẩn hóa để có rủi ro tự động hóa cao.",
-    "whyItMatters_vi": "Tạo baseline tại Việt Nam: mức phơi nhiễm rộng, nhưng phơi nhiễm không đồng nghĩa tự động hóa toàn bộ công việc.",
+    "title_vi": "AI có thể tác động 1/5 việc làm ở Việt Nam",
+    "description_vi": "ILO, tổ chức lao động của Liên Hợp Quốc, ước tính 11,5 triệu việc làm ở Việt Nam có những phần AI tạo sinh có thể tác động. Nhóm chịu tác động nhiều nhất chiếm 1,8% tổng số việc làm. Con số dựa trên khảo sát lao động 2024, không phải số người đã mất việc.",
+    "whyItMatters_vi": "ILO cho rằng AI sẽ đổi cách làm việc nhiều hơn là xóa bỏ cả một nghề. Nhân viên văn phòng, giấy tờ chiếm phần lớn nhóm dễ bị tác động nhất.",
     "scope": "world",
     "globalVisibility": "contextual",
     "canonicalOrigin": "ai-career-radar-2026",
@@ -62,7 +62,12 @@
     "sources": [
       {
         "type": "primary",
-        "citation": "International Labour Organization — Generative AI and jobs in Viet Nam: Labour market exposure and policy considerations",
+        "citation": "International Labour Organization, Generative AI and Jobs in Viet Nam (PDF): \"Applying the ILO global index of occupational exposure to the 2024 Labour Force Survey shows that around 20.8 per cent of employment in Viet Nam – equivalent to 11.5 million jobs – is potentially exposed to GenAI.\"",
+        "url": "https://www.ilo.org/sites/default/files/2026-04/ILO%20Brief_Generative%20AI_ENG.pdf"
+      },
+      {
+        "type": "primary",
+        "citation": "International Labour Organization, Generative AI and jobs in Viet Nam: \"Applying the ILO global index of occupational exposure to the 2024 Labour Force Survey of Viet Nam, this brief assesses the potential GenAI exposure of occupations nationwide.\"",
         "url": "https://www.ilo.org/publications/generative-ai-and-jobs-viet-nam-labour-market-exposure-and-policy"
       }
     ]
@@ -70,7 +75,7 @@
   {
     "id": "ilo-genai-empirical-review-2026",
     "title": "ILO reviews empirical evidence on GenAI and work",
-    "description": "ILO synthesizes experiments, firm-level data, platform studies and worker surveys. It finds real but uneven productivity gains, limited large-scale displacement so far, and growing concern about inequality and younger-worker opportunities.",
+    "description": "The International Labour Organization reviewed experiments, company data, platform studies and surveys on generative AI at work. Productivity gains are real but uneven and often unverified, and large-scale job loss remains limited. Risks include inequality, fewer openings for younger workers and changes in how work is organised.",
     "yearNum": 2026,
     "yearLabel": "1 Jun 2026",
     "precision": "day",
@@ -105,7 +110,7 @@
     ],
     "evidenceType": "research-review",
     "geography": "Multi-country",
-    "whyItMatters": "It argues against both extremes: AI is already changing tasks, but aggregate displacement remains limited in the evidence reviewed.",
+    "whyItMatters": "Workers report saving a few percent of their working hours, but that has not yet shown up as higher measured output, earnings or employment.",
     "nextWatchpoints": [
       "Measured output and wage effects",
       "Entry-level opportunity erosion",
@@ -115,9 +120,9 @@
       "claim-ilo-displacement-limited",
       "claim-ilo-younger-worker-risk"
     ],
-    "title_vi": "ILO tổng quan bằng chứng thực nghiệm về GenAI và việc làm",
-    "description_vi": "ILO tổng hợp thí nghiệm, dữ liệu cấp doanh nghiệp, nghiên cứu nền tảng và khảo sát người lao động. Kết quả cho thấy năng suất có tăng nhưng không đồng đều, mức thay thế việc làm quy mô lớn vẫn còn hạn chế, đồng thời rủi ro bất bình đẳng và cơ hội của lao động trẻ đang tăng.",
-    "whyItMatters_vi": "Bằng chứng chống lại cả hai cực đoan: AI đã thay đổi tác vụ, nhưng mức thay thế việc làm tổng thể vẫn còn hạn chế trong dữ liệu được rà soát.",
+    "title_vi": "ILO: mất việc hàng loạt vì AI vẫn còn ít",
+    "description_vi": "ILO, tổ chức lao động của Liên Hợp Quốc, xem lại nghiên cứu về AI tạo sinh (AI viết chữ, vẽ hình) ở nơi làm việc. Năng suất có tăng nhưng không đều, thường chưa được kiểm chứng; mất việc hàng loạt còn ít. Đáng lo là bất bình đẳng và người trẻ ít cơ hội hơn.",
+    "whyItMatters_vi": "Người lao động nói AI giúp họ bớt được vài phần trăm thời gian làm việc, nhưng sản lượng, thu nhập và số việc làm đo được chưa tăng theo.",
     "scope": "world",
     "globalVisibility": "contextual",
     "canonicalOrigin": "ai-career-radar-2026",
@@ -131,7 +136,7 @@
     "sources": [
       {
         "type": "primary",
-        "citation": "International Labour Organization — The impact of GenAI on jobs, productivity and work organization: a review of the empirical evidence",
+        "citation": "International Labour Organization, The impact of GenAI on jobs, productivity and work organization: \"Large-scale job displacement remains limited, and worker-reported time savings of a few per cent of working hours have not yet translated into higher measured output, earnings or employment.\"",
         "url": "https://www.ilo.org/publications/impact-genai-jobs-productivity-and-work-organization-review-empirical"
       }
     ]
@@ -139,7 +144,7 @@
   {
     "id": "bls-2025-2035-ai-occupation-split",
     "title": "BLS projects software developers up, programmers down",
-    "description": "BLS 2025–2035 projections separate broader software development from narrower programming work. Software developer employment is projected to rise 10.2% (+174,700), while computer programmer employment is projected to decline 7.3% (-8,100).",
+    "description": "The US Bureau of Labor Statistics projects 10% more software developer jobs from 2025 to 2035 (+174,700), but 7% fewer computer programmer jobs (-8,100). Developers design software; programmers mainly turn those designs into code, though the two can overlap. This is a projection, not a count.",
     "yearNum": 2026,
     "yearLabel": "27 Aug 2026",
     "precision": "day",
@@ -173,7 +178,7 @@
     ],
     "evidenceType": "forecast",
     "geography": "United States",
-    "whyItMatters": "The official projection supports a task-shift thesis: routine implementation is under more pressure than broader software design and development roles.",
+    "whyItMatters": "BLS expects many companies to use tools such as AI to automate repetitive coding, and some harder programming work to shift to software developers.",
     "nextWatchpoints": [
       "Actual payroll and hiring data by experience level",
       "Whether AI exposure categories predict realized employment outcomes"
@@ -183,9 +188,9 @@
       "claim-bls-programmers-down",
       "claim-execution-pressure-vs-system-role"
     ],
-    "title_vi": "BLS dự báo Software Developer tăng, Computer Programmer giảm",
-    "description_vi": "Dự báo 2025–2035 của BLS tách rõ software development rộng hơn với programming hẹp hơn. Việc làm Software Developer được dự báo tăng 10,2% (+174.700), trong khi Computer Programmer giảm 7,3% (-8.100).",
-    "whyItMatters_vi": "Dự báo chính thức ủng hộ luận điểm dịch chuyển tác vụ: implementation lặp lại chịu áp lực lớn hơn các vai trò software bao gồm thiết kế, tích hợp và trách nhiệm hệ thống.",
+    "title_vi": "Mỹ dự báo thêm việc phần mềm, bớt việc viết mã",
+    "description_vi": "BLS, cơ quan thống kê lao động Mỹ, dự báo từ 2025 đến 2035 nước này thêm 174.700 việc cho người thiết kế phần mềm (tăng 10%). Nghề lập trình viên, chủ yếu viết mã theo thiết kế có sẵn, được dự báo bớt 8.100 việc (giảm 7%).",
+    "whyItMatters_vi": "BLS dự đoán nhiều công ty sẽ dùng công cụ như AI để tự động hóa phần viết mã lặp lại. Một số việc khó hơn có thể chuyển sang người thiết kế phần mềm.",
     "scope": "world",
     "globalVisibility": "contextual",
     "canonicalOrigin": "ai-career-radar-2026",
@@ -199,13 +204,14 @@
     "knowledgeLayer": "evidence",
     "sources": [
       {
-        "type": "primary",
-        "citation": "U.S. Bureau of Labor Statistics — Software Developers, Quality Assurance Analysts, and Testers — Occupational Outlook Handbook",
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "U.S. Bureau of Labor Statistics, Software Developers, Quality Assurance Analysts, and Testers (its projections table lists software developers at +174,700): \"Overall employment of software developers, quality assurance analysts, and testers is projected to grow 10 percent from 2025 to 2035, much faster than the average for all occupations.\"",
         "url": "https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm"
       },
       {
         "type": "primary",
-        "citation": "U.S. Bureau of Labor Statistics — Computer Programmers — Occupational Outlook Handbook",
+        "citation": "U.S. Bureau of Labor Statistics, Computer Programmers: \"Employment of computer programmers is projected to decline 7 percent from 2025 to 2035.\"",
         "url": "https://www.bls.gov/ooh/computer-and-information-technology/computer-programmers.htm"
       }
     ]
@@ -250,7 +256,7 @@
     ],
     "evidenceType": "observed",
     "geography": "OECD countries",
-    "whyItMatters": "Weakness in some AI-exposed tasks can coexist with persistent shortages of advanced technical and human-service expertise.",
+    "whyItMatters": "On average across OECD countries, all three groups were short of people in every year from 2019 to 2023.",
     "nextWatchpoints": [
       "Whether ICT shortages narrow as AI adoption deepens",
       "Which specific skills remain scarce inside ICT occupations"
@@ -259,9 +265,9 @@
       "claim-oecd-high-skill-shortages",
       "claim-oecd-us-ict-shortage-intensified"
     ],
-    "title_vi": "OECD ghi nhận thiếu hụt kéo dài ở ICT và y tế",
-    "description_vi": "OECD Skills for Jobs 2026, bao phủ 38 quốc gia, ghi nhận thiếu hụt kéo dài tập trung ở các nghề kỹ năng cao. ICT, y tế và giáo dục nằm trong nhóm thiếu hụt lớn và bền vững nhất.",
-    "whyItMatters_vi": "Áp lực ở một số tác vụ phơi nhiễm AI có thể đồng thời tồn tại với tình trạng thiếu hụt chuyên môn kỹ thuật và dịch vụ con người trình độ cao.",
+    "title_vi": "OECD: thiếu người ngành y, dạy học và công nghệ",
+    "description_vi": "OECD, tổ chức gồm chủ yếu các nước phát triển, xem số liệu của 38 nước. Tình trạng thiếu người kéo dài tập trung ở nghề cần trình độ cao. Công nghệ thông tin, y tế và dạy học nằm trong số ngành thiếu nhiều nhất.",
+    "whyItMatters_vi": "Tính trung bình ở các nước OECD, năm nào từ 2019 đến 2023 cả ba ngành này cũng thiếu người.",
     "scope": "world",
     "globalVisibility": "contextual",
     "canonicalOrigin": "ai-career-radar-2026",
@@ -274,8 +280,14 @@
     "knowledgeLayer": "evidence",
     "sources": [
       {
+        "type": "news",
+        "reliability": 0.75,
+        "citation": "Learn & Work Ecosystem Library, Research: Mapping Skill Shortages in OECD Countries: \"Health, teaching, and information and communications technology (ICT) professionals face some of the largest shortages across OECD countries.\"",
+        "url": "https://learnworkecosystemlibrary.com/initiatives/research-mapping-skill-shortages-in-oecd-countries-organisation-for-economic-co-operation-and-development-oecd/"
+      },
+      {
         "type": "primary",
-        "citation": "OECD — Mapping Skill Shortages in OECD Countries: New Evidence from the Updated Skills for Jobs Database",
+        "citation": "OECD, Mapping Skill Shortages in OECD Countries",
         "url": "https://www.oecd.org/en/publications/mapping-skill-shortages-in-oecd-countries_735f9485-en.html"
       }
     ]
@@ -283,7 +295,7 @@
   {
     "id": "imf-asia-ai-labor-market-2026",
     "title": "IMF finds weaker demand in more AI-exposed Asian occupations",
-    "description": "IMF analyzes 40 million online job postings across 19 Asian economies. Employer demand fell by nearly 10% in more AI-exposed occupations relative to less-exposed occupations, while the relative decline appears to have stabilized and demand for AI skills is rising.",
+    "description": "IMF analyzes 40 million online job postings across 19 Asian economies. Since ChatGPT launched in November 2022, employer demand has fallen by nearly 10% in more AI-exposed occupations relative to less-exposed ones. The decline appears to have stabilized, and demand for AI skills is rising.",
     "yearNum": 2026,
     "yearLabel": "15 Oct 2026",
     "precision": "day",
@@ -319,7 +331,7 @@
     ],
     "evidenceType": "observed",
     "geography": "19 Asian economies",
-    "whyItMatters": "This is direct hiring-demand evidence for Asia: AI exposure is associated with weaker employer demand, but the effect is not simply accelerating in lockstep with model capability.",
+    "whyItMatters": "These figures come from job ads, not forecasts. They show weaker demand where AI exposure is higher, but they do not count actual hires or prove that AI alone caused the drop.",
     "nextWatchpoints": [
       "Whether the relative demand gap widens again",
       "Which AI skills command hiring premiums",
@@ -331,9 +343,9 @@
       "claim-imf-ai-skills-rising",
       "claim-entry-path-needs-separate-tracking"
     ],
-    "title_vi": "IMF ghi nhận nhu cầu yếu hơn ở nghề phơi nhiễm AI tại châu Á",
-    "description_vi": "IMF phân tích 40 triệu tin tuyển dụng trực tuyến tại 19 nền kinh tế châu Á. Nhu cầu tuyển dụng giảm gần 10% ở các nghề phơi nhiễm AI cao hơn, tính tương đối so với nhóm ít phơi nhiễm hơn; mức giảm tương đối có dấu hiệu ổn định trong khi nhu cầu kỹ năng AI tăng.",
-    "whyItMatters_vi": "Đây là bằng chứng trực tiếp về nhu cầu tuyển dụng tại châu Á: mức phơi nhiễm AI đi cùng nhu cầu yếu hơn, nhưng không đơn giản tiếp tục xấu đi theo tốc độ tăng năng lực model.",
+    "title_vi": "Châu Á bớt tin tuyển ở nghề AI tác động nhiều",
+    "description_vi": "IMF, Quỹ Tiền tệ Quốc tế, xem 40 triệu tin tuyển dụng ở 19 nền kinh tế châu Á. Từ khi ChatGPT ra mắt cuối 2022, nhu cầu tuyển ở nghề AI tác động nhiều giảm gần 10% so với nghề ít bị tác động. Mức giảm có vẻ đã chững lại, còn nhu cầu kỹ năng AI đang tăng.",
+    "whyItMatters_vi": "Số liệu lấy từ tin tuyển dụng thật, không phải dự đoán. Nó cho thấy nghề AI tác động nhiều thì nhu cầu tuyển yếu đi, nhưng không đếm số người được tuyển và chưa chứng minh AI là nguyên nhân duy nhất.",
     "scope": "world",
     "globalVisibility": "contextual",
     "canonicalOrigin": "ai-career-radar-2026",
@@ -346,9 +358,16 @@
     "knowledgeLayer": "evidence",
     "sources": [
       {
-        "type": "primary",
-        "citation": "International Monetary Fund — Regional Economic Outlook: Asia and Pacific, October 2026 — Chapter 2: Labor Markets in Asia",
-        "url": "https://www.imf.org/en/publications/reo/apac/issues/2026/10/15/regional-economic-outlook-for-asia-and-pacific-october-2026"
+        "type": "official",
+        "reliability": 0.95,
+        "citation": "International Monetary Fund, Regional Economic Outlook: Asia and Pacific, October 2026, Chapter 2: \"Employer demand has fallen by nearly 10 percent in occupations more exposed to AI relative to less-exposed occupations.\"",
+        "url": "https://www.elibrary.imf.org/display/book/9798229030120/CH002.xml"
+      },
+      {
+        "type": "news",
+        "reliability": 0.7,
+        "citation": "New Kerala (ANI), AI reshapes labour demand across Asia: \"Drawing on approximately 40 million online job postings across 19 Asian economies, the report finds that employer demand has fallen by nearly 10 per cent in occupations more exposed to AI, relative to less-exposed occupations, since the launch of ChatGPT in November 2022.\"",
+        "url": "https://www.newkerala.com/news/a/ai-reshapes-labour-demand-across-asia-posing-challenges-780.htm"
       }
     ]
   },
@@ -368,7 +387,7 @@
     ],
     "id": "borri-agentic-labor-research-2026",
     "title": "Agentic AI and US job postings research",
-    "description": "Borri et al. preprint first posted November 20, manuscript dated November 23. Higher market-implied agentic exposure is associated with weaker posting growth, especially non-senior roles; exposure is a proxy, postings are not hires or payroll, and causal displacement is not established.",
+    "description": "November 2026 preprint: US public firms with higher market-implied exposure to AI agents later had weaker growth in job postings, especially non-senior ones. Exposure is a proxy, postings are not hires or payroll, and causal displacement is not established.",
     "date": "2026-11-20",
     "dateLabel": "20 Nov 2026",
     "yearLabel": "20 Nov 2026",
@@ -388,10 +407,17 @@
     "sources": [
       {
         "type": "primary",
-        "citation": "Borri, Cheremukhin, Liu and Tsyvinski (arXiv preprint) — The Rise of Agents and the Human Labor Market",
+        "citation": "arXiv abstract, Borri, Cheremukhin, Liu and Tsyvinski, The Rise of Agents and the Labor Market: \"greater market-implied exposure to agentic AI predicts slower subsequent growth in job postings\"",
         "url": "https://arxiv.org/abs/2611.27210"
+      },
+      {
+        "type": "primary",
+        "citation": "arXiv full text (v3), Borri, Cheremukhin, Liu and Tsyvinski, The Rise of Agents and the Labor Market: \"Our measure of agentic exposure is constructed using stock returns and not firms’ own use of agentic tokens.\"",
+        "url": "https://arxiv.org/html/2611.27210v3"
       }
-    ]
+    ],
+    "title_vi": "AI tự làm việc và tin tuyển ở Mỹ",
+    "description_vi": "Bản thảo 11/2026: công ty Mỹ có giá cổ phiếu lên xuống theo mức dùng AI tự làm việc nhiều hơn thì tin tuyển người tăng chậm hơn, nhất là vị trí dưới cấp cao. Tin tuyển không phải số người được tuyển, nên chưa chứng minh AI gây mất việc."
   },
   {
     "yearNum": 2026,
@@ -409,7 +435,7 @@
     ],
     "id": "anthropic-working-with-ai-research-2026",
     "title": "Anthropic Institute: Working with AI",
-    "description": "Published November 23, based on 66 interviews at 58 selected US enterprise customers. Interviewees reported hiring restraint, contractor reductions and some implementation hiring. Nonrandom vendor-customer self-reports are not representative or verified causal employment effects.",
+    "description": "Based on 66 interviews at 58 selected US enterprise customers. Interviewees reported hiring restraint, contractor cuts and some hiring to implement AI. Nonrandom vendor-customer self-reports are not representative or verified causal employment effects.",
     "date": "2026-11-23",
     "dateLabel": "23 Nov 2026",
     "yearLabel": "23 Nov 2026",
@@ -429,17 +455,19 @@
     "sources": [
       {
         "type": "primary",
-        "citation": "Anthropic Institute (Wilmers, Massenkoff, McCrory) — Working with AI",
+        "citation": "Anthropic Institute (Wilmers, Massenkoff, McCrory), Working with AI: \"we conducted 66 interviews with 58 of Anthropic’s enterprise customers\"",
         "url": "https://www.anthropic.com/research/working-with-ai"
       }
-    ]
+    ],
+    "title_vi": "Anthropic: Làm việc cùng AI",
+    "description_vi": "Anthropic thực hiện 66 cuộc phỏng vấn tại 58 công ty Mỹ là khách hàng của mình. Nhiều nơi kể rằng họ tuyển ít hơn hoặc bớt thuê ngoài, có nơi tuyển thêm người triển khai AI. Mẫu không ngẫu nhiên, và lời kể chưa chứng minh AI gây mất việc."
   },
   {
     "id": "oecd-global-ai-adoption-survey-2026",
     "title": "OECD publishes Global Economic Survey on AI evidence",
-    "title_vi": "OECD công bố nghiên cứu khảo sát kinh tế toàn cầu về AI",
-    "description": "OECD published a working paper using harmonized survey measures from 62 countries. Workplace adoption remains shallow relative to reported general use: daily work use averages 6% of adults across OECD countries, and 20% of employed respondents use AI for core tasks. These are survey results, not observed job displacement.",
-    "description_vi": "OECD công bố nghiên cứu sử dụng dữ liệu khảo sát hài hòa từ 62 quốc gia. Mức sử dụng AI tại nơi làm việc còn hạn chế: trung bình 6% người trưởng thành ở các nước OECD sử dụng AI hằng ngày cho công việc, và 20% người có việc làm tham gia khảo sát dùng AI cho nhiệm vụ cốt lõi. Đây là kết quả khảo sát, không phải số liệu việc làm bị thay thế.",
+    "title_vi": "Nhiều người dùng AI, nhưng ít dùng khi đi làm",
+    "description": "OECD published a working paper using harmonized survey measures from 62 countries. Use of generative AI at work remains shallow compared with general use: on average 6% of adults across OECD countries use it daily for work, and 20% of employed respondents use it for core tasks. These are survey answers, not observed job losses.",
+    "description_vi": "OECD, tổ chức gồm chủ yếu các nước phát triển, khảo sát việc dùng AI tạo sinh ở 62 nước. Trung bình ở nước OECD, chỉ 6% người lớn nói họ dùng nó hằng ngày cho công việc. Trong số người có việc làm, 20% dùng cho phần việc chính. Khảo sát không đo việc bị mất.",
     "date": "2026-12-11",
     "dateLabel": "11 Dec 2026",
     "yearNum": 2026,
@@ -473,8 +501,14 @@
     "canonicalOrigin": "ai-career-radar-2026",
     "sources": [
       {
+        "type": "academic",
+        "reliability": 0.9,
+        "citation": "EconPapers, AI adoption is widespread but still shallow (OECD abstract): \"Workplace adoption, however, remains lower and shallow: daily work use averages 6% of adults across OECD countries, and only 20% of employed respondents use AI for core tasks.\"",
+        "url": "https://econpapers.repec.org/RePEc:oec:comaaa:71-en"
+      },
+      {
         "type": "primary",
-        "citation": "OECD — AI adoption is widespread but still shallow: Evidence from the new Global Economic Survey on AI",
+        "citation": "OECD, AI adoption is widespread but still shallow",
         "url": "https://www.oecd.org/en/publications/ai-adoption-is-widespread-but-still-shallow_ab2795bf-en.html"
       }
     ]
