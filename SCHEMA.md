@@ -8,7 +8,9 @@ Version: 1.0
 |-------|------|----------|-------------|
 | `id` | string | yes | Stable kebab-case identifier (e.g. `kubernetes`, `printing`) |
 | `title` | string | yes | Short display name |
+| `title_vi` | string | no | Vietnamese version of `title`. Leave it out when the name stays the same in Vietnamese; the causari.ai map then shows `title`. |
 | `description` | string | yes | What happened and why it matters (2-4 sentences) |
+| `description_vi` | string | no | Vietnamese version of `description`, stating the same facts. When you edit one, edit the other. The causari.ai map shows it to people using Vietnamese. |
 | `yearNum` | number | yes | Numeric year. Negative = BCE. |
 | `yearLabel` | string | yes | Human-readable year (e.g. `"1440"`, `"70k BCE"`, `"2017"`) |
 | `precision` | enum | yes | One of: `millennium`, `century`, `decade`, `year`, `month`, `day` |
@@ -34,6 +36,7 @@ Version: 1.0
 | `relationship` | CausalRelationship | yes | See relationship types below |
 | `confidence` | number | yes | 0-1, curator-estimated strength of causal claim |
 | `evidence` | string | yes | 1-2 sentences explaining WHY this link exists |
+| `evidence_vi` | string | no | Vietnamese version of `evidence`, stating the same facts. When you edit one, edit the other. The causari.ai map shows it to people using Vietnamese. |
 | `targetFacet` | enum | no | Defaults to `event`. Use `adoption`, `capability`, `ecosystem`, or `evolution` when a later event affects the continuing lifecycle of an earlier entity rather than its original creation milestone. |
 
 ## Insight
@@ -113,12 +116,12 @@ Example:
 {
   "fromEvent": "kotlin",
   "toEvent": "android",
-  "relationship": "accelerated",
+  "relationship": "enabled",
   "targetFacet": "ecosystem"
 }
 ```
 
-This means Kotlin accelerated the Android developer ecosystem after Android already existed. It does **not** mean Kotlin caused the 2008 Android event.
+This means Kotlin enabled part of the Android developer ecosystem after Android already existed. It does **not** mean Kotlin caused the 2008 Android event.
 
 Rules:
 

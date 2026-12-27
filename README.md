@@ -2,7 +2,7 @@
 
 > Open causal knowledge graph for AI agents and humans.
 
-**250+ canonical events**, **500+ causal links** with evidence and confidence scores, plus topic packs for faster-moving domains.
+**280+ canonical events**, **390+ causal links** with evidence and confidence scores, plus topic packs for faster-moving domains.
 
 This dataset powers [@causari/mcp-server](https://github.com/causari/mcp-server), a Model Context Protocol server that gives Claude Code, Cursor, and any MCP-compatible agent structured causal knowledge.
 
@@ -35,7 +35,7 @@ packs/
 {
   "id": "kubernetes",
   "title": "Kubernetes",
-  "description": "Google open-sourced its container orchestration system...",
+  "description": "Google announced Kubernetes in June 2014: open-source software that runs and manages containers...",
   "yearNum": 2014,
   "yearLabel": "2014",
   "precision": "year",
@@ -50,12 +50,24 @@ packs/
 
 ```json
 {
-  "id": "docker--caused-->kubernetes",
+  "id": "docker--enabled-->kubernetes",
   "fromEvent": "docker",
   "toEvent": "kubernetes",
-  "relationship": "caused",
-  "confidence": 0.9,
-  "evidence": "Kubernetes orchestrates Docker containers. Docker created the packaging format; K8s automated running them at scale."
+  "relationship": "enabled",
+  "confidence": 0.82,
+  "evidence": "Docker popularized a lightweight container runtime and a simple way to package applications, which created the need for an orchestrator across many machines. Kubernetes co-founder Brendan Burns wrote that Kubernetes would not exist without that shift.",
+  "evidence_vi": "Docker phổ biến một môi trường chạy container gọn nhẹ và cách đóng gói ứng dụng đơn giản, từ đó nảy sinh nhu cầu điều phối container trên nhiều máy. Brendan Burns, đồng sáng lập Kubernetes, viết rằng không có bước chuyển đó thì đã không có Kubernetes.",
+  "sources": [
+    {
+      "type": "official",
+      "reliability": 0.95,
+      "citation": "Brendan Burns, Kubernetes Blog, 20 July 2018, The History of Kubernetes & the Community Behind It: \"Were it not for Docker's shifting of the cloud developer's perspective, Kubernetes simply would not exist.\"",
+      "url": "https://kubernetes.io/blog/2018/07/20/the-history-of-kubernetes-the-community-behind-it/"
+    }
+  ],
+  "contributedBy": "system",
+  "validated": true,
+  "scope": "world"
 }
 ```
 
@@ -66,7 +78,7 @@ packs/
   "id": "pattern--abstraction-layer-migration",
   "pattern": "Abstraction Layer Migration",
   "description": "Computing advances by adding abstraction layers that hide complexity...",
-  "instances": ["fortran--enabled-->c_language", "..."],
+  "instances": ["fortran--inspired-->c_language", "..."],
   "predictiveValue": 0.82,
   "domains": ["technology"]
 }
@@ -76,12 +88,13 @@ See [SCHEMA.md](SCHEMA.md) for full field definitions.
 
 ## Coverage
 
-| Vertical | Events | Links | Patterns |
-|----------|--------|-------|----------|
-| Computing & Software Engineering | 50 | 81 | 3 |
-| AI / Machine Learning | 15 | 15 | — |
-| Civilizational history | 35 | 36 | 5 |
-| **Total** | **100** | **132** | **8** |
+| What | Count |
+|------|------:|
+| Canonical events | 286 |
+| Causal links | 391 |
+| Causal links with a source page (`url`) | 380 |
+| Patterns | 8 |
+| Archived links in `data/quality/rejected-links.json` | 342 |
 
 ## Event packs
 
@@ -111,11 +124,11 @@ See [docs/CANONICAL-EVENTS.md](docs/CANONICAL-EVENTS.md) for the canonical-event
 
 | Type | Meaning | Example |
 |------|---------|---------|
-| `caused` | A directly caused B | Printing press → Renaissance |
+| `caused` | A directly caused B | Linux → Git |
 | `enabled` | A made B possible | TCP/IP → World Wide Web |
-| `accelerated` | A sped up B | TypeScript → React adoption |
+| `accelerated` | A sped up B | Printing press → Renaissance |
 | `inspired` | A was conceptual seed for B | Unix → Linux |
-| `delayed` | A slowed B | AI Winter → neural net research |
+| `delayed` | A slowed B | (no canonical link uses it yet) |
 | `prevented` | A blocked B | (rare, used for counterfactuals) |
 
 ## Human explorer

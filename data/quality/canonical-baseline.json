@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-11-03",
+  "generatedAt": "2026-12-27",
   "debtCeilings": {
-    "demoSeedCanonicalLinks": 438,
-    "highConfidenceDemoSeedLinks": 251,
+    "demoSeedCanonicalLinks": 11,
+    "highConfidenceDemoSeedLinks": 7,
     "retroEventLinks": 0,
-    "highConfidenceDemoLifecycleLinks": 7
+    "highConfidenceDemoLifecycleLinks": 0
   },
   "legacyForecastIds": [
     "forecast_agi",
@@ -26,17 +26,5 @@
     "mar",
     "omega"
   ],
-  "requiredSuppressedGlobalLinkIds": [
-    "bitcoin--enabled-->ai",
-    "darwin_ev--enabled-->relativity",
-    "dna_disc--enabled-->internet",
-    "genome--enabled-->bitcoin",
-    "iphone--enabled-->transformer",
-    "printing--caused-->rena",
-    "relativity--enabled-->turing_m",
-    "rena--enabled-->darwin_ev",
-    "turing_m--enabled-->dna_disc",
-    "turing_m--enabled-->transformer",
-    "web--enabled-->genome"
-  ]
+  "requiredSuppressedGlobalLinkIds": []
 }
