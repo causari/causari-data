@@ -6,9 +6,13 @@ on:
       - "packs/**"
       - "data/events.json"
       - "data/links.json"
+      - "data/insights.json"
+      - "data/stats.json"
       - "data/views/**"
+      - "SCHEMA.md"
       - "scripts/validate-pack.mjs"
       - "scripts/validate-global-projection.mjs"
+      - "scripts/validate-schema-docs.mjs"
       - "scripts/ingest-career-radar.mjs"
       - "scripts/causal-quality.mjs"
       - "scripts/audit-canonical-quality.mjs"
@@ -21,12 +25,19 @@ on:
       - "packs/**"
       - "data/events.json"
       - "data/links.json"
+      - "data/insights.json"
+      - "data/stats.json"
       - "data/views/**"
+      - "SCHEMA.md"
       - "scripts/validate-pack.mjs"
       - "scripts/validate-global-projection.mjs"
+      - "scripts/validate-schema-docs.mjs"
       - "scripts/ingest-career-radar.mjs"
       - "scripts/causal-quality.mjs"
+      - "scripts/audit-canonical-quality.mjs"
+      - "data/quality/**"
       - "schema/**"
+      - ".github/workflows/validate-packs.yml"
       - ".github/workflows/career-radar-ingest.yml"
 
 jobs:
@@ -66,6 +77,9 @@ jobs:
 
       - name: Canonical quality gate (no new legacy debt)
         run: node scripts/audit-canonical-quality.mjs
+
+      - name: Schema docs and stats.json check
+        run: node scripts/validate-schema-docs.mjs
 
       - name: Causal-quality gate (semantic — no templated substrate)
         run: node scripts/causal-quality.mjs
